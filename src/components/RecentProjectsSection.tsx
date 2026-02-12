@@ -55,8 +55,8 @@ const RecentProjectsSection = () => {
                   key={i}
                   className="shrink-0 w-[280px] md:w-[320px] pl-6"
                 >
-                  <div className="rounded-2xl border-2 border-primary/30 hover:border-primary transition-colors overflow-hidden bg-[hsl(0,0%,97%)]">
-                    <div className="aspect-square p-4">
+                  <div className="rounded-2xl border-2 border-primary/30 hover:border-primary transition-colors overflow-hidden bg-[hsl(220,15%,92%)]">
+                    <div className="aspect-square p-4 bg-[hsl(220,15%,96%)]">
                       <img
                         src={project.image}
                         alt={project.title}

@@ -14,7 +14,7 @@ const AboutSection = () => {
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 items-center">
           {/* Image collage - left */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -30,6 +30,7 @@ const AboutSection = () => {
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
+            className="text-center lg:text-left"
           >
             <h2 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.1] tracking-tight">
               <span className="text-[hsl(220,20%,20%)]">YOUR</span>
@@ -40,7 +41,7 @@ const AboutSection = () => {
               <br />
               <span className="text-primary">EXPERTISE.</span>
             </h2>
-            <p className="mt-8 text-[hsl(220,10%,45%)] leading-relaxed max-w-lg">
+            <p className="mt-8 text-[hsl(220,10%,45%)] leading-relaxed max-w-lg mx-auto lg:mx-0">
               We ensure every item is crafted to exceed your expectations. Trust us to deliver personalized products that truly represent your client's needs. With years of experience in custom apparel, we understand what it takes to make a vision come to life.
             </p>
             <a

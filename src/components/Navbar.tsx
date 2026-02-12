@@ -13,6 +13,14 @@ const navItems = [
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    e.preventDefault();
+    const target = document.querySelector(href);
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -26,14 +34,16 @@ const Navbar = () => {
               <a
                 key={item.label}
                 href={item.href}
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors tracking-wider"
+                onClick={(e) => handleNavClick(e, item.href)}
+                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors tracking-wider cursor-pointer"
               >
                 {item.label}
               </a>
             ))}
             <a
               href="#quote"
-              className="bg-primary text-primary-foreground px-6 py-2.5 rounded-md text-sm font-semibold hover:bg-primary/90 transition-colors"
+              onClick={(e) => handleNavClick(e, "#quote")}
+              className="bg-primary text-primary-foreground px-6 py-2.5 rounded-md text-sm font-semibold hover:bg-primary/90 transition-colors cursor-pointer"
             >
               Start Your Order
             </a>
@@ -61,16 +71,22 @@ const Navbar = () => {
                 <a
                   key={item.label}
                   href={item.href}
-                  onClick={() => setIsOpen(false)}
-                  className="block text-sm font-medium text-muted-foreground hover:text-foreground transition-colors tracking-wider py-2"
+                  onClick={(e) => {
+                    handleNavClick(e, item.href);
+                    setIsOpen(false);
+                  }}
+                  className="block text-sm font-medium text-muted-foreground hover:text-foreground transition-colors tracking-wider py-2 cursor-pointer"
                 >
                   {item.label}
                 </a>
               ))}
               <a
                 href="#quote"
-                onClick={() => setIsOpen(false)}
-                className="block bg-primary text-primary-foreground px-6 py-2.5 rounded-md text-sm font-semibold text-center hover:bg-primary/90 transition-colors"
+                onClick={(e) => {
+                  handleNavClick(e, "#quote");
+                  setIsOpen(false);
+                }}
+                className="block bg-primary text-primary-foreground px-6 py-2.5 rounded-md text-sm font-semibold text-center hover:bg-primary/90 transition-colors cursor-pointer"
               >
                 Start Your Order
               </a>
