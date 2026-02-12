@@ -13,7 +13,7 @@ const reasons = [
 
 const WhyUsSection = () => {
   return (
-    <section className="py-24 bg-gradient-to-r from-[#D3E9FF] to-[#A3C8ED]">
+    <section className="py-24 bg-gradient-to-r from-white to-[#D3E9FF]">
       <div className="max-w-6xl mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
