@@ -28,8 +28,8 @@ const ProductsSection = () => {
         viewport={{ once: true }}
         className="text-center mb-16"
       >
-        <h2 className="font-display text-4xl md:text-5xl font-bold">What We Do</h2>
-        <p className="mt-4 text-muted-foreground text-lg max-w-xl mx-auto">
+        <h2 className="font-display text-4xl md:text-5xl font-bold text-[hsl(0,0%,15%)]">What We Do</h2>
+        <p className="mt-4 text-[hsl(0,0%,35%)] text-lg max-w-xl mx-auto">
           Custom apparel production designed to meet your client's needs
         </p>
       </motion.div>
@@ -54,7 +54,7 @@ const ProductsSection = () => {
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent rounded-xl" />
             <div className="absolute bottom-0 left-0 right-0 p-4">
-              <h3 className="font-display text-lg font-semibold text-foreground">{product.name}</h3>
+              <h3 className="font-display text-lg font-semibold text-[hsl(0,0%,15%)]">{product.name}</h3>
             </div>
           </motion.div>
         ))}
