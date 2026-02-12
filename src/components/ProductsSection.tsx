@@ -54,8 +54,8 @@ const ProductsSection = () => {
               />
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent rounded-xl" />
-            <div className="absolute bottom-0 left-0 right-0 p-4">
-              <h3 className="font-display text-lg font-semibold text-white drop-shadow-md">{product.name}</h3>
+            <div className="absolute bottom-0 left-0 right-0 p-4 text-center">
+              <h3 className="font-display text-xl md:text-2xl font-bold text-white uppercase tracking-wider drop-shadow-md">{product.name}</h3>
             </div>
           </motion.div>
         ))}
