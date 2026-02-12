@@ -3,12 +3,12 @@ import { Truck, PenTool, Timer, ShieldCheck, Eye, RefreshCw } from "lucide-react
 import { ArrowRight } from "lucide-react";
 
 const reasons = [
-  { icon: Truck, title: "Super Fast Production", description: "Fast, reliable turnaround, most orders ship within a day.", accent: "from-blue-500 to-cyan-400" },
-  { icon: PenTool, title: "In-House Design Team", description: "Mockups to print files, handled quickly and cleanly.", accent: "from-violet-500 to-purple-400" },
-  { icon: Timer, title: "Quotes in Minutes", description: "Get pricing fast so you can close faster.", accent: "from-amber-500 to-orange-400" },
-  { icon: ShieldCheck, title: "Retail-Ready Quality", description: "Sublimation, Tackle Twill, Embroidery, and Moisture-wicking Fabrics that deliver.", accent: "from-emerald-500 to-green-400" },
-  { icon: Eye, title: "Private Label Friendly", description: "Your client, their brand. We stay behind the scenes.", accent: "from-rose-500 to-pink-400" },
-  { icon: RefreshCw, title: "Easy Reorders", description: "We save specs and files for hassle-free repeat orders.", accent: "from-sky-500 to-blue-400" },
+  { icon: Truck, title: "Super Fast Production", description: "Fast, reliable turnaround, most orders ship within a day." },
+  { icon: PenTool, title: "In-House Design Team", description: "Mockups to print files, handled quickly and cleanly." },
+  { icon: Timer, title: "Quotes in Minutes", description: "Get pricing fast so you can close faster." },
+  { icon: ShieldCheck, title: "Retail-Ready Quality", description: "Sublimation, Tackle Twill, Embroidery, and Moisture-wicking Fabrics that deliver." },
+  { icon: Eye, title: "Private Label Friendly", description: "Your client, their brand. We stay behind the scenes." },
+  { icon: RefreshCw, title: "Easy Reorders", description: "We save specs and files for hassle-free repeat orders." },
 ];
 
 const WhyUsSection = () => {
@@ -37,7 +37,7 @@ const WhyUsSection = () => {
               transition={{ delay: index * 0.07 }}
               className="group bg-white/80 backdrop-blur-sm rounded-2xl p-7 border border-white/60 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
             >
-              <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${reason.accent} flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform duration-300`}>
+              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform duration-300">
                 <reason.icon className="w-6 h-6 text-white" strokeWidth={2} />
               </div>
               <h3 className="font-display text-xl font-bold text-[hsl(220,20%,10%)] mb-2">{reason.title}</h3>
