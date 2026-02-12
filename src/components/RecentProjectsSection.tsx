@@ -40,11 +40,11 @@ const RecentProjectsSection = () => {
 
         <div className="relative">
           <div className="overflow-hidden" ref={emblaRef}>
-            <div className="flex gap-6">
+            <div className="flex -ml-6">
               {projects.map((project, i) => (
                 <div
                   key={i}
-                  className="shrink-0 w-[280px] md:w-[320px]"
+                  className="shrink-0 w-[280px] md:w-[320px] pl-6"
                 >
                   <div className="rounded-2xl border-2 border-primary/30 hover:border-primary transition-colors overflow-hidden bg-[hsl(0,0%,97%)]">
                     <div className="aspect-square p-4">
