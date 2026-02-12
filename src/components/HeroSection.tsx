@@ -41,13 +41,13 @@ const HeroSection = () => {
         >
           <a
             href="#quote"
-            className="bg-primary text-primary-foreground px-8 py-4 rounded-md font-semibold text-lg hover:bg-primary/90 transition-colors"
+            className="bg-primary text-primary-foreground px-10 py-4 rounded-full font-semibold text-lg hover:bg-primary/90 transition-colors"
           >
             Become A Partner
           </a>
           <a
             href="#products"
-            className="border border-primary text-primary px-8 py-4 rounded-md font-semibold text-lg hover:bg-primary/10 transition-colors"
+            className="border-2 border-primary text-primary px-10 py-4 rounded-full font-semibold text-lg hover:bg-primary/10 transition-colors"
           >
             View Products
           </a>
@@ -57,14 +57,28 @@ const HeroSection = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="mt-12 flex items-center justify-center gap-3"
+          className="mt-12 flex items-center justify-center gap-6"
         >
-          <div className="flex text-gold">
-            {[...Array(5)].map((_, i) => (
-              <Star key={i} size={16} fill="currentColor" />
+          <div className="flex -space-x-3">
+            {[...Array(4)].map((_, i) => (
+              <div
+                key={i}
+                className="w-10 h-10 rounded-full bg-muted/80 border-2 border-background flex items-center justify-center"
+              >
+                <span className="text-[10px] font-bold text-muted-foreground">
+                  {["DOT", "CSA", "GA", "MAD"][i]}
+                </span>
+              </div>
             ))}
           </div>
-          <span className="text-sm text-muted-foreground">Trusted by Distributors</span>
+          <div className="flex items-center gap-2">
+            <div className="flex text-gold">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} size={16} fill="currentColor" />
+              ))}
+            </div>
+            <span className="text-sm text-muted-foreground">Trusted by Distributors</span>
+          </div>
         </motion.div>
       </div>
     </section>
