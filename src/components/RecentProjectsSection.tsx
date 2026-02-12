@@ -1,6 +1,7 @@
-import { useRef } from "react";
+import { useCallback } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import useEmblaCarousel from "embla-carousel-react";
 
 import projectBaseball from "@/assets/project-baseball.jpg";
 import projectFootball from "@/assets/project-football.jpg";
@@ -17,13 +18,10 @@ const projects = [
 ];
 
 const RecentProjectsSection = () => {
-  const scrollRef = useRef<HTMLDivElement>(null);
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: "center", slidesToScroll: 1 });
 
-  const scroll = (dir: "left" | "right") => {
-    if (!scrollRef.current) return;
-    const amount = 340;
-    scrollRef.current.scrollBy({ left: dir === "left" ? -amount : amount, behavior: "smooth" });
-  };
+  const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
+  const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
 
   return (
     <section className="py-20 bg-[hsl(30,50%,95%)] overflow-hidden">
@@ -41,47 +39,40 @@ const RecentProjectsSection = () => {
         </motion.div>
 
         <div className="relative">
-          <div
-            ref={scrollRef}
-            className="flex gap-6 overflow-x-auto scrollbar-hide pb-4 snap-x snap-mandatory"
-            style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
-          >
-            {projects.map((project, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="shrink-0 w-[280px] md:w-[320px] snap-center group"
-              >
-                <div className="rounded-2xl border-2 border-primary/30 hover:border-primary transition-colors overflow-hidden bg-[hsl(0,0%,97%)]">
-                  <div className="aspect-square p-4">
-                    <img
-                      src={project.image}
-                      alt={project.title}
-                      className="w-full h-full object-contain rounded-lg"
-                    />
-                  </div>
-                  <div className="bg-primary py-3 px-4 text-center">
-                    <span className="font-display text-primary-foreground font-semibold text-lg">
-                      {project.title}
-                    </span>
+          <div className="overflow-hidden" ref={emblaRef}>
+            <div className="flex gap-6">
+              {projects.map((project, i) => (
+                <div
+                  key={i}
+                  className="shrink-0 w-[280px] md:w-[320px]"
+                >
+                  <div className="rounded-2xl border-2 border-primary/30 hover:border-primary transition-colors overflow-hidden bg-[hsl(0,0%,97%)]">
+                    <div className="aspect-square p-4">
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-full object-contain rounded-lg"
+                      />
+                    </div>
+                    <div className="bg-primary py-3 px-4 text-center">
+                      <span className="font-display text-primary-foreground font-semibold text-lg">
+                        {project.title}
+                      </span>
+                    </div>
                   </div>
                 </div>
-              </motion.div>
-            ))}
+              ))}
+            </div>
           </div>
 
-          {/* Navigation arrows */}
           <button
-            onClick={() => scroll("left")}
+            onClick={scrollPrev}
             className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 w-10 h-10 rounded-full bg-background border border-border shadow-lg flex items-center justify-center hover:bg-muted transition-colors hidden md:flex"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
           <button
-            onClick={() => scroll("right")}
+            onClick={scrollNext}
             className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 w-10 h-10 rounded-full bg-background border border-border shadow-lg flex items-center justify-center hover:bg-muted transition-colors hidden md:flex"
           >
             <ChevronRight className="w-5 h-5" />
