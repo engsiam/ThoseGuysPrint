@@ -26,7 +26,7 @@ const RecentProjectsSection = () => {
   };
 
   return (
-    <section className="py-20 bg-gradient-to-b from-background to-muted/20 overflow-hidden">
+    <section className="py-20 bg-[hsl(30,50%,95%)] overflow-hidden">
       <div className="max-w-7xl mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -34,8 +34,8 @@ const RecentProjectsSection = () => {
           viewport={{ once: true }}
           className="text-center mb-14"
         >
-          <h2 className="font-display text-4xl md:text-5xl font-bold">Recent Projects</h2>
-          <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="font-display text-4xl md:text-5xl font-bold text-[hsl(220,20%,20%)]">Recent Projects</h2>
+          <p className="mt-4 text-[hsl(220,10%,40%)] max-w-2xl mx-auto">
             From distributors, sports teams, clubs and brands, we create high-quality custom apparel that brings your vision to life.
           </p>
         </motion.div>
@@ -55,7 +55,7 @@ const RecentProjectsSection = () => {
                 transition={{ delay: i * 0.1 }}
                 className="shrink-0 w-[280px] md:w-[320px] snap-center group"
               >
-                <div className="rounded-2xl border-2 border-primary/30 hover:border-primary transition-colors overflow-hidden bg-muted/10">
+                <div className="rounded-2xl border-2 border-primary/30 hover:border-primary transition-colors overflow-hidden bg-[hsl(0,0%,97%)]">
                   <div className="aspect-square p-4">
                     <img
                       src={project.image}
