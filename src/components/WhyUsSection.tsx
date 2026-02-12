@@ -37,7 +37,7 @@ const WhyUsSection = () => {
               transition={{ delay: index * 0.07 }}
               className="group bg-white/80 backdrop-blur-sm rounded-2xl p-7 border border-white/60 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
             >
-              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform duration-300">
+              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 to-green-400 flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform duration-300">
                 <reason.icon className="w-6 h-6 text-white" strokeWidth={2} />
               </div>
               <h3 className="font-display text-xl font-bold text-[hsl(220,20%,10%)] mb-2">{reason.title}</h3>
