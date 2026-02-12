@@ -22,15 +22,15 @@ const AboutSection = () => {
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="relative h-[500px]"
+            className="relative h-[550px] flex items-center justify-center"
           >
-            <div className="absolute top-0 left-1/4 w-[320px] h-[280px] rounded-2xl overflow-hidden shadow-xl z-10">
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[380px] h-[320px] rounded-2xl overflow-hidden shadow-xl z-10">
               <img src={expertiseMain} alt="Team partnership" className="w-full h-full object-cover" />
             </div>
-            <div className="absolute top-4 left-0 w-[180px] h-[160px] rounded-2xl overflow-hidden shadow-lg z-20">
+            <div className="absolute top-2 left-4 w-[220px] h-[200px] rounded-2xl overflow-hidden shadow-lg z-20">
               <img src={expertiseTeam} alt="Basketball team" className="w-full h-full object-cover" />
             </div>
-            <div className="absolute bottom-8 left-8 w-[240px] h-[220px] rounded-2xl overflow-hidden shadow-xl z-10">
+            <div className="absolute bottom-4 left-1/2 -translate-x-1/2 w-[300px] h-[260px] rounded-2xl overflow-hidden shadow-xl z-10">
               <img src={expertiseJersey} alt="Custom jersey" className="w-full h-full object-cover" />
             </div>
           </motion.div>
