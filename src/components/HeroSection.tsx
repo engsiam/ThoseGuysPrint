@@ -33,7 +33,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto"
+          className="mt-6 text-lg md:text-xl text-white/90 max-w-2xl mx-auto"
         >
           High-quality, fully personalized apparel crafted for 100% client satisfaction
         </motion.p>
