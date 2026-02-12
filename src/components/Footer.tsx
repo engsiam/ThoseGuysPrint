@@ -1,4 +1,5 @@
 import { Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const Footer = () => {
   return (
@@ -8,14 +9,7 @@ const Footer = () => {
         <div className="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-10">
           {/* Logo & Social */}
           <div className="flex flex-col items-center lg:items-start">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
-                <span className="text-primary-foreground font-display font-bold text-lg">TG</span>
-              </div>
-              <span className="font-display text-2xl text-white tracking-wide">
-                Those<span className="text-primary">Guys</span>Print
-              </span>
-            </div>
+            <img src={logo} alt="ThoseGuysPrint" className="h-12" />
             <div className="flex items-center gap-4 mt-2">
               <a href="#" className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"><Facebook size={18} /></a>
               <a href="#" className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"><Twitter size={18} /></a>
