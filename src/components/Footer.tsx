@@ -1,5 +1,8 @@
 import { Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
 import logo from "@/assets/logo.png";
+import badgeSage from "@/assets/badge-sage.png";
+import badgeAsi from "@/assets/badge-asi.png";
+import badgeDistributor from "@/assets/badge-distributor.png";
 
 const Footer = () => {
   return (
@@ -20,23 +23,9 @@ const Footer = () => {
 
           {/* Badges area */}
           <div className="flex items-center gap-8">
-            <div className="text-center text-white">
-              <div className="w-16 h-16 rounded-full border-2 border-[hsl(0,0%,50%)] flex items-center justify-center mx-auto">
-                <span className="text-xs font-bold leading-tight">2025<br/>SAGE</span>
-              </div>
-              <p className="text-[10px] text-[hsl(0,0%,60%)] mt-1">Rated Supplier</p>
-            </div>
-            <div className="text-center text-white">
-              <div className="w-16 h-16 rounded-full border-2 border-[hsl(0,0%,50%)] flex items-center justify-center mx-auto">
-                <span className="text-xs font-bold leading-tight">ASI<br/>5-Star</span>
-              </div>
-              <p className="text-[10px] text-[hsl(0,0%,60%)] mt-1">Supplier</p>
-            </div>
-            <div className="text-center text-white">
-              <div className="w-16 h-16 rounded-full border-2 border-[hsl(0,0%,50%)] flex items-center justify-center mx-auto">
-                <span className="text-[10px] font-bold leading-tight">Distributor<br/>Central</span>
-              </div>
-            </div>
+            <img src={badgeSage} alt="2025 SAGE Rated Supplier" className="h-14 opacity-80" />
+            <img src={badgeAsi} alt="ASI 5-Star Supplier" className="h-14 opacity-80" />
+            <img src={badgeDistributor} alt="Distributor Central" className="h-14 opacity-80" />
           </div>
         </div>
 
