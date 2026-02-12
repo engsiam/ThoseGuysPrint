@@ -53,9 +53,9 @@ const ProductsSection = () => {
                 loading="lazy"
               />
             </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent rounded-xl" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent rounded-xl" />
             <div className="absolute bottom-0 left-0 right-0 p-4">
-              <h3 className="font-display text-lg font-semibold text-[hsl(0,0%,15%)]">{product.name}</h3>
+              <h3 className="font-display text-lg font-semibold text-white drop-shadow-md">{product.name}</h3>
             </div>
           </motion.div>
         ))}
