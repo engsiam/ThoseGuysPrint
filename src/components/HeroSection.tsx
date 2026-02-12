@@ -1,6 +1,11 @@
 import { motion } from "framer-motion";
 import { Star } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
+import clientCgs from "@/assets/client-cgs.png";
+import clientMad from "@/assets/client-mad.png";
+import clientAccolades from "@/assets/client-accolades.png";
+import clientStolzmead from "@/assets/client-stolzmead.png";
+import clientPac from "@/assets/client-pac.png";
 
 const HeroSection = () => {
   return (
@@ -59,15 +64,13 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="mt-12 flex items-center justify-center gap-6"
         >
-          <div className="flex -space-x-3">
-            {[...Array(4)].map((_, i) => (
+          <div className="flex items-center gap-4">
+            {[clientCgs, clientMad, clientAccolades, clientStolzmead, clientPac].map((src, i) => (
               <div
                 key={i}
-                className="w-10 h-10 rounded-full bg-muted/80 border-2 border-background flex items-center justify-center"
+                className="w-14 h-14 rounded-full overflow-hidden bg-white shadow-md"
               >
-                <span className="text-[10px] font-bold text-muted-foreground">
-                  {["DOT", "CSA", "GA", "MAD"][i]}
-                </span>
+                <img src={src} alt="Client logo" className="w-full h-full object-cover" />
               </div>
             ))}
           </div>
