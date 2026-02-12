@@ -64,11 +64,12 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="mt-12 flex items-center justify-center gap-6"
         >
-          <div className="flex items-center gap-4">
-            {[clientCgs, clientMad, clientAccolades, clientStolzmead, clientPac].map((src, i) => (
+          <div className="flex -space-x-3">
+            {[clientPac, clientCgs, clientAccolades, clientStolzmead, clientMad].map((src, i) => (
               <div
                 key={i}
-                className="w-14 h-14 rounded-full overflow-hidden bg-white shadow-md"
+                className="w-10 h-10 rounded-full overflow-hidden bg-white border-2 border-[hsl(220,20%,20%)] shadow-md"
+                style={{ zIndex: 5 - i }}
               >
                 <img src={src} alt="Client logo" className="w-full h-full object-cover" />
               </div>
@@ -80,7 +81,7 @@ const HeroSection = () => {
                 <Star key={i} size={16} fill="currentColor" />
               ))}
             </div>
-            <span className="text-sm text-muted-foreground">Trusted by Distributors</span>
+            <span className="text-sm italic text-muted-foreground">Trusted by Distributors</span>
           </div>
         </motion.div>
       </div>
