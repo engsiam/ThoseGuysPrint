@@ -22,10 +22,10 @@ const Footer = () => {
           </div>
 
           {/* Badges area */}
-          <div className="flex items-center gap-6 flex-wrap justify-center">
-            <img src={badgeSage} alt="2025 SAGE Rated Supplier" className="h-12 lg:h-14 opacity-80" />
-            <img src={badgeAsi} alt="ASI 5-Star Supplier" className="h-12 lg:h-14 opacity-80" />
-            <img src={badgeDistributor} alt="Distributor Central" className="h-12 lg:h-14 opacity-80" />
+          <div className="flex items-center gap-4 sm:gap-6 justify-center flex-nowrap">
+            <img src={badgeSage} alt="2025 SAGE Rated Supplier" className="h-10 sm:h-12 lg:h-14 opacity-80" />
+            <img src={badgeAsi} alt="ASI 5-Star Supplier" className="h-10 sm:h-12 lg:h-14 opacity-80" />
+            <img src={badgeDistributor} alt="Distributor Central" className="h-10 sm:h-12 lg:h-14 opacity-80" />
           </div>
         </div>
 
