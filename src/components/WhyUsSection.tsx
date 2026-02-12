@@ -1,14 +1,14 @@
 import { motion } from "framer-motion";
-import { Zap, Palette, Clock, Award, Bookmark, RotateCcw } from "lucide-react";
+import { Truck, PenTool, Timer, ShieldCheck, Eye, RefreshCw } from "lucide-react";
 import { ArrowRight } from "lucide-react";
 
 const reasons = [
-  { icon: Clock, title: "Super Fast Production", description: "Fast, reliable turnaround, most orders ship within a day." },
-  { icon: Palette, title: "In-House Design Team", description: "Mockups to print files, handled quickly and cleanly." },
-  { icon: Zap, title: "Quotes in Minutes", description: "Get pricing fast so you can close faster." },
-  { icon: Award, title: "Retail-Ready Quality", description: "Sublimation, Tackle Twill, Embroidery, and Moisture-wicking Fabrics that deliver." },
-  { icon: Bookmark, title: "Private Label Friendly", description: "Your client, their brand. We stay behind the scenes." },
-  { icon: RotateCcw, title: "Easy Reorders", description: "We save specs and files for hassle-free repeat orders." },
+  { icon: Truck, title: "Super Fast Production", description: "Fast, reliable turnaround, most orders ship within a day.", accent: "from-blue-500 to-cyan-400" },
+  { icon: PenTool, title: "In-House Design Team", description: "Mockups to print files, handled quickly and cleanly.", accent: "from-violet-500 to-purple-400" },
+  { icon: Timer, title: "Quotes in Minutes", description: "Get pricing fast so you can close faster.", accent: "from-amber-500 to-orange-400" },
+  { icon: ShieldCheck, title: "Retail-Ready Quality", description: "Sublimation, Tackle Twill, Embroidery, and Moisture-wicking Fabrics that deliver.", accent: "from-emerald-500 to-green-400" },
+  { icon: Eye, title: "Private Label Friendly", description: "Your client, their brand. We stay behind the scenes.", accent: "from-rose-500 to-pink-400" },
+  { icon: RefreshCw, title: "Easy Reorders", description: "We save specs and files for hassle-free repeat orders.", accent: "from-sky-500 to-blue-400" },
 ];
 
 const WhyUsSection = () => {
@@ -27,7 +27,7 @@ const WhyUsSection = () => {
           </p>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-5xl mx-auto">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {reasons.map((reason, index) => (
             <motion.div
               key={reason.title}
@@ -35,10 +35,10 @@ const WhyUsSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.07 }}
-              className="bg-white rounded-xl p-6 border border-border/40 shadow-sm"
+              className="group bg-white/80 backdrop-blur-sm rounded-2xl p-7 border border-white/60 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
             >
-              <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-5">
-                <reason.icon className="w-5 h-5 text-primary" />
+              <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${reason.accent} flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform duration-300`}>
+                <reason.icon className="w-6 h-6 text-white" strokeWidth={2} />
               </div>
               <h3 className="font-display text-xl font-bold text-[hsl(220,20%,10%)] mb-2">{reason.title}</h3>
               <p className="text-[hsl(220,10%,40%)] text-sm leading-relaxed">{reason.description}</p>
