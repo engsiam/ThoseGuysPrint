@@ -21,8 +21,8 @@ const WhyUsSection = () => {
           viewport={{ once: true }}
           className="text-center mb-14"
         >
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground">Why Work With Us</h2>
-          <p className="mt-4 text-muted-foreground text-lg max-w-xl mx-auto">
+          <h2 className="font-display text-4xl md:text-5xl font-bold text-[hsl(220,20%,10%)]">Why Work With Us</h2>
+          <p className="mt-4 text-[hsl(220,10%,40%)] text-lg max-w-xl mx-auto">
             We've streamlined our processes to make your experience seamless and efficient.
           </p>
         </motion.div>
@@ -40,8 +40,8 @@ const WhyUsSection = () => {
               <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-5">
                 <reason.icon className="w-5 h-5 text-primary" />
               </div>
-              <h3 className="font-display text-lg font-bold text-foreground mb-2">{reason.title}</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">{reason.description}</p>
+              <h3 className="font-display text-lg font-bold text-[hsl(220,20%,10%)] mb-2">{reason.title}</h3>
+              <p className="text-[hsl(220,10%,40%)] text-sm leading-relaxed">{reason.description}</p>
             </motion.div>
           ))}
         </div>
