@@ -27,7 +27,36 @@ const WhyUsSection = () => {
           </p>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        {/* Mobile: vertical timeline */}
+        <div className="lg:hidden flex flex-col items-start max-w-sm mx-auto">
+          {reasons.map((reason, index) => (
+            <motion.div
+              key={reason.title}
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: index * 0.07 }}
+              className="flex items-start gap-4 relative"
+            >
+              {/* Timeline line + icon */}
+              <div className="flex flex-col items-center">
+                <div className="w-12 h-12 rounded-full border-2 border-emerald-500 bg-white flex items-center justify-center z-10">
+                  <reason.icon className="w-5 h-5 text-emerald-600" strokeWidth={2} />
+                </div>
+                {index < reasons.length - 1 && (
+                  <div className="w-0.5 h-12 bg-emerald-500" />
+                )}
+              </div>
+              {/* Text */}
+              <div className="pt-3 pb-6">
+                <h3 className="font-display text-lg font-bold text-[hsl(220,20%,10%)]">{reason.title}</h3>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+
+        {/* Desktop: grid cards */}
+        <div className="hidden lg:grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {reasons.map((reason, index) => (
             <motion.div
               key={reason.title}
