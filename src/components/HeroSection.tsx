@@ -75,7 +75,7 @@ const HeroSection = () => {
               </div>
             ))}
           </div>
-          <div className="w-[1px] h-6 bg-white" />
+          <div className="w-[1px] h-10 bg-white" />
           <div className="flex items-center gap-2">
             <div className="flex text-gold">
               {[...Array(5)].map((_, i) => (
