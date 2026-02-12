@@ -8,7 +8,7 @@ const Footer = () => {
   return (
     <footer className="bg-[hsl(160,30%,10%)]">
       {/* Top section: Logo + Social + Badges */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8 lg:pt-16 lg:pb-10">
         <div className="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-10">
           {/* Logo & Social */}
           <div className="flex flex-col items-center lg:items-start">
@@ -22,10 +22,10 @@ const Footer = () => {
           </div>
 
           {/* Badges area */}
-          <div className="flex items-center gap-8">
-            <img src={badgeSage} alt="2025 SAGE Rated Supplier" className="h-14 opacity-80" />
-            <img src={badgeAsi} alt="ASI 5-Star Supplier" className="h-14 opacity-80" />
-            <img src={badgeDistributor} alt="Distributor Central" className="h-14 opacity-80" />
+          <div className="flex items-center gap-6 flex-wrap justify-center">
+            <img src={badgeSage} alt="2025 SAGE Rated Supplier" className="h-12 lg:h-14 opacity-80" />
+            <img src={badgeAsi} alt="ASI 5-Star Supplier" className="h-12 lg:h-14 opacity-80" />
+            <img src={badgeDistributor} alt="Distributor Central" className="h-12 lg:h-14 opacity-80" />
           </div>
         </div>
 
@@ -33,7 +33,7 @@ const Footer = () => {
         <div className="border-t border-[hsl(160,20%,20%)] mt-10 mb-10" />
 
         {/* Links grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
           <div>
             <h4 className="font-display font-semibold text-white mb-4">Products</h4>
             <ul className="space-y-2 text-sm text-[hsl(0,0%,60%)]">
