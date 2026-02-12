@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-10">
           {/* Logo & Social */}
           <div className="flex flex-col items-center lg:items-start">
-            <img src={logo} alt="ThoseGuysPrint" className="h-20" />
+            <img src={logo} alt="ThoseGuysPrint" className="h-28" />
             <div className="flex items-center gap-4 mt-2">
               <a href="#" className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"><Facebook size={18} /></a>
               <a href="#" className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"><Twitter size={18} /></a>
