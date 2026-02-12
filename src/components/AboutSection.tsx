@@ -1,8 +1,6 @@
 import { motion } from "framer-motion";
 
-import expertiseMain from "@/assets/expertise-main.jpg";
-import expertiseTeam from "@/assets/expertise-team.jpg";
-import expertiseJersey from "@/assets/expertise-jersey.jpg";
+import expertiseCollage from "@/assets/expertise-collage.png";
 
 const AboutSection = () => {
   return (
