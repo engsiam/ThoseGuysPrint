@@ -22,7 +22,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-tight tracking-tight"
+          className="font-display text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-tight tracking-tight"
         >
           Custom Apparel
           <br />
@@ -33,7 +33,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="mt-6 text-lg md:text-xl text-white/90 max-w-2xl mx-auto"
+          className="mt-4 md:mt-6 text-sm md:text-xl text-white/90 max-w-2xl mx-auto"
         >
           High-quality, fully personalized apparel crafted for 100% client satisfaction
         </motion.p>
@@ -42,17 +42,17 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="mt-10 flex flex-col sm:flex-row gap-4 justify-center"
+          className="mt-8 md:mt-10 flex flex-row gap-3 sm:gap-4 justify-center"
         >
           <a
             href="#quote"
-            className="bg-primary text-primary-foreground px-10 py-4 rounded-full font-semibold text-lg hover:bg-primary/90 transition-colors"
+            className="bg-primary text-primary-foreground px-6 sm:px-10 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-lg hover:bg-primary/90 transition-colors"
           >
             Become A Partner
           </a>
           <a
             href="#products"
-            className="border-2 border-primary text-primary px-10 py-4 rounded-full font-semibold text-lg hover:bg-primary/10 transition-colors"
+            className="border-2 border-primary text-primary px-6 sm:px-10 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-lg hover:bg-primary/10 transition-colors"
           >
             View Products
           </a>
@@ -62,27 +62,27 @@ const HeroSection = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="mt-12 flex items-center justify-center gap-6"
+          className="mt-8 md:mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
         >
           <div className="flex -space-x-3">
             {[clientPac, clientCgs, clientAccolades, clientStolzmead, clientMad].map((src, i) => (
               <div
                 key={i}
-                className="w-10 h-10 rounded-full overflow-hidden bg-white border-2 border-[hsl(220,20%,20%)] shadow-md"
+                className="w-8 h-8 sm:w-10 sm:h-10 rounded-full overflow-hidden bg-white border-2 border-[hsl(220,20%,20%)] shadow-md"
                 style={{ zIndex: 5 - i }}
               >
                 <img src={src} alt="Client logo" className="w-full h-full object-cover" />
               </div>
             ))}
           </div>
-          <div className="w-[1px] h-10 bg-white" />
+          <div className="hidden sm:block w-[1px] h-10 bg-white" />
           <div className="flex items-center gap-2">
             <div className="flex text-gold">
               {[...Array(5)].map((_, i) => (
-                <Star key={i} size={16} fill="currentColor" />
+                <Star key={i} size={14} fill="currentColor" />
               ))}
             </div>
-            <span className="text-sm italic text-muted-foreground">Trusted by Distributors</span>
+            <span className="text-xs sm:text-sm italic text-muted-foreground">Trusted by Distributors</span>
           </div>
         </motion.div>
       </div>
