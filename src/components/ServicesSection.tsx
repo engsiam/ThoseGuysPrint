@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { motion } from "framer-motion";
-import { Droplets, Scissors, Ruler, Shirt, Tag, Layers, Users, Flame } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+import { Droplets, Scissors, Ruler, Shirt, Tag, Layers, Users, Flame, Plus, Minus } from "lucide-react";
 
 import sublimation1 from "@/assets/service-sublimation-1.jpg";
 import sublimation2 from "@/assets/service-sublimation-2.jpg";
@@ -10,7 +10,7 @@ const services = [
   {
     icon: Droplets,
     title: "Dye Sublimation Printing",
-    description: "High-definition, all-over prints with vibrant color, PMS color matching, and long-lasting durability.",
+    description: "High-definition, all-over prints with vibrant color, precision detail, and long-lasting durability.",
     images: [sublimation1, sublimation2, sublimation3],
   },
   {
@@ -55,6 +55,10 @@ const ServicesSection = () => {
   const [active, setActive] = useState(0);
   const current = services[active];
 
+  const toggleMobile = (i: number) => {
+    setActive(prev => (prev === i ? -1 : i));
+  };
+
   return (
     <section id="services" className="section-padding bg-secondary/30">
       <div className="max-w-7xl mx-auto">
@@ -62,16 +66,65 @@ const ServicesSection = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="mb-8 lg:mb-16 lg:text-center"
         >
-          <h2 className="font-display text-4xl md:text-5xl font-bold">Services & Capabilities</h2>
+          <h2 className="font-display text-3xl md:text-5xl font-bold">Services & Capabilities</h2>
         </motion.div>
 
+        {/* Mobile Accordion Layout */}
+        <div className="lg:hidden flex flex-col gap-2">
+          {services.map((s, i) => {
+            const isOpen = active === i;
+            return (
+              <div key={s.title}>
+                <button
+                  onClick={() => toggleMobile(i)}
+                  className={`w-full flex items-center justify-between px-5 py-4 rounded-xl text-left font-semibold transition-all duration-200 ${
+                    isOpen
+                      ? "bg-primary text-primary-foreground"
+                      : "bg-[hsl(210,20%,18%)] text-white"
+                  }`}
+                >
+                  <span className="text-sm">{s.title}</span>
+                  {isOpen ? <Minus className="w-5 h-5 shrink-0" /> : <Plus className="w-5 h-5 shrink-0 text-primary" />}
+                </button>
+                <AnimatePresence>
+                  {isOpen && (
+                    <motion.div
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.3 }}
+                      className="overflow-hidden"
+                    >
+                      <div className="pt-4 pb-2 px-1">
+                        <p className="text-muted-foreground text-sm mb-4">{s.description}</p>
+                        <div className="grid grid-cols-2 gap-3">
+                          <div className="row-span-2 rounded-xl overflow-hidden aspect-square">
+                            <img src={s.images[0]} alt={s.title} className="w-full h-full object-cover" />
+                          </div>
+                          <div className="rounded-xl overflow-hidden aspect-square">
+                            <img src={s.images[1]} alt={s.title} className="w-full h-full object-cover" />
+                          </div>
+                          <div className="rounded-xl overflow-hidden aspect-square">
+                            <img src={s.images[2]} alt={s.title} className="w-full h-full object-cover" />
+                          </div>
+                        </div>
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Desktop Layout */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="flex flex-col lg:flex-row gap-8"
+          className="hidden lg:flex flex-row gap-8"
         >
           {/* Sidebar */}
           <div className="lg:w-[340px] shrink-0 rounded-2xl overflow-hidden bg-[hsl(160,30%,10%)] p-6">
