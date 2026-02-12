@@ -9,6 +9,10 @@ import projectFootball from "@/assets/project-football.jpg";
 import projectWarriors from "@/assets/project-warriors.jpg";
 import projectSoccer from "@/assets/project-soccer.jpg";
 import projectVolleyball from "@/assets/project-volleyball.jpg";
+import projectHockey from "@/assets/project-hockey2.jpg";
+import projectBasketball from "@/assets/project-basketball2.jpg";
+import projectLacrosse from "@/assets/project-lacrosse.jpg";
+import projectRugby from "@/assets/project-rugby.jpg";
 
 const projects = [
   { title: "Baseball", image: projectBaseball },
@@ -16,6 +20,10 @@ const projects = [
   { title: "Baseball", image: projectWarriors },
   { title: "Soccer Jersey", image: projectSoccer },
   { title: "Volleyball Jersey", image: projectVolleyball },
+  { title: "Hockey Jersey", image: projectHockey },
+  { title: "Basketball", image: projectBasketball },
+  { title: "Lacrosse Jersey", image: projectLacrosse },
+  { title: "Rugby Jersey", image: projectRugby },
 ];
 
 const RecentProjectsSection = () => {
