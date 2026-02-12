@@ -20,7 +20,8 @@ const products = [
 
 const ProductsSection = () => {
   return (
-    <section id="products" className="section-padding max-w-7xl mx-auto">
+    <section id="products" className="section-padding bg-gradient-to-br from-[hsl(120,40%,95%)] via-[hsl(130,35%,93%)] to-[hsl(140,30%,90%)]">
+      <div className="max-w-7xl mx-auto">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -70,6 +71,7 @@ const ProductsSection = () => {
             See More →
           </span>
         </motion.a>
+      </div>
       </div>
     </section>
   );
