@@ -20,9 +20,11 @@ const SustainabilitySection = () => {
             viewport={{ once: true }}
           >
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-[hsl(0,0%,100%)]">
-              Transform Your Portfolio With
+              Transform Your Portfolio
               <br />
-              Sustainable Custom Apparel
+              With Sustainable
+              <br />
+              Custom Apparel
             </h2>
             <p className="mt-6 text-[hsl(0,0%,80%)] text-lg max-w-xl">
               Join the eco-conscious revolution with our available custom apparel solutions. Premium quality meets environmental responsibility, designed specifically for your project.
