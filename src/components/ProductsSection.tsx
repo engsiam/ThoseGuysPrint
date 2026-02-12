@@ -44,7 +44,7 @@ const ProductsSection = () => {
             transition={{ delay: index * 0.1 }}
             className="group relative overflow-hidden rounded-xl cursor-pointer"
           >
-            <div className="aspect-[3/4] overflow-hidden rounded-xl">
+            <div className="aspect-[4/4] overflow-hidden rounded-xl">
               <img
                 src={product.image}
                 alt={product.name}
@@ -65,7 +65,7 @@ const ProductsSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.7 }}
-          className="aspect-[3/4] rounded-xl border-2 border-dashed border-border flex items-center justify-center hover:border-primary transition-colors cursor-pointer group"
+          className="aspect-[4/4] rounded-xl border-2 border-dashed border-border flex items-center justify-center hover:border-primary transition-colors cursor-pointer group"
         >
           <span className="font-display text-lg font-semibold text-muted-foreground group-hover:text-primary transition-colors">
             See More →
