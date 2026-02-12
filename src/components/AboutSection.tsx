@@ -4,7 +4,7 @@ import expertiseCollage from "@/assets/expertise-collage.png";
 
 const AboutSection = () => {
   return (
-    <section id="about" className="relative py-24 overflow-hidden bg-[hsl(30,50%,95%)]">
+    <section id="about" className="relative py-12 overflow-hidden bg-[hsl(30,50%,95%)]">
       {/* Decorative background circles */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-10 left-10 w-64 h-64 rounded-full bg-[hsl(200,40%,90%)] opacity-40" />
