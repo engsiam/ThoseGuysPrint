@@ -46,13 +46,13 @@ const HeroSection = () => {
         >
           <a
             href="#quote"
-            className="bg-primary text-primary-foreground px-6 sm:px-10 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-lg hover:bg-primary/90 transition-colors"
+            className="bg-primary text-primary-foreground px-6 sm:px-10 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-lg hover:bg-primary/90 transition-colors whitespace-nowrap"
           >
             Become A Partner
           </a>
           <a
             href="#products"
-            className="border-2 border-primary text-primary px-6 sm:px-10 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-lg hover:bg-primary/10 transition-colors"
+            className="border-2 border-primary text-primary px-6 sm:px-10 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-lg hover:bg-primary/10 transition-colors whitespace-nowrap"
           >
             View Products
           </a>
