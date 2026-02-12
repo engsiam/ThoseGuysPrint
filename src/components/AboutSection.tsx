@@ -24,7 +24,7 @@ const AboutSection = () => {
             viewport={{ once: true }}
             className="relative h-[550px] flex items-center justify-center"
           >
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[380px] h-[320px] rounded-2xl overflow-hidden shadow-xl z-10">
+            <div className="absolute top-0 right-4 w-[380px] h-[320px] rounded-2xl overflow-hidden shadow-xl z-30">
               <img src={expertiseMain} alt="Team partnership" className="w-full h-full object-cover" />
             </div>
             <div className="absolute top-2 left-4 w-[220px] h-[200px] rounded-2xl overflow-hidden shadow-lg z-20">
