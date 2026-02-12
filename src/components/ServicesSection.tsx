@@ -53,7 +53,7 @@ const services = [
 
 const ServicesSection = () => {
   const [active, setActive] = useState(0);
-  const current = services[active];
+  const current = active >= 0 ? services[active] : null;
 
   const toggleMobile = (i: number) => {
     setActive(prev => (prev === i ? -1 : i));
@@ -151,6 +151,7 @@ const ServicesSection = () => {
           </div>
 
           {/* Content */}
+          {current && (
           <div className="flex-1 min-w-0">
             <motion.div
               key={active}
@@ -174,6 +175,7 @@ const ServicesSection = () => {
               </div>
             </motion.div>
           </div>
+          )}
         </motion.div>
       </div>
     </section>
