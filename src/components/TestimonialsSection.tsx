@@ -118,10 +118,14 @@ const TestimonialsSection = () => {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <ScrollColumn items={col1} duration={25} />
-          <ScrollColumn items={col2} duration={30} reverse />
-          <ScrollColumn items={col3} duration={28} />
+          <div className="hidden md:block">
+            <ScrollColumn items={col2} duration={30} reverse />
+          </div>
+          <div className="hidden md:block">
+            <ScrollColumn items={col3} duration={28} />
+          </div>
         </div>
       </div>
     </section>
