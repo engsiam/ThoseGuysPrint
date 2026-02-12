@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 
 import letterman from "@/assets/product-letterman.jpg";
+import seeMoreBg from "@/assets/see-more-bg.png";
 import bomber from "@/assets/product-bomber.jpg";
 import basketball from "@/assets/product-basketball.jpg";
 import hockey from "@/assets/product-hockey.jpg";
@@ -65,10 +66,12 @@ const ProductsSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.7 }}
-          className="aspect-[4/4] rounded-xl border-2 border-dashed border-border flex items-center justify-center hover:border-primary transition-colors cursor-pointer group"
+          className="aspect-[4/4] rounded-xl overflow-hidden relative flex items-center justify-center cursor-pointer group"
         >
-          <span className="font-display text-lg font-semibold text-muted-foreground group-hover:text-primary transition-colors">
-            See More →
+          <img src={seeMoreBg} alt="See more products" className="absolute inset-0 w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-black/50 group-hover:bg-black/40 transition-colors" />
+          <span className="relative font-display text-xl md:text-2xl font-bold text-white tracking-wider">
+            SEE MORE
           </span>
         </motion.a>
       </div>
