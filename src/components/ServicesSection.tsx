@@ -74,23 +74,23 @@ const ServicesSection = () => {
           className="flex flex-col lg:flex-row gap-8"
         >
           {/* Sidebar */}
-          <div className="lg:w-[320px] shrink-0 glass-card p-6 rounded-2xl">
-            <div className="flex items-center justify-between mb-6">
-              <span className="text-sm text-muted-foreground font-medium">Our Services</span>
-              <a href="#quote" className="text-sm text-foreground font-semibold hover:text-primary transition-colors">See all</a>
+          <div className="lg:w-[340px] shrink-0 rounded-2xl overflow-hidden bg-[hsl(160,30%,10%)] p-6">
+            <div className="flex items-center justify-between mb-8">
+              <span className="font-display text-lg font-bold text-white tracking-wide">Our Services</span>
+              <a href="#quote" className="text-xs text-primary font-semibold hover:text-primary/80 transition-colors uppercase tracking-wider">See all</a>
             </div>
             <nav className="flex flex-col gap-1">
               {services.map((s, i) => (
                 <button
                   key={s.title}
                   onClick={() => setActive(i)}
-                  className={`flex items-center gap-3 px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors ${
+                  className={`group flex items-center gap-3 px-4 py-3.5 rounded-xl text-left text-sm font-medium transition-all duration-200 ${
                     i === active
-                      ? "bg-primary text-primary-foreground"
-                      : "text-muted-foreground hover:text-foreground hover:bg-muted/30"
+                      ? "bg-primary text-primary-foreground shadow-lg shadow-primary/30"
+                      : "text-[hsl(0,0%,65%)] hover:text-white hover:bg-white/5"
                   }`}
                 >
-                  <s.icon className="w-5 h-5 shrink-0" />
+                  <s.icon className={`w-5 h-5 shrink-0 transition-transform duration-200 ${i === active ? "scale-110" : "group-hover:scale-110"}`} />
                   {s.title}
                 </button>
               ))}
