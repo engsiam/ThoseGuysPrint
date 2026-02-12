@@ -28,7 +28,7 @@ const WhyUsSection = () => {
         </motion.div>
 
         {/* Mobile: vertical timeline */}
-        <div className="lg:hidden flex flex-col items-center max-w-sm mx-auto">
+        <div className="lg:hidden flex flex-col items-start max-w-sm mx-auto">
           {reasons.map((reason, index) => (
             <motion.div
               key={reason.title}
