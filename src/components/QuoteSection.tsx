@@ -11,8 +11,8 @@ const QuoteSection = () => {
   };
 
   return (
-    <section id="quote" className="section-padding max-w-7xl mx-auto">
-      <div className="grid lg:grid-cols-2 gap-12 items-start">
+    <section id="quote" className="section-padding mx-auto max-w-7xl">
+      <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -55,15 +55,15 @@ const QuoteSection = () => {
           viewport={{ once: true }}
         >
           {submitted ? (
-            <div className="glass-card p-12 text-center">
+            <div className="glass-card p-8 text-center sm:p-12">
               <CheckCircle className="w-16 h-16 text-primary mx-auto mb-4" />
               <h3 className="font-display text-2xl font-bold mb-2">Thank You!</h3>
               <p className="text-muted-foreground">We'll get back to you within minutes.</p>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="glass-card p-8 space-y-5">
+            <form onSubmit={handleSubmit} className="glass-card space-y-5 p-6 sm:p-8">
               <h3 className="font-display text-2xl font-bold mb-2">Request Your Custom Quote</h3>
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
                   <label className="text-sm text-muted-foreground mb-1 block">First Name *</label>
                   <input
