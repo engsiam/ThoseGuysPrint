@@ -196,8 +196,10 @@ const executiveLeads: TeamMember[] = [
     role: "Co-Owner, Chief Business Development Officer",
     image: aboutImages.teamLeadTwo,
     socials: {
-      linkedin: "https://linkedin.com/in/david",
-      twitter: "https://twitter.com/david",
+      facebook: "https://facebook.com/stephen",
+      twitter: "https://twitter.com/stephen",
+      linkedin: "https://linkedin.com/in/stephen",
+      instagram: "https://instagram.com/stephen",
     },
   },
 ];
@@ -208,8 +210,10 @@ const executiveMembers: TeamMember[] = [
     role: "Graphic Designs Manager",
     image: aboutImages.teamMemberOne,
     socials: {
-      facebook: "#",
-      instagram: "#",
+      facebook: "https://facebook.com/stephen",
+      twitter: "https://twitter.com/stephen",
+      linkedin: "https://linkedin.com/in/stephen",
+      instagram: "https://instagram.com/stephen",
     },
   },
   {
@@ -217,7 +221,10 @@ const executiveMembers: TeamMember[] = [
     role: "Finance Manager",
     image: serviceSublimationThree,
     socials: {
-      linkedin: "#",
+      facebook: "https://facebook.com/stephen",
+      twitter: "https://twitter.com/stephen",
+      linkedin: "https://linkedin.com/in/stephen",
+      instagram: "https://instagram.com/stephen",
     },
   },
   {
@@ -225,10 +232,10 @@ const executiveMembers: TeamMember[] = [
     role: "Creatives Manager",
     image: aboutImages.teamMemberThree,
     socials: {
-      facebook: "#",
-      twitter: "#",
-      linkedin: "#",
-      instagram: "#",
+      facebook: "https://facebook.com/stephen",
+      twitter: "https://twitter.com/stephen",
+      linkedin: "https://linkedin.com/in/stephen",
+      instagram: "https://instagram.com/stephen",
     },
   },
 ];
