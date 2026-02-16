@@ -45,6 +45,7 @@ import {
   Twitter,
   Users,
 } from "lucide-react";
+import TrustedClients from "@/components/TrustedClients";
 
 // --- Types ---
 type IconCard = {
@@ -335,7 +336,6 @@ const AboutUs = () => {
             src={aboutImages.hero}
             alt="Hero Background"
             className="absolute inset-0 -z-10 h-full w-full object-cover"
-            // @ts-ignore - fetchPriority attribute support in React
             fetchPriority="high"
             loading="eager"
           />
@@ -755,45 +755,7 @@ const AboutUs = () => {
               Get in Touch
             </motion.a>
 
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.8, delay: 0.6 }}
-              className="mt-8 md:mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
-            >
-              <div className="flex -space-x-3">
-                {[
-                  clientPac,
-                  clientCgs,
-                  clientAccolades,
-                  clientStolzmead,
-                  clientMad,
-                ].map((src, i) => (
-                  <div
-                    key={i}
-                    className="w-8 h-8 sm:w-10 sm:h-10 rounded-full overflow-hidden bg-white border-2 border-[hsl(220,20%,20%)] shadow-md"
-                    style={{ zIndex: 5 - i }}
-                  >
-                    <img
-                      src={src}
-                      alt="Client logo"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                ))}
-              </div>
-              <div className="hidden sm:block w-[1px] h-10 bg-white/20" />
-              <div className="flex items-center gap-2">
-                <div className="flex text-[#f59e0b]">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} size={14} fill="currentColor" />
-                  ))}
-                </div>
-                <span className="text-xs sm:text-sm italic text-white/60">
-                  Trusted by Distributors
-                </span>
-              </div>
-            </motion.div>
+            <TrustedClients/>
           </div>
         </section>
 
