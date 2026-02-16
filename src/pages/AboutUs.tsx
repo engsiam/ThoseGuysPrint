@@ -1,49 +1,61 @@
-import badgeAsi from "@/assets/badge-asi.png";
-import badgeDistributor from "@/assets/badge-distributor.png";
-import badgeSage from "@/assets/badge-sage.png";
+import { motion } from "framer-motion";
+
+// Images Imports
 import clientAccolades from "@/assets/client-accolades.png";
 import clientCgs from "@/assets/client-cgs.png";
 import clientMad from "@/assets/client-mad.png";
-import expertiseCollage from "@/assets/Our-Mission-01-scaled.webp";
-import expertiseMain from "@/assets/Our-Capabilities-Snapshot.webp";
-import heroBg from "@/assets/hero-bg.jpg";
+import clientPac from "@/assets/client-pac.png";
+import clientStolzmead from "@/assets/client-stolzmead.png";
+import serviceSublimationOne from "@/assets/Image-with-logo-01.webp";
+import serviceSublimationThree from "@/assets/Image-with-logo-02.webp";
 import expertiseTeam from "@/assets/Image-with-logo-03.webp";
-import projectBasketball from "@/assets/project-basketball2.jpg";
 import projectFootball from "@/assets/Image-with-logo-04.webp";
 import projectSoccer from "@/assets/Image-with-logo-05.webp";
-import serviceSublimationOne from "@/assets/Image-with-logo-01.webp";
+import expertiseMain from "@/assets/Our-Capabilities-Snapshot.webp";
+import expertiseCollage from "@/assets/Our-Mission-01-scaled.webp";
 import ourStory from "@/assets/Our-Story-01-1-scaled.webp";
-import serviceSublimationThree from "@/assets/Image-with-logo-02.webp";
+import heroBg from "@/assets/Our-Story-Hero-Image-scaled.webp";
+import projectBasketball from "@/assets/project-basketball2.jpg";
+
+// Component Imports
 import CommonLayout from "@/components/CommonLayout";
-import { motion } from "framer-motion";
-import type { LucideIcon } from "lucide-react";
+
+// Icon Imports
 import {
   BadgeCheck,
-  Building2,
+  Building,
+  CircleHelp,
+  Clock,
   Droplets,
+  Facebook,
   Gem,
   Globe2,
-  Handshake,
+  GraduationCap,
+  Instagram,
   Linkedin,
+  Megaphone,
   Package,
+  School,
   Scissors,
   ShieldCheck,
   Sparkles,
   Star,
-  Truck,
+  Tag,
+  Trophy,
   Twitter,
   Users,
 } from "lucide-react";
 
+// --- Types ---
 type IconCard = {
   title: string;
   description: string;
-  icon: LucideIcon;
+  icon: any; // Using 'any' for LucideIcon to avoid type errors in some setups
 };
 
 type Pillar = {
   label: string;
-  icon: LucideIcon;
+  icon: any;
 };
 
 type Review = {
@@ -57,9 +69,15 @@ type TeamMember = {
   name: string;
   role: string;
   image: string;
+  socials?: {
+    facebook?: string;
+    twitter?: string;
+    linkedin?: string;
+    instagram?: string;
+  };
 };
 
-// Replace each image independently when you upload final assets.
+// --- Data ---
 const aboutImages = {
   hero: heroBg,
   ourStory: ourStory,
@@ -70,31 +88,31 @@ const aboutImages = {
   teamMemberOne: projectFootball,
   teamMemberTwo: projectBasketball,
   teamMemberThree: projectSoccer,
-} as const;
+};
 
 const values: IconCard[] = [
   {
-    title: "Trust and Quality",
+    title: "Trust and Loyalty",
     description:
-      "We enforce strict quality checks from first sample to final shipment.",
+      "We believe in honest communication and building lasting relationships with our distributors and partners",
     icon: BadgeCheck,
   },
   {
     title: "Efficiency and Reliability",
     description:
-      "Our production system is built for repeatable timing and consistency.",
+      "We deliver on our promises with consistent quality and on-time production for every order.",
     icon: Sparkles,
   },
   {
-    title: "Growth With Control",
+    title: "Creativity That Converts",
     description:
-      "We scale volume while maintaining finishing and fit standards.",
+      "We combine artistic excellence with practical solutions that help our clients achieve their goals.",
     icon: Gem,
   },
   {
-    title: "Global Reach With Local Touch",
+    title: "Global Reach with Local Touch",
     description:
-      "International execution with direct, responsive communication.",
+      "USA-based headquarters with worldwide production capabilities, delivering quality and consisteny.",
     icon: Globe2,
   },
 ];
@@ -113,7 +131,7 @@ const capabilities: IconCard[] = [
   {
     title: "Embroidery",
     description: "Premium quality stitching",
-    icon: Sparkles,
+    icon: CircleHelp,
   },
   {
     title: "Private Labeling",
@@ -128,99 +146,191 @@ const capabilities: IconCard[] = [
   {
     title: "Branding Support",
     description: "Marketing & design assistance",
-    icon: Truck,
+    icon: Megaphone,
   },
 ];
 
 const trustPillars: Pillar[] = [
-  { label: "Manufacturing", icon: Building2 },
-  { label: "Proven Results", icon: BadgeCheck },
-  { label: "Scalable Production", icon: Users },
-  { label: "Fast Service", icon: Sparkles },
-  { label: "On-Time Delivery", icon: Handshake },
+  { label: "Universities", icon: School },
+  { label: "Sports Teams", icon: Trophy },
+  { label: "Corporations", icon: Building },
+  { label: "Schools", icon: GraduationCap },
+  { label: "Designers", icon: Tag },
 ];
 
 const reviews: Review[] = [
   {
     logo: clientCgs,
     name: "Cindy Kelley",
-    company: "CGS Unlimited",
-    text: "Professional process and clear communication. The final production quality matched our sample perfectly.",
+    company: "Performance Award",
+    text: "Our league got these in time for opening day – the kids loved them! The quality was outstanding and the jerseys held up through the entire season",
   },
   {
     logo: clientMad,
     name: "Donna Beck",
     company: "Mad Promo LLC",
-    text: "Great turn times and reliable updates. We now run repeat projects with confidence.",
+    text: "We love how seamless the reordering process is. It’s saved us countless hours and helped maintain consistency across all our merchandise.",
   },
   {
     logo: clientAccolades,
-    name: "Dave Thomas",
-    company: "Accolades Inc.",
-    text: "They handled changes quickly without compromising quality. Strong support from pre-production to delivery.",
+    name: "Dena Thoman",
+    company: "Corporate Graphic Solutions",
+    text: "Not only did they help us create a completely custom jersey, but they went above and beyond and helped as much as they could with tracking without my request. I truly feel that they cared about my order as much as I did and that is rare to find these days!",
   },
 ];
 
 const executiveLeads: TeamMember[] = [
   {
-    name: "Stephen Reynolds Jr.",
-    role: "Founder / Managing Director",
+    name: "Stephen Reverri, Jr.",
+    role: "Co-Owner, Chief Executive Officer",
     image: aboutImages.teamLeadOne,
+    socials: {
+      facebook: "https://facebook.com/stephen",
+      twitter: "https://twitter.com/stephen",
+      linkedin: "https://linkedin.com/in/stephen",
+      instagram: "https://instagram.com/stephen",
+    },
   },
   {
-    name: "David Ques",
-    role: "Co-Founder / Production Director",
+    name: "David Quas",
+    role: "Co-Owner, Chief Business Development Officer",
     image: aboutImages.teamLeadTwo,
+    socials: {
+      linkedin: "https://linkedin.com/in/david",
+      twitter: "https://twitter.com/david",
+    },
   },
 ];
 
 const executiveMembers: TeamMember[] = [
   {
-    name: "Christian Nysteter",
-    role: "Head of Sales",
+    name: "Christian Nartatez",
+    role: "Graphic Designs Manager",
     image: aboutImages.teamMemberOne,
+    socials: {
+      facebook: "#",
+      instagram: "#",
+    },
   },
   {
     name: "Tracy Phillips",
-    role: "Operations Manager",
+    role: "Finance Manager",
     image: serviceSublimationThree,
+    socials: {
+      linkedin: "#",
+    },
   },
   {
     name: "Soleman Uddin",
-    role: "Lead Designer",
+    role: "Creatives Manager",
     image: aboutImages.teamMemberThree,
+    socials: {
+      facebook: "#",
+      twitter: "#",
+      linkedin: "#",
+      instagram: "#",
+    },
   },
 ];
 
+// --- Animations ---
 const fadeInUp = {
   initial: { opacity: 0, y: 22 },
   whileInView: { opacity: 1, y: 0 },
   transition: { duration: 0.5 },
-  viewport: { once: true, amount: 0.2 },
-} as const;
+  viewport: { once: true, amount: 0.1, margin: "-50px" },
+};
 
 const fadeInLeft = {
   initial: { opacity: 0, x: -22 },
   whileInView: { opacity: 1, x: 0 },
   transition: { duration: 0.5 },
   viewport: { once: true, amount: 0.2 },
-} as const;
+};
 
 const fadeInRight = {
   initial: { opacity: 0, x: 22 },
   whileInView: { opacity: 1, x: 0 },
   transition: { duration: 0.5 },
   viewport: { once: true, amount: 0.2 },
-} as const;
+};
 
+// --- Helper Components ---
+
+// 1. TeamMemberCard Component (Mobile Responsive + Lazy Load)
+const TeamMemberCard = ({
+  member,
+  delay,
+}: {
+  member: TeamMember;
+  delay: number;
+}) => {
+  const socialIcons = [
+    { key: "facebook", icon: Facebook, url: member.socials?.facebook },
+    { key: "twitter", icon: Twitter, url: member.socials?.twitter },
+    { key: "linkedin", icon: Linkedin, url: member.socials?.linkedin },
+    { key: "instagram", icon: Instagram, url: member.socials?.instagram },
+  ];
+
+  return (
+    <motion.article
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5, delay }}
+      viewport={{ once: true, amount: 0.2 }}
+      className="flex flex-col items-center text-center w-full"
+    >
+      <div className="w-full max-w-[260px] sm:max-w-[320px] overflow-hidden rounded-[2rem] bg-gray-200 shadow-md transition-transform duration-300 hover:scale-[1.02]">
+        <img
+          src={member.image}
+          alt={member.name}
+          className="aspect-square h-full w-full object-cover"
+          loading="lazy"
+          width="320"
+          height="320"
+        />
+      </div>
+      <h3 className="mt-5 font-display text-xl sm:text-2xl font-bold text-[#111827]">
+        {member.name}
+      </h3>
+      <p className="mt-1 text-sm text-[#4b5563] px-2">{member.role}</p>
+
+      {/* Dynamic Social Icons */}
+      <div className="mt-4 flex gap-3">
+        {socialIcons.map((social) =>
+          social.url ? (
+            <a
+              key={social.key}
+              href={social.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex h-8 w-8 items-center justify-center rounded-full border border-[#08a045] text-[#08a045] transition-all hover:bg-[#08a045] hover:text-white"
+              aria-label={social.key}
+            >
+              <social.icon size={16} strokeWidth={2} />
+            </a>
+          ) : null,
+        )}
+      </div>
+    </motion.article>
+  );
+};
+
+// 2. Main AboutUs Component
 const AboutUs = () => {
   return (
     <CommonLayout>
       <div className="bg-[#f5f7f8] text-[#0f172a]">
+        {/* Hero Section */}
         <section className="relative isolate overflow-hidden">
-          <div
-            className="absolute inset-0 bg-cover bg-center"
-            style={{ backgroundImage: `url(${aboutImages.hero})` }}
+          {/* LCP Optimized Hero Image: Rendered as IMG tag for priority loading */}
+          <img
+            src={aboutImages.hero}
+            alt="Hero Background"
+            className="absolute inset-0 -z-10 h-full w-full object-cover"
+            // @ts-ignore - fetchPriority attribute support in React
+            fetchPriority="high"
+            loading="eager"
           />
           <div className="absolute inset-0 bg-black/55" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-black/55" />
@@ -230,7 +340,7 @@ const AboutUs = () => {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55 }}
-              className="max-w-3xl font-display text-3xl font-semibold leading-tight text-white sm:text-4xl md:text-5xl"
+              className="max-w-3xl font-display text-3xl font-semibold leading-tight text-white sm:text-4xl md:text-7xl"
             >
               Trusted by Distributors,
               <br />
@@ -240,9 +350,10 @@ const AboutUs = () => {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1, duration: 0.5 }}
-              className="mt-4 text-sm text-white/85 sm:text-base"
+              className="mt-4 text-lg text-white/85 sm:text-base md:text-lg"
             >
-              Premium custom apparel manufacturing partner
+              Supplying high-performance custom apparel with speed, quality,{" "}
+              <br className="hidden sm:block" /> and heart— since 2016.
             </motion.p>
             <motion.a
               initial={{ opacity: 0, y: 16 }}
@@ -251,30 +362,32 @@ const AboutUs = () => {
               href="#quote"
               className="mt-6 inline-flex items-center rounded-full bg-primary px-7 py-2.5 text-sm font-semibold text-white hover:bg-primary/90"
             >
-              Get Quote
+              Contact us
             </motion.a>
           </div>
         </section>
 
-        <section id="our-story" className="bg-white py-14 sm:py-16 md:py-20">
+        {/* Our Story Section */}
+        <section id="our-story" className="bg-white py-12 sm:py-16 md:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div className="grid items-start gap-8 md:gap-10 lg:grid-cols-[0.95fr_1.1fr]">
               <motion.div
                 {...fadeInLeft}
-                className="overflow-hidden p-3"
+                className="overflow-hidden p-1 sm:p-3"
               >
                 <img
                   src={aboutImages.ourStory}
                   alt="Our Story"
-                  className="h-full w-full rounded-2xl object-cover sm:h-[320px] lg:h-full"
+                  className="h-full w-full rounded-2xl object-cover min-h-[250px] sm:h-[320px] lg:h-full"
+                  loading="lazy"
                 />
               </motion.div>
 
               <motion.div {...fadeInRight}>
-                <h2 className="font-display text-3xl font-semibold text-[#111827] sm:text-4xl">
+                <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl">
                   Our Story
                 </h2>
-                <p className="mt-4 text-sm leading-7 text-[#374151] sm:text-[15px]">
+                <p className="mt-4 text-sm font-bold leading-7 text-[#374151] sm:text-[15px]">
                   It Starts with Raising the Bar—Not Following It How It All
                   Began
                 </p>
@@ -293,7 +406,7 @@ const AboutUs = () => {
                   toward their mission. We found that everyone hated dealing
                   with the missed deadlines, wrong orders, inflated pricing—and
                   the worst offender of all: vendors who didn’t listen. We felt
-                  that pain too. Repeatedly
+                  that pain too. Repeatedly.
                 </p>
               </motion.div>
             </div>
@@ -303,92 +416,112 @@ const AboutUs = () => {
               className="mt-7 space-y-4 text-sm leading-7 text-[#4b5563] sm:mt-8 sm:text-[15px]"
             >
               <p>
-                So one day, we asked the obvious question: Why don’t we just
-                make the apparel ourselves? </p>
-                <p>
-                It took time and a lot of work, but
-                eventually we were creating custom apparel for our
-                groups—accurately, on-time, and without the drama. Word traveled
-                fast. Soon small restaurants, family businesses, and community
-                groups were reaching out, all looking for what we had
-                accidentally perfected: a genuinely stress-free, personable,
-                “white glove” experience.</p>
-                <p>
-                
-                 As we grew, we streamlined our
-                production processes, cut unnecessary overhead, and invested in
-                technology. We thought outside the box for our decoration
-                methods. The results? Higher quality, lower cost, faster
-                turnaround—no guesswork, no surprises.</p>
-                <p>
-                 But our favorite part?
-                Blending art, design, and decoration techniques to help every
-                project feel right—making lifestyle-grade apparel that people
-                love wearing around town, proudly showing off their brand in the
-                wild. </p>
-                <p>
-                What began as two kids in the Hudson Valley trying to fix
-                a frustrating problem has grown into a business serving the
-                globe through our distributor networks. </p>
-              
-                <p>
-                We’re Those Guys who
-                believe every dream deserves to be seen. And we’re here to make
-                sure yours is. </p>
-                <p>
-                No surprises. No delays. Ever. Just message or
-                call us about your project—we’ll handle the rest. It’s that
-                easy. — Steve & Dave Founders, Those Guys Print
+                So one day, we asked the obvious question:{" "}
+                <span className="font-bold">
+                  Why don’t we just make the apparel ourselves?
+                </span>
+              </p>
+              <p>
+                It took time and a lot of work, but eventually we were creating
+                custom apparel for our groups—accurately, on-time, and without
+                the drama. Word traveled fast. Soon small restaurants, family
+                businesses, and community groups were reaching out, all looking
+                for what we had accidentally perfected: a genuinely stress-free,
+                personable, “white glove” experience.
+              </p>
+              <p>
+                As we grew, we streamlined our production processes, cut
+                unnecessary overhead, and invested in technology. We thought
+                outside the box for our decoration methods. The results? Higher
+                quality, lower cost, faster turnaround—no guesswork, no
+                surprises.
+              </p>
+              <p>
+                But our favorite part? Blending art, design, and decoration
+                techniques to help every project feel right—making
+                lifestyle-grade apparel that people love wearing around town,
+                proudly showing off their brand in the wild.
+              </p>
+              <p>
+                What began as two kids in the Hudson Valley trying to fix a
+                frustrating problem has grown into a business serving the globe
+                through our distributor networks.
+              </p>
+              <p>
+                We’re Those Guys who believe every dream deserves to be seen.
+                And we’re here to make sure yours is.
+              </p>
+              <p>
+                <span className="font-bold">
+                  No surprises. No delays. Ever.
+                </span>{" "}
+                <br /> Just message or call us about your project{" "}
+                <span className="font-bold">—we’ll handle the rest.</span>{" "}
+                <br /> It’s that easy.
+              </p>
+              <p>
+                <span className="font-bold"> — Steve & Dave</span> <br />
+                Founders, Those Guys Print
               </p>
             </motion.div>
           </div>
         </section>
 
+        {/* Our Mission Section */}
         <section
           id="our-mission"
-          className="bg-[#f4ecf7] py-14 sm:py-16 md:py-20"
+          className="bg-[#f4ecf7] py-12 sm:py-16 md:py-20"
         >
           <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:px-6 md:gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
             <motion.div {...fadeInLeft} className="space-y-8">
               <div>
-                <h2 className="font-display text-3xl font-semibold text-[#111827] sm:text-4xl">
+                <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl">
                   Our Mission
                 </h2>
                 <p className="mt-3 text-sm leading-7 text-[#374151] sm:text-[15px]">
-                  Those Guys Print is driven by a mission to inspire. As a leading manufacturer and marketer of high-performance team sportswear, we serve teams, coaches, athletes, fans, and corporate organizations. We provide a complete source for performance and athletic apparel and uniforms, from head to toe.
+                  Those Guys Print is driven by a mission to inspire. As a
+                  leading manufacturer and marketer of high-performance team
+                  sportswear, we serve teams, coaches, athletes, fans, and
+                  corporate organizations. We provide a complete source for
+                  performance and athletic apparel and uniforms, from head to
+                  toe.
                 </p>
               </div>
               <div>
-                <h3 className="font-display text-3xl font-semibold text-[#111827] sm:text-4xl">
+                <h3 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl">
                   Our Vision
                 </h3>
                 <p className="mt-3 text-sm leading-7 text-[#374151] sm:text-[15px]">
-                 Empowering creativity through innovative apparel creation and decorative solutions, Those Guys Print envisions a world where every idea finds expression with precision and impact. We strive to be a trusted partner in transforming visions into tangible realities, fostering inspiration and excellence in every garment we produce.
+                  Empowering creativity through innovative apparel creation and
+                  decorative solutions, Those Guys Print envisions a world where
+                  every idea finds expression with precision and impact. We
+                  strive to be a trusted partner in transforming visions into
+                  tangible realities, fostering inspiration and excellence in
+                  every garment we produce.
                 </p>
               </div>
             </motion.div>
 
-            <motion.div
-              {...fadeInRight}
-              className="overflow-hidden p-3"
-            >
+            <motion.div {...fadeInRight} className="overflow-hidden p-1 sm:p-3">
               <img
                 src={aboutImages.missionVision}
                 alt="Mission and vision visual"
                 className="h-[260px] w-full rounded-3xl object-cover sm:h-[320px] lg:h-[340px]"
+                loading="lazy"
               />
             </motion.div>
           </div>
         </section>
 
+        {/* Our Values Section */}
         <section
           id="our-values"
-          className="bg-[#e9f3e3] py-14 sm:py-16 md:py-20"
+          className="bg-[#e9f3e3] py-12 sm:py-16 md:py-20"
         >
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <motion.h2
               {...fadeInUp}
-              className="text-center font-display text-3xl font-semibold text-[#111827] sm:text-4xl"
+              className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center"
             >
               Our Values
             </motion.h2>
@@ -418,14 +551,15 @@ const AboutUs = () => {
           </div>
         </section>
 
+        {/* Capabilities Section */}
         <section
           id="capabilities"
-          className="bg-[#f8fafc] py-14 sm:py-16 md:py-20"
+          className="bg-[#f8fafc] py-12 sm:py-16 md:py-20"
         >
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <motion.h2
               {...fadeInUp}
-              className="text-center font-display text-3xl font-semibold text-[#111827] sm:text-4xl"
+              className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center"
             >
               Our Capabilities Snapshot
             </motion.h2>
@@ -439,15 +573,15 @@ const AboutUs = () => {
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.42, delay: index * 0.05 }}
                     viewport={{ once: true, amount: 0.2 }}
-                    className="rounded-md border border-[#d5d8de] bg-white p-4 shadow-[0_2px_8px_rgba(0,0,0,0.03)]"
+                    className="flex min-h-[190px] flex-col items-center justify-center rounded-2xl border border-[#d7dbe2] bg-[#f8f9fb] px-5 py-8 text-center shadow-[0_2px_8px_rgba(0,0,0,0.06)]"
                   >
-                    <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-primary/15 text-primary">
-                      <capability.icon size={16} />
+                    <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#08a045] text-white">
+                      <capability.icon size={24} strokeWidth={2.25} />
                     </span>
-                    <h3 className="mt-3 font-display text-lg font-semibold text-[#111827]">
+                    <h3 className="mt-5 font-sans text-xl font-semibold leading-[1.2] text-[#334e68] sm:text-md">
                       {capability.title}
                     </h3>
-                    <p className="mt-1 text-sm leading-6 text-[#4b5563]">
+                    <p className="mt-3 font-sans text-base leading-[1.35] text-[#52606d] sm:text-base">
                       {capability.description}
                     </p>
                   </motion.article>
@@ -462,25 +596,27 @@ const AboutUs = () => {
                   src={aboutImages.capabilities}
                   alt="Capabilities"
                   className="h-[260px] w-full rounded-md object-cover sm:h-[340px] lg:h-full"
+                  loading="lazy"
                 />
               </motion.div>
             </div>
           </div>
         </section>
 
-        <section id="leaders" className="bg-[#f3f5f8] py-14 sm:py-16 md:py-20">
+        {/* Leaders / Trust Section */}
+        <section id="leaders" className="bg-[#f3f5f8] py-12 sm:py-16 md:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <motion.div {...fadeInUp} className="text-center">
-              <h2 className="font-display text-3xl font-semibold text-[#111827] sm:text-4xl">
+              <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center">
                 Trusted by Industry Leaders
               </h2>
               <p className="mt-3 text-sm text-[#6b7280]">
-                Consistent quality and predictable delivery for
-                distributor-focused programs.
+                Join hundreds of satisfied distributors and organizations who
+                trust us with their custom apparel needs
               </p>
             </motion.div>
 
-            <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:mt-8 lg:grid-cols-5">
+            <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-2 lg:mt-8 lg:grid-cols-5">
               {trustPillars.map((pillar, index) => (
                 <motion.div
                   key={pillar.label}
@@ -490,7 +626,7 @@ const AboutUs = () => {
                   viewport={{ once: true, amount: 0.2 }}
                   className="rounded-lg border border-[#d5dae1] bg-white p-4 text-center"
                 >
-                  <pillar.icon className="mx-auto h-4 w-4 text-[#6b7280]" />
+                  <pillar.icon className="mx-auto h-8 w-8 text-[#6b7280]" />
                   <p className="mt-2 text-xs font-medium uppercase tracking-[0.1em] text-[#6b7280]">
                     {pillar.label}
                   </p>
@@ -514,6 +650,7 @@ const AboutUs = () => {
                         src={review.logo}
                         alt={review.company}
                         className="h-full w-full object-cover"
+                        loading="lazy"
                       />
                     </div>
                     <div>
@@ -535,30 +672,61 @@ const AboutUs = () => {
               ))}
             </div>
 
+            {/* Stats Row - Responsive Card/Pill Shape */}
             <motion.div
               {...fadeInUp}
-              className="mx-auto mt-7 flex w-fit flex-wrap items-center justify-center gap-3 rounded-full border border-[#d5dae1] bg-white px-5 py-2 lg:mt-8"
+              className="mx-auto mt-8 flex w-full max-w-[300px] flex-col items-center justify-center gap-5 rounded-3xl bg-white p-6 shadow-[0_2px_15px_rgba(0,0,0,0.06)] sm:max-w-none sm:w-fit sm:flex-row sm:gap-0 sm:rounded-full sm:px-10 sm:py-5"
             >
-              <span className="text-xs font-semibold text-[#111827]">
-                1000+ Designs
-              </span>
-              <span className="text-[#cbd5e1]">•</span>
-              <span className="text-xs font-semibold text-[#111827]">
-                90% Repeat Orders
-              </span>
-              <span className="text-[#cbd5e1]">•</span>
-              <span className="text-xs font-semibold text-[#111827]">
-                Global Reach
-              </span>
+              {/* Item 1: Clients */}
+              <div className="flex items-center gap-3 sm:pr-8">
+                <Users className="h-6 w-6 text-[#111827]" strokeWidth={2.5} />
+                <p className="text-sm font-medium text-[#6b7280]">
+                  <span className="mr-1 text-xl font-bold text-[#111827]">
+                    1000+
+                  </span>
+                  Happy Clients
+                </p>
+              </div>
+
+              {/* Dividers */}
+              <div className="h-px w-full bg-gray-100 sm:hidden" />
+              <div className="hidden h-6 w-px bg-gray-300 sm:block" />
+
+              {/* Item 2: Experience */}
+              <div className="flex items-center gap-3 sm:px-8">
+                <Clock className="h-6 w-6 text-[#111827]" strokeWidth={2.5} />
+                <p className="text-sm font-medium text-[#6b7280]">
+                  <span className="mr-1 text-xl font-bold text-[#111827]">
+                    10+
+                  </span>
+                  Years Experience
+                </p>
+              </div>
+
+              {/* Dividers */}
+              <div className="h-px w-full bg-gray-100 sm:hidden" />
+              <div className="hidden h-6 w-px bg-gray-300 sm:block" />
+
+              {/* Item 3: Global Reach */}
+              <div className="flex items-center gap-3 sm:pl-8">
+                <Globe2 className="h-6 w-6 text-[#111827]" strokeWidth={2.5} />
+                <p className="text-sm font-medium text-[#6b7280]">
+                  <span className="mr-1 text-xl font-bold text-[#111827]">
+                    Global
+                  </span>
+                  Reach
+                </p>
+              </div>
             </motion.div>
           </div>
         </section>
 
+        {/* Quote / CTA Section */}
         <section id="quote" className="bg-[#1f1a1f] py-14 sm:py-16">
           <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
             <motion.h2
               {...fadeInUp}
-              className="font-display text-3xl font-semibold text-white sm:text-4xl"
+              className="font-display text-3xl font-semibold text-white md:text-6xl text-center"
             >
               Let&apos;s Talk Custom Apparel
             </motion.h2>
@@ -566,8 +734,9 @@ const AboutUs = () => {
               {...fadeInUp}
               className="mx-auto mt-3 max-w-2xl text-sm text-white/75"
             >
-              Ready to start your next custom apparel project? Our team is here
-              to support your designs, timelines, and growth goals.
+              Ready to bring your custom apparel vision to life? Our team is
+              here to help you create high-quality, impactful products that your
+              customers will love
             </motion.p>
 
             <motion.a
@@ -576,112 +745,112 @@ const AboutUs = () => {
               onClick={(event) => event.preventDefault()}
               className="mt-7 inline-flex items-center rounded-full bg-white px-7 py-2.5 text-sm font-semibold text-[#111827] hover:bg-white/90"
             >
-              Let&apos;s Connect
+              Get in Touch
             </motion.a>
 
             <motion.div
-              {...fadeInUp}
-              className="mt-7 flex items-center justify-center gap-2"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.8, delay: 0.6 }}
+              className="mt-8 md:mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
             >
-              {[
-                clientCgs,
-                clientMad,
-                clientAccolades,
-                badgeAsi,
-                badgeSage,
-                badgeDistributor,
-              ].map((logo, index) => (
-                <div
-                  key={index}
-                  className="h-7 w-7 overflow-hidden rounded-full border border-white/20 bg-white p-1"
-                >
-                  <img
-                    src={logo}
-                    alt="Client logo"
-                    className="h-full w-full object-cover"
-                  />
-                </div>
-              ))}
-              <div className="ml-2 flex text-[#f59e0b]">
-                {[...Array(5)].map((_, starIndex) => (
-                  <Star key={starIndex} size={12} fill="currentColor" />
+              <div className="flex -space-x-3">
+                {[
+                  clientPac,
+                  clientCgs,
+                  clientAccolades,
+                  clientStolzmead,
+                  clientMad,
+                ].map((src, i) => (
+                  <div
+                    key={i}
+                    className="w-8 h-8 sm:w-10 sm:h-10 rounded-full overflow-hidden bg-white border-2 border-[hsl(220,20%,20%)] shadow-md"
+                    style={{ zIndex: 5 - i }}
+                  >
+                    <img
+                      src={src}
+                      alt="Client logo"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                 ))}
+              </div>
+              <div className="hidden sm:block w-[1px] h-10 bg-white/20" />
+              <div className="flex items-center gap-2">
+                <div className="flex text-[#f59e0b]">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} size={14} fill="currentColor" />
+                  ))}
+                </div>
+                <span className="text-xs sm:text-sm italic text-white/60">
+                  Trusted by Distributors
+                </span>
               </div>
             </motion.div>
           </div>
         </section>
 
+        {/* Executive Team Section */}
         <section
           id="executive-team"
-          className="bg-[#dcecf8] py-14 sm:py-16 md:py-20"
+          className="relative overflow-hidden bg-[#dcecf8] py-14 sm:py-16 md:py-20"
         >
-          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          {/* Decorative lines */}
+          <div className="pointer-events-none absolute inset-0 mx-auto max-w-5xl opacity-30">
+            {/* <svg
+              className="h-full w-full"
+              viewBox="0 0 1000 800"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M250 350 C 250 450, 150 450, 150 550"
+                stroke="#08a045"
+                strokeWidth="2"
+                strokeDasharray="6 6"
+              />
+              <path
+                d="M750 350 C 750 450, 500 450, 500 550"
+                stroke="#08a045"
+                strokeWidth="2"
+                strokeDasharray="6 6"
+              />
+              <path
+                d="M750 350 C 750 450, 850 450, 850 550"
+                stroke="#08a045"
+                strokeWidth="2"
+                strokeDasharray="6 6"
+              />
+            </svg> */}
+          </div>
+
+          <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <motion.h2
               {...fadeInUp}
-              className="text-center font-display text-3xl font-semibold text-[#111827] sm:text-4xl"
+              className="font-display text-4xl font-bold text-black md:text-6xl text-center tracking-tight"
             >
               Executive Team
             </motion.h2>
 
-            <div className="mx-auto mt-9 grid max-w-3xl gap-8 sm:grid-cols-2 lg:mt-10">
+            {/* Leaders Row */}
+            <div className="mx-auto mt-12 grid max-w-3xl gap-x-12 gap-y-12 sm:grid-cols-2 lg:mt-16 justify-items-center">
               {executiveLeads.map((member, index) => (
-                <motion.article
-                  key={member.name}
-                  initial={{ opacity: 0, y: 16 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.42, delay: index * 0.08 }}
-                  viewport={{ once: true, amount: 0.2 }}
-                  className="text-center"
-                >
-                  <div className="mx-auto w-full max-w-[240px] overflow-hidden rounded-lg border border-[#b9d2e7] bg-white p-2">
-                    <img
-                      src={member.image}
-                      alt={member.name}
-                      className="h-[230px] w-full rounded object-cover sm:h-[250px]"
-                    />
-                  </div>
-                  <p className="mt-3 font-display text-lg font-semibold text-[#111827] sm:text-xl">
-                    {member.name}
-                  </p>
-                  <p className="mt-1 text-xs uppercase tracking-[0.12em] text-[#6b7280]">
-                    {member.role}
-                  </p>
-                  <div className="mt-2 flex justify-center gap-2 text-primary">
-                    <Linkedin size={15} />
-                    <Twitter size={15} />
-                  </div>
-                </motion.article>
+                <TeamMemberCard
+                  key={index}
+                  member={member}
+                  delay={index * 0.1}
+                />
               ))}
             </div>
 
-            <div className="mx-auto mt-9 grid max-w-4xl gap-8 sm:grid-cols-3 lg:mt-10">
+            {/* Members Row */}
+            <div className="mx-auto mt-12 grid max-w-5xl gap-x-8 gap-y-12 sm:grid-cols-3 lg:mt-16 justify-items-center">
               {executiveMembers.map((member, index) => (
-                <motion.article
-                  key={member.name}
-                  initial={{ opacity: 0, y: 16 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.42, delay: index * 0.07 }}
-                  viewport={{ once: true, amount: 0.2 }}
-                  className="text-center"
-                >
-                  <div className="mx-auto w-full max-w-[180px] overflow-hidden rounded-lg border border-[#b9d2e7] bg-white p-2">
-                    <img
-                      src={member.image}
-                      alt={member.name}
-                      className="h-[160px] w-full rounded object-cover sm:h-[170px]"
-                    />
-                  </div>
-                  <p className="mt-3 font-display text-lg font-semibold text-[#111827]">
-                    {member.name}
-                  </p>
-                  <p className="mt-1 text-xs uppercase tracking-[0.12em] text-[#6b7280]">
-                    {member.role}
-                  </p>
-                  <div className="mt-2 flex justify-center gap-2 text-primary">
-                    <Linkedin size={14} />
-                    <Twitter size={14} />
-                  </div>
-                </motion.article>
+                <TeamMemberCard
+                  key={index}
+                  member={member}
+                  delay={0.2 + index * 0.1}
+                />
               ))}
             </div>
           </div>
