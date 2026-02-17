@@ -44,16 +44,16 @@ const TrustedClients = () => {
       </div>
 
       {/* 2. Divider (Hidden on Mobile) */}
-      <div className="hidden sm:block w-[1px] h-10 bg-white/20" />
+      <div className="hidden sm:block w-[1px] h-10 bg-white" />
 
       {/* 3. Rating & Text */}
-      <div className="flex items-center gap-2">
-        <div className="flex text-[#f59e0b]">
+      <div className="flex gap-2 flex-col">
+        <div className="flex text-[#f59e0b] text-left">
           {[...Array(5)].map((_, i) => (
             <Star key={i} size={14} fill="currentColor" />
           ))}
         </div>
-        <span className="text-xs sm:text-sm italic text-white/60">
+        <span className="text-xs sm:text-sm italic text-white">
           Trusted by Distributors
         </span>
       </div>
