@@ -1,27 +1,15 @@
 import CommonLayout from "@/components/CommonLayout";
 import { animate, motion, useInView } from "framer-motion";
 import React, { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
+import type { LucideIcon } from "lucide-react";
 
 // --- Assets Imports ---
 import heroBg from "@/assets/hero-bg.jpg";
 // Product Images
-import AmericanFootball from "@/assets/AmericanFootball-Cat-01-1.webp";
-import Athletic from "@/assets/Athletic-Shorts-2.webp";
-import BaseBall from "@/assets/BaseBall-Cat-01.webp";
-import BasketBall from "@/assets/BasketBall-Cat-01.webp";
-import Bomber from "@/assets/Bomber-Jacket.webp";
 import FP07 from "@/assets/FP07-1.webp";
-import BaseBalls from "@/assets/Group-1321314789.webp";
 import sliderOne from "@/assets/Group-1321314790.webp";
-import Hockey from "@/assets/Hockey-Cat-01-1.webp";
-import LettermanJacket from "@/assets/LettermanJacket-Cat-01.webp";
-import Soccer from "@/assets/Soccer-Cat-01.webp";
 import TransformationProcess from "@/assets/TransformationProcess-002.webp";
-import Tshirt from "@/assets/Tshirt-Cat-01.webp";
-import Hoodiemaster from "@/assets/Up01-Hoodie.webp";
-import Lacrosse from "@/assets/Up01-Lacrosse.webp";
-import Polos from "@/assets/Up01-Polos.webp";
-import WorkWears from "@/assets/Work-Wears.webp";
 // Project Images
 
 import f2jack from "@/assets/F1-Jack-2026.webp";
@@ -38,6 +26,7 @@ import BrandSlider from "@/components/BrandSlider";
 import Contact from "@/components/ContactSection";
 import SupportSection from "@/components/SupportSection";
 import TrustedClients from "@/components/TrustedClients";
+import { catalogProducts } from "@/data/catalogProducts";
 import {
   Clock3,
   Headphones,
@@ -47,12 +36,6 @@ import {
   Star,
   Tag,
 } from "lucide-react";
-
-// --- Types ---
-type ProductTile = {
-  name: string;
-  image: string;
-};
 
 type ProjectCard = {
   title: string;
@@ -65,30 +48,10 @@ type ProjectCard = {
 type SupportItem = {
   title: string;
   description: string;
-  icon: any;
+  icon: LucideIcon;
 };
 
 // --- Data ---
-const highlightedProducts: ProductTile[] = [
-  { name: "Letterman", image: LettermanJacket },
-  { name: "Bomber", image: Bomber },
-  { name: "F1 Jacket", image: f2jack },
-  { name: "Softshell", image: Softshell },
-  { name: "Puffer", image: Puffer },
-  { name: "Baseball", image: BaseBall },
-  { name: "Basketball", image: BasketBall },
-  { name: "Soccer", image: Soccer },
-  { name: "Football", image: AmericanFootball },
-  { name: "Hockey", image: Hockey },
-  { name: "WorkWears", image: WorkWears },
-  { name: "BaseBalls", image: BaseBalls },
-  { name: "Lacrosse", image: Lacrosse },
-  { name: "Polos", image: Polos },
-  { name: "Athletic", image: Athletic },
-  { name: "Hoodiemaster", image: Hoodiemaster },
-  { name: "Tshirt", image: Tshirt },
-];
-
 const featuredProjects: ProjectCard[] = [
   {
     title: "Greystar Polo Collection",
@@ -322,29 +285,38 @@ const Portfolio = () => {
             </div>
 
             <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
-              {highlightedProducts.map((item, index) => (
+              {catalogProducts.map((item, index) => (
                 <motion.div
-                  key={item.name}
+                  key={item.slug}
                   initial={{ opacity: 0, scale: 0.95 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   transition={{ delay: index * 0.05 }}
                   viewport={{ once: true, margin: "-50px" }}
-                  className="group relative flex flex-col items-center overflow-hidden rounded-xl bg-white p-2 shadow-sm transition-all hover:shadow-md border border-gray-100 hover:border-primary/30"
+                  className="h-full"
                 >
-                  {/* Card Background Decoration */}
-                  <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/diagonal-stripes.png')] opacity-[0.03]" />
+                  <Link
+                    to={`/${item.slug}`}
+                    className="group relative block h-full overflow-hidden rounded-xl border border-gray-100 bg-white p-2 shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-md"
+                  >
+                    <div className="pointer-events-none absolute inset-0 bg-[repeating-linear-gradient(-45deg,rgba(6,182,212,0.06),rgba(6,182,212,0.06)_2px,transparent_2px,transparent_10px)] opacity-40" />
 
-                  <div className="relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-lg bg-gray-50 transition-colors group-hover:bg-[#e6f4ea]">
-                    <img
-                      src={item.image}
-                      alt={item.name}
-                      className="h-full w-full object-contain p-2 transition-transform duration-300 group-hover:scale-110"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div className="absolute bottom-3 w-11/12 rounded bg-[#333] py-1.5 text-center text-[10px] font-bold uppercase tracking-wider text-white shadow-lg transition-colors group-hover:bg-primary">
-                    {item.name}
-                  </div>
+                    <div className="relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-lg bg-gray-50 transition-colors group-hover:bg-[#e6f4ea]">
+                      <div className="absolute inset-0 bg-primary/15 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                      <img
+                        src={item.image}
+                        alt={item.cardLabel}
+                        className="h-full w-full object-contain p-2 transition-transform duration-300 group-hover:scale-110"
+                        loading="lazy"
+                      />
+                      <span className="absolute left-3 top-3 rounded bg-black/75 px-2 py-1 text-[9px] font-bold uppercase tracking-[0.12em] text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+                        View Details
+                      </span>
+                    </div>
+
+                    <div className="absolute bottom-3 left-1/2 w-[88%] -translate-x-1/2 rounded bg-[#5b5f66] py-1.5 text-center font-display text-xl font-semibold uppercase leading-none tracking-[0.04em] text-white transition-colors group-hover:bg-primary">
+                      {item.cardLabel}
+                    </div>
+                  </Link>
                 </motion.div>
               ))}
             </div>

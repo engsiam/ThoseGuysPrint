@@ -69,8 +69,8 @@ const Navbar = () => {
               </a>
             ))}
             <a
-              href="/"
-              onClick={(e) => handleNavClick(e, "/")}
+              href="/contact"
+              onClick={(e) => handleNavClick(e, "/contact")}
               className="ml-2 cursor-pointer rounded-full bg-primary px-10 py-3 font-display text-md uppercase leading-none tracking-[0.04em] text-primary-foreground transition-colors hover:bg-primary/90"
             >
               Start Your Order
@@ -108,8 +108,8 @@ const Navbar = () => {
                 </a>
               ))}
               <a
-                href="/"
-                onClick={(e) => handleNavClick(e, "/")}
+                href="/contact"
+                onClick={(e) => handleNavClick(e, "/contact")}
                 className="mt-3 block cursor-pointer rounded-full bg-primary px-6 py-3 text-center font-display text-md uppercase leading-none tracking-[0.04em] text-primary-foreground transition-colors hover:bg-primary/90"
               >
                 Start Your Order
