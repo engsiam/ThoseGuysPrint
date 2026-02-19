@@ -4,26 +4,31 @@ import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 
-import projectBaseball from "@/assets/project-baseball.jpg";
-import projectFootball from "@/assets/project-football.jpg";
-import projectWarriors from "@/assets/project-warriors.jpg";
-import projectSoccer from "@/assets/project-soccer.jpg";
-import projectVolleyball from "@/assets/project-volleyball.jpg";
-import projectHockey from "@/assets/project-hockey2.jpg";
+import projectBaseball from "@/assets/FP01-1.webp";
+import projectFootball from "@/assets/FP03-1.webp";
+import projectWarriors from "@/assets/FeaturedProjectsTemplatePSD-FrontBack-D-MILLBURY-3.webp";
+import projectSoccer from "@/assets/FeaturedProjectsTemplatePSD-FrontBack-D-NORMAN-BINKLEY-1.webp";
+import fanfootball from "@/assets/FeaturedProjectsTemplatePSD-FrontBack-D-AFFanJersey-1.webp";
+import projectHockey from "@/assets/FeaturedProjectsTemplatePSD-FrontBack-D-WARRIORS-1.webp";
 import projectBasketball from "@/assets/project-basketball2.jpg";
-import projectLacrosse from "@/assets/project-lacrosse.jpg";
-import projectRugby from "@/assets/project-rugby.jpg";
+import projectLacrosse from "@/assets/FeaturedProjectsTemplatePSD-FrontBack-D-RUGBY-3.webp";
+import projectRugby from "@/assets/FeaturedProjectsTemplatePSD-FrontBack-D-RUGBY2-1.webp";
+import f1jacket from "@/assets/F1-Jack-2026.webp";
+import FP04 from "@/assets/FP04-1.webp";
+import fp02 from "@/assets/FP02-1.webp";
 
 const projects = [
-  { title: "Baseball", image: projectBaseball },
-  { title: "Fan Football", image: projectFootball },
-  { title: "Baseball", image: projectWarriors },
-  { title: "Soccer Jersey", image: projectSoccer },
-  { title: "Volleyball Jersey", image: projectVolleyball },
-  { title: "Hockey Jersey", image: projectHockey },
-  { title: "Basketball", image: projectBasketball },
-  { title: "Lacrosse Jersey", image: projectLacrosse },
-  { title: "Rugby Jersey", image: projectRugby },
+  { title: "Polo Shirts", image: projectBaseball },
+  { title: "Half Zip pullOver", image: projectFootball },
+  { title: "Basketball Jersey", image: projectWarriors },
+  { title: "Baseball", image: projectSoccer },
+  { title: "Fan Football", image: fanfootball },
+  { title: "Baseball", image: projectHockey },
+  { title: "Soccer Jersey", image: projectLacrosse },
+  { title: "Volleyball Jersey", image: projectRugby },
+  { title: "F1 jacket", image: f1jacket },
+  { title: "Puffer Jacket", image: FP04 },
+  { title: "Winter Wear", image: fp02 },
 ];
 
 const RecentProjectsSection = () => {

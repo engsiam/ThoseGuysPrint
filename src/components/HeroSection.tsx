@@ -1,11 +1,6 @@
-import { motion } from "framer-motion";
-import { Star } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
-import clientCgs from "@/assets/client-cgs.png";
-import clientMad from "@/assets/client-mad.png";
-import clientAccolades from "@/assets/client-accolades.png";
-import clientStolzmead from "@/assets/client-stolzmead.png";
-import clientPac from "@/assets/client-pac.png";
+import { motion } from "framer-motion";
+import TrustedClients from "./TrustedClients";
 
 const HeroSection = () => {
   return (
@@ -35,7 +30,8 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="mt-4 md:mt-6 text-sm md:text-xl text-white/90 max-w-2xl mx-auto"
         >
-          High-quality, fully personalized apparel crafted for 100% client satisfaction
+          High-quality, fully personalized apparel crafted for 100% client
+          satisfaction
         </motion.p>
 
         <motion.div
@@ -58,33 +54,7 @@ const HeroSection = () => {
           </a>
         </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
-          className="mt-8 md:mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
-        >
-          <div className="flex -space-x-3">
-            {[clientPac, clientCgs, clientAccolades, clientStolzmead, clientMad].map((src, i) => (
-              <div
-                key={i}
-                className="w-8 h-8 sm:w-10 sm:h-10 rounded-full overflow-hidden bg-white border-2 border-[hsl(220,20%,20%)] shadow-md"
-                style={{ zIndex: 5 - i }}
-              >
-                <img src={src} alt="Client logo" className="w-full h-full object-cover" />
-              </div>
-            ))}
-          </div>
-          <div className="hidden sm:block w-[1px] h-10 bg-white" />
-          <div className="flex items-center gap-2">
-            <div className="flex text-gold">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} size={14} fill="currentColor" />
-              ))}
-            </div>
-            <span className="text-xs sm:text-sm italic text-muted-foreground">Trusted by Distributors</span>
-          </div>
-        </motion.div>
+        <TrustedClients />
       </div>
     </section>
   );

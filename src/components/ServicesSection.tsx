@@ -2,9 +2,27 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Droplets, Scissors, Ruler, Shirt, Tag, Layers, Users, Flame, Plus, Minus } from "lucide-react";
 
-import sublimation1 from "@/assets/service-sublimation-1.jpg";
-import sublimation2 from "@/assets/service-sublimation-2.jpg";
-import sublimation3 from "@/assets/service-sublimation-3.jpg";
+import sublimation1 from "@/assets/Sublimation-03.webp";
+import sublimation2 from "@/assets/Sublimation-01.webp";
+import sublimation3 from "@/assets/Sublimation-02.webp";
+import embrodiary from "@/assets/TackleTwill-03.webp";
+import TackleTwill from "@/assets/TackleTwill-01.webp";
+import TackleTwill02 from "@/assets/TackleTwill-02.webp";
+import Bespoke from "@/assets/Bespoke-Assembly-02.webp";
+import BespokeAssembly from "@/assets/Bespoke-Assembly-01.webp";
+import CutSewing from "@/assets/CutSewing-1.webp";
+import Moisture from "@/assets/Moisture-Wicking-03.webp";
+import MoistureWicking from "@/assets/Moisture-Wicking-01.webp";
+import MoistureWicking02 from "@/assets/Moisture-Wicking-02.webp";
+import SizingRuler from "@/assets/Sizing-03.webp";
+import Sizing from "@/assets/Sizing.webp";
+import Sizing2 from "@/assets/Sizing-02.webp";
+import TeamUniform from "@/assets/Team-uniform-1.webp";
+import TeamUniform2 from "@/assets/Team-uniform-2.webp";
+import TeamKits from "@/assets/TeamKits-02-B-1.webp";
+import PrivateBrandLabeling from "@/assets/PrivateBrandLabeling02.webp";
+import PrivateBrandLabeling2 from "@/assets/PrivateBrandLabeling.webp";
+import PrivateBrandLabeling03 from "@/assets/PrivateBrandLabeling03-1.webp";
 
 const services = [
   {
@@ -17,37 +35,37 @@ const services = [
     icon: Scissors,
     title: "Embroidery & Tackle Twill",
     description: "Premium stitched logos and patches that add texture, depth, and a professional finish.",
-    images: [sublimation2, sublimation3, sublimation1],
+    images: [embrodiary, TackleTwill, TackleTwill02],
   },
   {
     icon: Shirt,
     title: "Cut & Sew Customization",
     description: "Fully custom garments built from scratch for complete control over design, fit, and style.",
-    images: [sublimation3, sublimation1, sublimation2],
+    images: [Bespoke, BespokeAssembly, CutSewing],
   },
   {
     icon: Flame,
     title: "Moisture-Wicking Fabric",
     description: "Performance materials engineered to keep athletes cool, dry, and comfortable.",
-    images: [sublimation1, sublimation3, sublimation2],
+    images: [Moisture, MoistureWicking, MoistureWicking02],
   },
   {
     icon: Ruler,
     title: "Custom Sizing & Fit",
     description: "Tailored sizing options that ensure every team member gets the perfect fit.",
-    images: [sublimation2, sublimation1, sublimation3],
+    images: [SizingRuler, Sizing, Sizing2],
   },
   {
     icon: Users,
     title: "Team Uniform Kits",
     description: "Complete uniform packages, custom personalization including name and number.",
-    images: [sublimation3, sublimation2, sublimation1],
+    images: [TeamUniform, TeamUniform2, TeamKits],
   },
   {
     icon: Tag,
     title: "Private Label Production",
     description: "Private-label manufacturing to help you build your own branded apparel line.",
-    images: [sublimation1, sublimation2, sublimation3],
+    images: [PrivateBrandLabeling, PrivateBrandLabeling2, PrivateBrandLabeling03],
   },
 ];
 

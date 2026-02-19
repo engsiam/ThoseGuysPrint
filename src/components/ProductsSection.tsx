@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
 
-import letterman from "@/assets/product-letterman.jpg";
+import letterman from "@/assets/LettermanJacket-Cat-01.jpg";
 import seeMoreBg from "@/assets/see-more-bg.png";
-import bomber from "@/assets/product-bomber.jpg";
-import basketball from "@/assets/product-basketball.jpg";
-import hockey from "@/assets/product-hockey.jpg";
-import baseball from "@/assets/product-baseball.jpg";
-import football from "@/assets/product-football.jpg";
+import bomber from "@/assets/Bomber-Jacket.webp";
+import basketball from "@/assets/BasketBall-Cat-01.jpg";
+import hockey from "@/assets/Hockey-Cat-01-1.jpg";
+import baseball from "@/assets/BaseBall-Cat-01.jpg";
+import football from "@/assets/Soccer-Cat-01.jpg";
 import soccer from "@/assets/product-soccer.jpg";
 
 const products = [
