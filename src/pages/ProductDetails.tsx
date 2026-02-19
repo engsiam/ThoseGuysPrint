@@ -6,6 +6,7 @@ import ProductOverviewSection from "@/components/product-details/ProductOverview
 import { catalogProducts, findCatalogProduct } from "@/data/catalogProducts";
 import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Star } from "lucide-react";
+import { useEffect, useRef } from "react"; // Added useEffect
 import { Link, useParams } from "react-router-dom";
 import NotFound from "./NotFound";
 
@@ -89,6 +90,44 @@ const ProductDetails = () => {
   const { productSlug } = useParams();
   const product = findCatalogProduct(productSlug);
 
+  // --- Carousel Logic ---
+  const carouselRef = useRef<HTMLDivElement>(null);
+
+  const scrollCarousel = (direction: "left" | "right") => {
+    if (carouselRef.current) {
+      const scrollAmount = 200; // Adjust scroll distance per click
+      carouselRef.current.scrollBy({
+        left: direction === "left" ? -scrollAmount : scrollAmount,
+        behavior: "smooth",
+      });
+    }
+  };
+
+  // --- Autoplay Logic ---
+  useEffect(() => {
+    const interval = setInterval(() => {
+      if (carouselRef.current) {
+        const { scrollLeft, scrollWidth, clientWidth } = carouselRef.current;
+        const scrollAmount = 200;
+
+        // Check if we've reached the end of the carousel
+        if (scrollLeft + clientWidth >= scrollWidth - 10) {
+          // Scroll back to the start smoothly
+          carouselRef.current.scrollTo({ left: 0, behavior: "smooth" });
+        } else {
+          // Keep scrolling right
+          carouselRef.current.scrollBy({
+            left: scrollAmount,
+            behavior: "smooth",
+          });
+        }
+      }
+    }, 3000); // Autoplay fires every 3 seconds (3000ms)
+
+    // Cleanup the interval when the component unmounts
+    return () => clearInterval(interval);
+  }, []);
+
   if (!product) {
     return <NotFound />;
   }
@@ -96,6 +135,7 @@ const ProductDetails = () => {
   const currentIndex = catalogProducts.findIndex(
     (item) => item.slug === product.slug,
   );
+
   const rotatedProducts = [
     ...catalogProducts.slice(currentIndex),
     ...catalogProducts.slice(0, currentIndex),
@@ -117,7 +157,10 @@ const ProductDetails = () => {
     sizingCount: item.sizing.length,
   }));
 
-  const recentOrders = rotatedProducts.slice(0, 5);
+  // Expanded recent orders to have enough items to scroll through
+  const recentOrders = catalogProducts.filter(
+    (item) => item.slug !== product.slug,
+  );
 
   return (
     <CommonLayout>
@@ -131,7 +174,7 @@ const ProductDetails = () => {
 
         <ProductOverviewSection product={product} />
 
-        {/* --- Available Styles & Variants (Design Matched) --- */}
+        {/* --- Available Styles & Variants --- */}
         <section className="bg-[#edf8ea] py-14 sm:py-16 md:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <motion.div
@@ -152,7 +195,6 @@ const ProductDetails = () => {
 
             <div className="mx-auto mt-10 grid max-w-7xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {stylesAndVariants.map((item, index) => {
-                // Mocking tags to match the visual design variety (You can replace this with real data)
                 const mockTags = [
                   [
                     "Performance",
@@ -175,14 +217,12 @@ const ProductDetails = () => {
                     className="h-full"
                   >
                     <div className="group flex h-full flex-col overflow-hidden rounded-lg border border-[#e5e7eb] bg-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl">
-                      {/* Image Area with Overlay Title */}
                       <div className="relative aspect-[4/5] w-full overflow-hidden bg-gray-100">
                         <img
                           src={item.image}
                           alt={item.title}
                           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                         />
-                        {/* Dark Overlay Title Bar */}
                         <div className="absolute bottom-0 left-0 right-0 bg-black/80 px-4 py-3 backdrop-blur-[2px]">
                           <h3 className="font-display text-base font-bold text-white tracking-wide uppercase leading-tight">
                             {item.title}
@@ -190,9 +230,7 @@ const ProductDetails = () => {
                         </div>
                       </div>
 
-                      {/* Content Area */}
                       <div className="flex flex-1 flex-col p-4">
-                        {/* Tags Grid (3 Columns) */}
                         <div className="mb-4 grid grid-cols-3 gap-2 border-b border-gray-100 pb-4">
                           {tags.map((tag, i) => (
                             <span
@@ -204,7 +242,6 @@ const ProductDetails = () => {
                           ))}
                         </div>
 
-                        {/* Description */}
                         <p className="text-xs leading-relaxed text-[#6b7280]">
                           {item.description}
                         </p>
@@ -217,9 +254,9 @@ const ProductDetails = () => {
           </div>
         </section>
 
+        {/* --- Recent Team Orders Carousel --- */}
         <section className="bg-[#fff3e4] py-12 sm:py-14 md:py-16">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-            {/* Header */}
             <motion.div
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -231,12 +268,11 @@ const ProductDetails = () => {
                 Recent Team Orders
               </h2>
               <p className="mx-auto mt-3 max-w-2xl text-sm text-[#4b5563] sm:text-base">
-                Check out some of our recent custom bomber jacket projects
-                created for winning teams across the country.
+                Check out some of our recent custom projects created for winning
+                teams across the country.
               </p>
             </motion.div>
 
-            {/* Carousel / Grid Container */}
             <motion.div
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -245,54 +281,63 @@ const ProductDetails = () => {
               className="relative mt-8"
             >
               <div className="flex flex-col items-center sm:flex-row sm:justify-center gap-4 sm:gap-6">
-                {/* Prev Button (Hidden on very small screens if you want swipe, or kept for consistency) */}
+                {/* Desktop Prev Button */}
                 <button
                   type="button"
+                  onClick={() => scrollCarousel("left")}
                   className="hidden sm:inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#cad1d8] bg-white text-[#475569] hover:bg-gray-50 hover:text-black transition-colors"
                   aria-label="Previous orders"
                 >
                   <ChevronLeft size={20} />
                 </button>
 
-                {/* Items Container */}
-                {/* Mobile: Scrollable horizontal list OR Grid. Here: Responsive Grid/Flex */}
-                <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:justify-center sm:gap-4 md:gap-6">
-                  {recentOrders.map((item, index) => (
-                    <Link
-                      to={`/${item.slug}`}
-                      key={item.slug}
-                      className={`
-                    group overflow-hidden rounded-lg border border-[#d6dbe1] bg-white p-1.5 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md
-                    ${index > 3 ? "hidden md:block" : "block"} /* Example: Hide extra items on smaller mobile to prevent clutter */
-                  `}
-                    >
-                      <div className="aspect-square w-full sm:h-[100px] sm:w-[100px] md:h-[120px] md:w-[120px]">
-                        <img
-                          src={item.image}
-                          alt={item.cardLabel}
-                          className="h-full w-full object-cover rounded-[2px]"
-                          loading="lazy"
-                        />
-                      </div>
-                    </Link>
-                  ))}
+                {/* Carousel Container */}
+                <div className="relative w-full max-w-[800px] overflow-hidden">
+                  <div
+                    ref={carouselRef}
+                    className="flex w-full gap-4 overflow-x-auto snap-x snap-mandatory pb-4 pt-2 scrollbar-hide [&::-webkit-scrollbar]:hidden [-ms-overflow-style:'none'] [scrollbar-width:'none']"
+                  >
+                    {recentOrders.map((item) => (
+                      <Link
+                        to={`/${item.slug}`}
+                        key={item.slug}
+                        className="group shrink-0 snap-center overflow-hidden rounded-lg border border-[#d6dbe1] bg-white p-1.5 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md"
+                      >
+                        <div className="aspect-square w-[140px] sm:w-[130px] md:w-[140px]">
+                          <img
+                            src={item.image}
+                            alt={item.cardLabel}
+                            className="h-full w-full object-cover rounded-[2px]"
+                            loading="lazy"
+                          />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
                 </div>
 
-                {/* Next Button */}
+                {/* Desktop Next Button */}
                 <button
                   type="button"
+                  onClick={() => scrollCarousel("right")}
                   className="hidden sm:inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#cad1d8] bg-white text-[#475569] hover:bg-gray-50 hover:text-black transition-colors"
                   aria-label="Next orders"
                 >
                   <ChevronRight size={20} />
                 </button>
 
-                {/* Mobile Only Controls (Optional: if you want buttons below on mobile) */}
-                <div className="flex gap-4 sm:hidden mt-4">
-                  <button className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#cad1d8] bg-white text-[#475569]">
+                {/* Mobile Controls */}
+                <div className="flex gap-4 sm:hidden mt-2">
+                  <button
+                    onClick={() => scrollCarousel("left")}
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#cad1d8] bg-white text-[#475569] hover:bg-gray-50"
+                  >
                     <ChevronLeft size={20} />
                   </button>
-                  <button className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#cad1d8] bg-white text-[#475569]">
+                  <button
+                    onClick={() => scrollCarousel("right")}
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#cad1d8] bg-white text-[#475569] hover:bg-gray-50"
+                  >
                     <ChevronRight size={20} />
                   </button>
                 </div>
@@ -300,9 +345,10 @@ const ProductDetails = () => {
             </motion.div>
           </div>
         </section>
+
+        {/* --- Call to Action --- */}
         <section className="bg-[#133a73] py-14 sm:py-16 md:py-20">
           <div className="mx-auto max-w-6xl px-4 text-center sm:px-6 lg:px-8">
-            {/* --- Header --- */}
             <motion.h2
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -325,7 +371,6 @@ const ProductDetails = () => {
               before production.
             </motion.p>
 
-            {/* --- CTA Button --- */}
             <motion.a
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -338,7 +383,6 @@ const ProductDetails = () => {
               Get started with a mockup today
             </motion.a>
 
-            {/* --- Process Steps --- */}
             <div className="mx-auto mt-16 grid max-w-5xl grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 relative">
               {processSteps.map((item, index) => (
                 <motion.article
@@ -349,21 +393,15 @@ const ProductDetails = () => {
                   viewport={{ once: true, amount: 0.2 }}
                   className="relative flex flex-col items-center text-center"
                 >
-                  {/* Connecting Line (Desktop Only) */}
-                  {/* Logic: Center aligned (top-7 = 28px), spans 100% width + the gap size (2rem/32px) */}
                   {index < processSteps.length - 1 && (
                     <div
                       className="hidden lg:block absolute top-[28px] left-1/2 w-[calc(100%+2rem)] h-[1px] bg-white -translate-y-1/2 -z-0"
                       aria-hidden="true"
                     />
                   )}
-
-                  {/* Number Badge */}
                   <span className="relative z-10 mx-auto inline-flex h-14 w-14 items-center justify-center rounded-full bg-white font-display text-2xl font-bold text-[#133a73] shadow-md">
                     {item.step}
                   </span>
-
-                  {/* Text Content */}
                   <h3 className="mt-5 font-display text-xl font-bold text-white">
                     {item.title}
                   </h3>
@@ -376,6 +414,7 @@ const ProductDetails = () => {
           </div>
         </section>
 
+        {/* --- Testimonials --- */}
         <section className="bg-[#ecf7e9] py-14 sm:py-16 md:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <motion.div
@@ -405,7 +444,6 @@ const ProductDetails = () => {
                   className="flex flex-col justify-between rounded-xl bg-white p-8 shadow-sm hover:shadow-md transition-shadow h-full"
                 >
                   <div>
-                    {/* 5 Star Rating */}
                     <div className="flex items-center gap-2 mb-6">
                       <div className="flex text-[#facc15]">
                         {[...Array(5)].map((_, starIndex) => (
@@ -421,14 +459,10 @@ const ProductDetails = () => {
                         5.0 rating
                       </span>
                     </div>
-
-                    {/* Review Text */}
                     <p className="text-[#374151] leading-relaxed text-[15px] italic mb-8">
                       "{item.text}"
                     </p>
                   </div>
-
-                  {/* Profile / Logo Section */}
                   <div className="flex items-center gap-4 mt-auto">
                     <div className="h-12 w-12 overflow-hidden rounded-full border border-gray-100 flex-shrink-0">
                       <img
