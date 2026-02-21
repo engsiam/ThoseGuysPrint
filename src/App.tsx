@@ -12,6 +12,8 @@ import ProductDetails from "./pages/ProductDetails";
 import Resources from "./pages/Resources";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
+import { Scroll } from "lucide-react";
+import ScrollToTop from "./components/ScrollToTop";
 
 const queryClient = new QueryClient();
 
@@ -21,6 +23,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+      <ScrollToTop />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<AboutUs />} />

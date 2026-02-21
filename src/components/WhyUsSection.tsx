@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Truck, PenTool, Timer, ShieldCheck, Eye, RefreshCw } from "lucide-react";
 import { ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const reasons = [
   { icon: Truck, title: "Super Fast Production", description: "Fast, reliable turnaround, most orders ship within a day." },
@@ -81,12 +82,12 @@ const WhyUsSection = () => {
           viewport={{ once: true }}
           className="text-center mt-12"
         >
-          <a
-            href="#quote"
+          <Link
+            to="/contact"
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-3.5 rounded-full font-semibold hover:bg-primary/90 transition-colors"
           >
             Start Working With Us <ArrowRight className="w-4 h-4" />
-          </a>
+          </Link>
         </motion.div>
       </div>
     </section>

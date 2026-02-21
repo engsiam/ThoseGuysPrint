@@ -1,18 +1,11 @@
-import { useState } from "react";
 import { motion } from "framer-motion";
-import { Send, CheckCircle, Leaf, Award } from "lucide-react";
+import { Award, CheckCircle, Leaf, Send } from "lucide-react";
 
 const QuoteSection = () => {
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitted(true);
-  };
-
   return (
     <section id="quote" className="section-padding mx-auto max-w-7xl">
       <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
+        {/* Left Side: Information */}
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -22,19 +15,25 @@ const QuoteSection = () => {
             Get Your Custom Quote
           </h2>
           <p className="mt-4 text-muted-foreground text-lg">
-            Transform ideas into reality with our premium custom apparel services. Get a detailed quote within minutes.
+            Transform ideas into reality with our premium custom apparel
+            services. Get a detailed quote within minutes.
           </p>
 
           <div className="mt-8 space-y-4">
             {[
               { icon: Award, label: "Industry leaders since 2016" },
-              { icon: CheckCircle, label: "Free consultation and design support" },
+              {
+                icon: CheckCircle,
+                label: "Free consultation and design support",
+              },
               { icon: Send, label: "Rush delivery available" },
               { icon: Leaf, label: "100% satisfaction guaranteed" },
             ].map((item) => (
               <div key={item.label} className="flex items-center gap-3">
                 <item.icon className="w-5 h-5 text-primary flex-shrink-0" />
-                <span className="text-sm text-muted-foreground">{item.label}</span>
+                <span className="text-sm text-muted-foreground">
+                  {item.label}
+                </span>
               </div>
             ))}
           </div>
@@ -49,84 +48,28 @@ const QuoteSection = () => {
           </div>
         </motion.div>
 
+        {/* Right Side: Zoho Form inside the Glass Card */}
         <motion.div
           initial={{ opacity: 0, x: 20 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
         >
-          {submitted ? (
-            <div className="glass-card p-8 text-center sm:p-12">
-              <CheckCircle className="w-16 h-16 text-primary mx-auto mb-4" />
-              <h3 className="font-display text-2xl font-bold mb-2">Thank You!</h3>
-              <p className="text-muted-foreground">We'll get back to you within minutes.</p>
+          {/* Restored the exact glass-card container classes from your original code */}
+          <div className="glass-card p-6 sm:p-8 w-full">
+            {/* Restored the original heading */}
+            <h3 className="font-display text-2xl font-bold mb-4">
+              Request Your Custom Quote
+            </h3>
+
+            <div className="w-full overflow-hidden bg-transparent">
+              <iframe
+                id="zohoFormIframe"
+                src="https://forms.zohopublic.com/thoseguysprint1/form/ContactUsForm/formperma/tNviTn73HHow8fvZFEXTPGem1kk1LPpIS54ISfh98Io"
+                title="Contact Us Form"
+                className="w-full border-0 bg-transparent min-h-[1600px] min-[481px]:min-h-[1000px] md:min-h-[1074px]"
+              />
             </div>
-          ) : (
-            <form onSubmit={handleSubmit} className="glass-card space-y-5 p-6 sm:p-8">
-              <h3 className="font-display text-2xl font-bold mb-2">Request Your Custom Quote</h3>
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div>
-                  <label className="text-sm text-muted-foreground mb-1 block">First Name *</label>
-                  <input
-                    type="text"
-                    required
-                    className="w-full bg-muted border border-border rounded-md px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-primary"
-                    placeholder="John"
-                  />
-                </div>
-                <div>
-                  <label className="text-sm text-muted-foreground mb-1 block">Last Name *</label>
-                  <input
-                    type="text"
-                    required
-                    className="w-full bg-muted border border-border rounded-md px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-primary"
-                    placeholder="Doe"
-                  />
-                </div>
-              </div>
-              <div>
-                <label className="text-sm text-muted-foreground mb-1 block">Email *</label>
-                <input
-                  type="email"
-                  required
-                  className="w-full bg-muted border border-border rounded-md px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-primary"
-                  placeholder="john@company.com"
-                />
-              </div>
-              <div>
-                <label className="text-sm text-muted-foreground mb-1 block">Company Name *</label>
-                <input
-                  type="text"
-                  required
-                  className="w-full bg-muted border border-border rounded-md px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-primary"
-                  placeholder="Your Company"
-                />
-              </div>
-              <div>
-                <label className="text-sm text-muted-foreground mb-1 block">Phone Number *</label>
-                <input
-                  type="tel"
-                  required
-                  className="w-full bg-muted border border-border rounded-md px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-primary"
-                  placeholder="(555) 123-4567"
-                />
-              </div>
-              <div>
-                <label className="text-sm text-muted-foreground mb-1 block">Project Details</label>
-                <textarea
-                  rows={3}
-                  className="w-full bg-muted border border-border rounded-md px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-primary resize-none"
-                  placeholder="Tell us about your project..."
-                />
-              </div>
-              <button
-                type="submit"
-                className="w-full bg-primary text-primary-foreground py-3.5 rounded-md font-semibold hover:bg-primary/90 transition-colors flex items-center justify-center gap-2"
-              >
-                <Send className="w-4 h-4" />
-                Send Now
-              </button>
-            </form>
-          )}
+          </div>
         </motion.div>
       </div>
     </section>

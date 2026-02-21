@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 
 import expertiseCollage from "@/assets/expertise-collage.png";
+import { Link } from "react-router-dom";
 
 const AboutSection = () => {
   return (
@@ -37,19 +38,17 @@ const AboutSection = () => {
               <br />
               <span className="text-[hsl(220,20%,20%)]">PROJECT</span>
               <br />
-              <span className="text-primary">OUR</span>
-              <br />
-              <span className="text-primary">EXPERTISE.</span>
+              <span className="text-primary">OUR EXPERTISE.</span>
             </h2>
             <p className="mx-auto mt-6 max-w-lg text-[hsl(220,10%,45%)] leading-relaxed lg:mx-0">
               We ensure every item is crafted to exceed your expectations. Trust us to deliver personalized products that truly represent your client's needs. With years of experience in custom apparel, we understand what it takes to make a vision come to life.
             </p>
-            <a
-              href="#services"
+            <Link
+              to="/about"
               className="mt-7 inline-block rounded-full border-2 border-primary px-8 py-3 font-semibold text-primary transition-colors hover:bg-primary/10"
             >
               Learn More
-            </a>
+            </Link>
           </motion.div>
         </div>
       </div>

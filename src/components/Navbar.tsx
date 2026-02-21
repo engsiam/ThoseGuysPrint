@@ -32,6 +32,8 @@ const Navbar = () => {
     } else {
       // Otherwise navigate to the page
       navigate(href);
+      // FORCE SCROLL TO TOP instantly upon routing
+     // window.scrollTo({ top: 0,left: 0, behavior: "instant" });
     }
     setIsOpen(false);
   };

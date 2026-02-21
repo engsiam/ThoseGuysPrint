@@ -1,8 +1,9 @@
 import { useCallback } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight} from "lucide-react";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
+import { Link } from "react-router-dom";
 
 import projectBaseball from "@/assets/FP01-1.webp";
 import projectFootball from "@/assets/FP03-1.webp";
@@ -94,12 +95,12 @@ const RecentProjectsSection = () => {
         </div>
 
         <div className="mt-10 text-center">
-          <a
-            href="#products"
+          <Link
+            to="/portfolio"
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-3 rounded-full font-semibold hover:bg-primary/90 transition-colors"
           >
             View All Products <ArrowRight className="w-4 h-4" />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

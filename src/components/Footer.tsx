@@ -3,16 +3,14 @@ import badgeDistributor from "@/assets/badge-distributor.png";
 import badgeSage from "@/assets/badge-sage.png";
 import logo from "@/assets/logo.png";
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
-  const navigate = useNavigate();
-
   return (
     <footer className="bg-[hsl(160,30%,10%)]">
       {/* Top section: Logo + Social + Badges */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8 lg:pt-16 lg:pb-10">
-        <div className="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-10">
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
           {/* Logo & Social */}
           <div className="flex flex-col items-center lg:items-start">
             <img src={logo} alt="ThoseGuysPrint" className="h-28" />
@@ -20,31 +18,35 @@ const Footer = () => {
               <a
                 href="#"
                 className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
+                aria-label="Facebook"
               >
                 <Facebook size={18} />
               </a>
               <a
                 href="#"
                 className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
+                aria-label="Twitter"
               >
                 <Twitter size={18} />
               </a>
               <a
                 href="#"
                 className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
+                aria-label="Instagram"
               >
                 <Instagram size={18} />
               </a>
               <a
                 href="#"
                 className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
+                aria-label="LinkedIn"
               >
                 <Linkedin size={18} />
               </a>
             </div>
           </div>
 
-          {/* Badges area */}
+          {/* Badges Area */}
           <div className="flex items-center gap-4 sm:gap-6 justify-center flex-nowrap">
             <img
               src={badgeSage}
@@ -71,98 +73,66 @@ const Footer = () => {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
           <div>
             <h4 className="font-display font-semibold text-white mb-4">
-              Company
+              Products
             </h4>
             <ul className="space-y-2 text-sm text-[hsl(0,0%,60%)]">
               <li>
-                <a
-                  href="/"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/");
-                  }}
-                  className="hover:text-white transition-colors"
-                >
-                  Home
-                </a>
+                <Link to="/portfolio" className="hover:text-white transition-colors">
+                  Corporate Apparel
+                </Link>
               </li>
               <li>
-                <a
-                  href="/about"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/about");
-                  }}
+                <Link
+                  to="/portfolio"
                   className="hover:text-white transition-colors"
                 >
-                  About Us
-                </a>
+                  Hospitality Uniforms
+                </Link>
               </li>
+              
               <li>
-                <a
-                  href="/portfolio"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/portfolio");
-                  }}
+                <Link
+                  to="/portfolio"
                   className="hover:text-white transition-colors"
                 >
-                  Portfolio
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/services"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/services");
-                  }}
-                  className="hover:text-white transition-colors"
-                >
-                  Services
-                </a>
+                  Team Sportswear
+                </Link>
               </li>
             </ul>
           </div>
 
           <div>
             <h4 className="font-display font-semibold text-white mb-4">
-              Resources
+              Services
             </h4>
             <ul className="space-y-2 text-sm text-[hsl(0,0%,60%)]">
               <li>
-                <a
-                  href="/resources"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/resources");
-                  }}
+                <Link
+                  to="/services"
                   className="hover:text-white transition-colors"
                 >
-                  Resources
-                </a>
+                  Custom Designs
+                </Link>
               </li>
               <li>
-                <a
-                  href="/eta"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    navigate("/eta");
-                  }}
-                  className="hover:text-white transition-colors"
-                >
-                  Order Status
-                </a>
+                <Link to="/services" className="hover:text-white transition-colors">
+                  Dye Sublimation Printing
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition-colors">
-                  Catalog
-                </a>
+                <Link to="/services" className="hover:text-white transition-colors">
+                  Embroidery & Tackle Twill
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition-colors">
-                  Guarantee
-                </a>
+                <Link to="/services" className="hover:text-white transition-colors">
+                  Cut & Sew Services
+                </Link>
+              </li>
+              <li>
+                <Link to="/services" className="hover:text-white transition-colors">
+                  Private Label Production
+                </Link>
               </li>
             </ul>
           </div>
@@ -188,23 +158,23 @@ const Footer = () => {
 
           <div>
             <h4 className="font-display font-semibold text-white mb-4">
-              Legal
+              Help
             </h4>
             <ul className="space-y-2 text-sm text-[hsl(0,0%,60%)]">
               <li>
-                <a href="#" className="hover:text-white transition-colors">
-                  Privacy Policy
-                </a>
+                <Link to="/guarantee" className="hover:text-white transition-colors">
+                 Guarantee
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition-colors">
-                  Terms of Service
-                </a>
+                <Link to="/policy-page" className="hover:text-white transition-colors">
+                  Policy Page
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition-colors">
-                  Sitemap
-                </a>
+                <Link to="/pdf-view" className="hover:text-white transition-colors">
+                  Catalog
+                </Link>
               </li>
             </ul>
           </div>
@@ -219,24 +189,12 @@ const Footer = () => {
             reserved.
           </p>
           <div className="flex items-center gap-6 text-xs text-[hsl(0,0%,50%)]">
-            <a
-              href="#"
-              onClick={(e) => {
-                e.preventDefault();
-              }}
-              className="hover:text-white transition-colors"
-            >
+            <Link to="#" className="hover:text-white transition-colors">
               Terms of Service
-            </a>
-            <a
-              href="#"
-              onClick={(e) => {
-                e.preventDefault();
-              }}
-              className="hover:text-white transition-colors"
-            >
+            </Link>
+            <Link to="#" className="hover:text-white transition-colors">
               Privacy Policy
-            </a>
+            </Link>
           </div>
         </div>
       </div>
