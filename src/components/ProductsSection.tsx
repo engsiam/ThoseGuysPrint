@@ -90,7 +90,7 @@ const ProductsSection = () => {
             <div className="relative flex items-center gap-3">
               {/* Text & Underline Container */}
               <div className="relative flex flex-col">
-                <span className="font-display text-3xl md:text-4xl font-black text-white group-hover:text-[#00B050] transition-colors duration-300 tracking-wider">
+                <span className="font-display text-xl md:text-4xl font-black text-white group-hover:text-[#00B050] transition-colors duration-300 tracking-wider">
                   SEE MORE
                 </span>
                 {/* Animated Underline */}

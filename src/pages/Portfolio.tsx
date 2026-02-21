@@ -191,7 +191,7 @@ const BeforeAfterSlider = () => {
     >
       {/* After Image (Background) */}
       <img
-        src={sliderOne}
+        src={TransformationProcess}
         alt="After"
         className="absolute inset-0 h-full w-full object-cover"
         loading="lazy"
@@ -203,7 +203,7 @@ const BeforeAfterSlider = () => {
         style={{ width: `${sliderPosition}%` }}
       >
         <img
-          src={TransformationProcess}
+          src={sliderOne}
           alt="Before"
           className="h-full max-w-[400px] w-[400px] object-cover" // Fixed width to prevent squishing
           loading="lazy"
