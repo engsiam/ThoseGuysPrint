@@ -47,8 +47,8 @@ const TrustedClients = () => {
       <div className="hidden sm:block w-[1px] h-10 bg-white" />
 
       {/* 3. Rating & Text */}
-      <div className="flex gap-2 flex-col">
-        <div className="flex text-[#f59e0b] text-left">
+      <div className="flex gap-2 flex-col md:items-start items-center">
+        <div className="flex text-[#f59e0b] md:text-left text-center">
           {[...Array(5)].map((_, i) => (
             <Star key={i} size={14} fill="currentColor" />
           ))}
