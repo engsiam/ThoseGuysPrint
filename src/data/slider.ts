@@ -1,4 +1,4 @@
-import slider1 from "@/assets/hero-bg.jpg";
+import slider1 from "@/assets/Hero-Image-5-1-scaled-e1771215329721.webp";
 import slider2 from "@/assets/Versity-Jacket.webp";
 import slider3 from "@/assets/Hero-Image-6.webp";
 import slider4 from "@/assets/Hero-Image-7.webp";

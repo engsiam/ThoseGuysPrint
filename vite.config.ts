@@ -7,7 +7,8 @@ import { componentTagger } from "lovable-tagger";
 export default defineConfig(({ mode }) => ({
   server: {
     host: "::",
-    port: 8080,
+    port: 8092,
+    strictPort: false,
     hmr: {
       overlay: false,
     },
@@ -17,6 +18,9 @@ export default defineConfig(({ mode }) => ({
     alias: {
       "@": path.resolve(__dirname, "./src"),
     },
-    dedupe: ["react", "react-dom", "react/jsx-runtime"],
+    dedupe: ["react", "react-dom", "react/jsx-runtime", "pdfjs-dist"],
+  },
+  optimizeDeps: {
+    exclude: ["pdfjs-dist"],
   },
 }));

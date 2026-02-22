@@ -112,8 +112,8 @@ const TestimonialsSection = () => {
           <span className="inline-flex items-center gap-2 text-sm text-muted-foreground border border-border rounded-full px-4 py-1.5 mb-4">
             ○ Testimonials
           </span>
-          <h2 className="font-display text-4xl md:text-5xl font-bold">Hear from Our Partners</h2>
-          <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="font-display text-3xl font-semibold text-white md:text-6xl text-center">Hear from Our Partners</h2>
+          <p className="mt-4 text-muted-foreground max-w-2xl mx-auto text-white">
             Hear from teams, clubs, and brands who've trusted us with their custom apparel needs.
           </p>
         </motion.div>

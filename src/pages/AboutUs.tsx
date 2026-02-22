@@ -186,10 +186,10 @@ const executiveLeads: TeamMember[] = [
     role: "Co-Owner, Chief Executive Officer",
     image: aboutImages.teamLeadOne,
     socials: {
-      facebook: "https://facebook.com/stephen",
-      twitter: "https://twitter.com/stephen",
-      linkedin: "https://linkedin.com/in/stephen",
-      instagram: "https://instagram.com/stephen",
+      facebook: "https://www.facebook.com/4ThoseGuysPrint",
+      twitter: "https://x.com/4ThoseGuysPrint",
+      linkedin: "https://linkedin.com/in/4ThoseGuysPrint",
+      instagram: "https://instagram.com/4ThoseGuysPrint",
     },
   },
   {
@@ -197,10 +197,10 @@ const executiveLeads: TeamMember[] = [
     role: "Co-Owner, Chief Business Development Officer",
     image: aboutImages.teamLeadTwo,
     socials: {
-      facebook: "https://facebook.com/stephen",
-      twitter: "https://twitter.com/stephen",
-      linkedin: "https://linkedin.com/in/stephen",
-      instagram: "https://instagram.com/stephen",
+     facebook: "https://www.facebook.com/4ThoseGuysPrint",
+      twitter: "https://x.com/4ThoseGuysPrint",
+      linkedin: "https://linkedin.com/in/4ThoseGuysPrint",
+      instagram: "https://instagram.com/4ThoseGuysPrint",
     },
   },
 ];
@@ -211,10 +211,10 @@ const executiveMembers: TeamMember[] = [
     role: "Graphic Designs Manager",
     image: aboutImages.teamMemberOne,
     socials: {
-      facebook: "https://facebook.com/stephen",
-      twitter: "https://twitter.com/stephen",
-      linkedin: "https://linkedin.com/in/stephen",
-      instagram: "https://instagram.com/stephen",
+     facebook: "https://www.facebook.com/4ThoseGuysPrint",
+      twitter: "https://x.com/4ThoseGuysPrint",
+      linkedin: "https://linkedin.com/in/4ThoseGuysPrint",
+      instagram: "https://instagram.com/4ThoseGuysPrint",
     },
   },
   {
@@ -222,10 +222,10 @@ const executiveMembers: TeamMember[] = [
     role: "Finance Manager",
     image: serviceSublimationThree,
     socials: {
-      facebook: "https://facebook.com/stephen",
-      twitter: "https://twitter.com/stephen",
-      linkedin: "https://linkedin.com/in/stephen",
-      instagram: "https://instagram.com/stephen",
+      facebook: "https://www.facebook.com/4ThoseGuysPrint",
+      twitter: "https://x.com/4ThoseGuysPrint",
+      linkedin: "https://linkedin.com/in/4ThoseGuysPrint",
+      instagram: "https://instagram.com/4ThoseGuysPrint",
     },
   },
   {
@@ -233,10 +233,10 @@ const executiveMembers: TeamMember[] = [
     role: "Creatives Manager",
     image: aboutImages.teamMemberThree,
     socials: {
-      facebook: "https://facebook.com/stephen",
-      twitter: "https://twitter.com/stephen",
-      linkedin: "https://linkedin.com/in/stephen",
-      instagram: "https://instagram.com/stephen",
+     facebook: "https://www.facebook.com/4ThoseGuysPrint",
+      twitter: "https://x.com/4ThoseGuysPrint",
+      linkedin: "https://linkedin.com/in/4ThoseGuysPrint",
+      instagram: "https://instagram.com/4ThoseGuysPrint",
     },
   },
 ];

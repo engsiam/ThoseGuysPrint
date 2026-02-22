@@ -273,7 +273,7 @@ export default function Home() {
       {/* Recent Projects */}
       <section id="projects" className="py-20 px-6 bg-amber-50">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-12 text-gray-900">Recent Projects</h2>
+          <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center">Recent Projects</h2>
           <div className="grid md:grid-cols-4 gap-6">
             {[1, 2, 3, 4].map((i) => (
               <div key={i} className="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">

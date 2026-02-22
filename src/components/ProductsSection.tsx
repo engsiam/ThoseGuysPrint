@@ -6,7 +6,7 @@ import bomber from "@/assets/Bomber-Jacket.webp";
 import hockey from "@/assets/Hockey-Cat-01-1.jpg";
 import letterman from "@/assets/LettermanJacket-Cat-01.jpg";
 import football from "@/assets/Soccer-Cat-01.jpg";
-import soccer from "@/assets/product-soccer.jpg";
+import AmericanFootball from "@/assets/AmericanFootball-Cat-01-1.jpg";
 import seeMoreBg from "@/assets/see-more-bg.png";
 import { Link } from "react-router-dom";
 
@@ -18,8 +18,8 @@ const products = [
   { name: "Basketball", image: basketball },
   { name: "Hockey", image: hockey },
   { name: "Baseball", image: baseball },
-  { name: "Football", image: football },
-  { name: "Soccer", image: soccer },
+  { name: "Football", image: AmericanFootball },
+  { name: "Soccer", image: football },
 ];
 
 const ProductsSection = () => {
@@ -35,7 +35,7 @@ const ProductsSection = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-[hsl(0,0%,15%)]">
+          <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center">
             What We Do
           </h2>
           <p className="mt-4 text-[hsl(0,0%,35%)] text-lg max-w-xl mx-auto">
@@ -51,7 +51,7 @@ const ProductsSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="group relative overflow-hidden rounded-xl cursor-pointer"
+              className="group relative overflow-hidden rounded-xl"
             >
               <div className="aspect-[4/4] overflow-hidden rounded-xl">
                 <img
@@ -63,7 +63,7 @@ const ProductsSection = () => {
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent rounded-xl" />
               <div className="absolute bottom-0 left-0 right-0 p-4 text-center">
-                <h3 className="font-display text-xl md:text-2xl font-bold text-white uppercase tracking-wider drop-shadow-md">
+                <h3 className="font-display text-xl md:text-2xl font-bold text-white uppercase tracking-wider drop-shadow-md bg-black/50 px-2 py-1 rounded">
                   {product.name}
                 </h3>
               </div>

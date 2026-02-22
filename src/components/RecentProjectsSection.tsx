@@ -47,7 +47,7 @@ const RecentProjectsSection = () => {
           viewport={{ once: true }}
           className="text-center mb-14"
         >
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-[hsl(220,20%,20%)]">Recent Projects</h2>
+          <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center">Recent Projects</h2>
           <p className="mt-4 text-[hsl(220,10%,40%)] max-w-2xl mx-auto">
             From distributors, sports teams, clubs and brands, we create high-quality custom apparel that brings your vision to life.
           </p>

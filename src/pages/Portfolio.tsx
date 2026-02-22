@@ -5,21 +5,21 @@ import { Link } from "react-router-dom";
 import type { LucideIcon } from "lucide-react";
 
 // --- Assets Imports ---
-import heroBg from "@/assets/hero-bg.jpg";
+import heroBg from "@/assets/Portfolio-Hero-Image-1-scaled.webp";
 // Product Images
 import FP07 from "@/assets/FP07-1.webp";
 import sliderOne from "@/assets/Group-1321314790.webp";
 import TransformationProcess from "@/assets/TransformationProcess-002.webp";
 // Project Images
 
-import f2jack from "@/assets/F1-Jack-2026.webp";
+
 import projectBaseball from "@/assets/FP01-1.webp";
 import projectVolleyball from "@/assets/FP02-1.webp";
 import fp03 from "@/assets/FP03-1.webp";
 import FP04 from "@/assets/FP04-1.webp";
 import FP06 from "@/assets/FP06-1.webp";
 import Puffer from "@/assets/Puffer-jack-2026.webp";
-import Softshell from "@/assets/Softshell-Protfolio-2026.webp";
+
 
 // --- Icons ---
 import BrandSlider from "@/components/BrandSlider";
@@ -252,7 +252,7 @@ const Portfolio = () => {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="font-display text-3xl font-semibold text-white md:text-6xl text-center"
+              className="font-display text-3xl font-semibold text-white md:text-7xl text-center"
             >
               Imagination to Reality
             </motion.h1>
@@ -260,12 +260,12 @@ const Portfolio = () => {
               From concept to custom, we turn brand visions into apparel
               programs built for scale.
             </p>
-            <a
-              href="#consult"
+            <Link
+              to="/contact"
               className="mt-6 inline-flex rounded-full bg-primary px-8 py-2.5 text-sm font-semibold text-white hover:bg-primary/90 transition-colors"
             >
               Start Your Custom Order
-            </a>
+            </Link>
 
             <TrustedClients />
           </div>

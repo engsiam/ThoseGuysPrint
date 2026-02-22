@@ -22,7 +22,7 @@ const WhyUsSection = () => {
           viewport={{ once: true }}
           className="text-center mb-14"
         >
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-[hsl(220,20%,10%)]">Why Work With Us</h2>
+          <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center">Why Work With Us</h2>
           <p className="mt-4 text-[hsl(220,10%,40%)] text-lg max-w-xl mx-auto">
             We've streamlined our processes to make your experience seamless and efficient.
           </p>

@@ -1,13 +1,19 @@
 import BaseBallCatalog from "@/assets/catalog-km.webp";
-import F1Jacket from "@/assets/proof_design.jpg";
 import ourStoryBg from "@/assets/Our-Story-Hero-Image-scaled.webp";
 import patternBg from "@/assets/pattern.png";
-import PufferJacket from "@/assets/varsity-jacket.jpg";
 import SoftshellPortfolio from "@/assets/pools.jpg";
+import F1Jacket from "@/assets/proof_design.jpg";
 import heroBg from "@/assets/Sports-Hero-Image.webp";
+import PufferJacket from "@/assets/varsity-jacket.jpg";
 import CommonLayout from "@/components/CommonLayout";
 import { motion } from "framer-motion";
 import { CheckCircle2, Mail, Phone } from "lucide-react";
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import CatalogPdf from "@/assets/2025-Catalog.pdf";
+import PdfFlipbookModal from "@/components/PdfFlipbookModal";
+
+const MotionLink = motion(Link);
 
 type TemplateCard = {
   title: string;
@@ -68,6 +74,7 @@ const revealUp = {
 } as const;
 
 const Resources = () => {
+  const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
   return (
     <CommonLayout>
       <div className="bg-[#f2f4f3] text-[#0f172a]">
@@ -99,15 +106,15 @@ const Resources = () => {
               Product specs, mockup tools, sizing charts, FAQs, and more— <br />{" "}
               right at your fingertips.
             </motion.p>
-            <motion.a
+            <MotionLink
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.5 }}
-              href="#questions"
+              to="/contact"
               className="mt-6 inline-flex rounded-full bg-primary px-8 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
             >
               Contact Us Now
-            </motion.a>
+            </MotionLink>
           </div>
         </section>
 
@@ -440,6 +447,9 @@ const Resources = () => {
                 transition={{ duration: 0.45 }}
                 viewport={{ once: true, amount: 0.2 }}
               >
+                <h3 className="font-display lg:text-6xl font-semibold leading-[0.95] text-xl text-black">
+                  YOUR BRAND.
+                </h3>
                 <h3 className="font-display lg:text-6xl font-semibold leading-[0.95] text-primary text-xl">
                   OUR EXPERTISE.
                 </h3>
@@ -452,20 +462,25 @@ const Resources = () => {
                 </p>
 
                 <div className="mt-6 flex flex-wrap gap-3">
-                  <a
-                    href="#"
-                    onClick={(event) => event.preventDefault()}
+                  <Link
+                    to="https://drive.google.com/uc?export=download&id=1aeoLrJVxKt_w-xjZ1os13L8bvWVqSY9k"
+                    download
                     className="inline-flex rounded-full border border-primary px-6 py-2 text-sm font-semibold text-primary hover:bg-primary/10"
                   >
                     Download
-                  </a>
-                  <a
-                    href="#"
-                    onClick={(event) => event.preventDefault()}
+                  </Link>
+                  <Link
+                    to="#"
+                    onClick={() => setIsPdfModalOpen(true)}
                     className="inline-flex rounded-full border border-primary px-6 py-2 text-sm font-semibold text-primary hover:bg-primary/10"
                   >
                     View
-                  </a>
+                  </Link>
+                  <PdfFlipbookModal
+          isOpen={isPdfModalOpen} 
+          onClose={() => setIsPdfModalOpen(false)} 
+          pdfFile={CatalogPdf} 
+        />
                 </div>
               </motion.div>
             </div>
@@ -590,13 +605,13 @@ const Resources = () => {
                   Send us a message and our support team will get back to you
                   within 24 hours.
                 </p>
-                <a
-                  href="#"
+                <Link
+                  to="#"
                   onClick={(event) => event.preventDefault()}
                   className="mt-5 inline-flex rounded-full bg-primary px-6 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
                 >
                   Contact Us
-                </a>
+                </Link>
               </motion.article>
             </div>
           </div>
