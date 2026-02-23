@@ -8,7 +8,7 @@ import F1Jacket from "@/assets/F1-Jack-2026.webp";
 import Leggings from "@/assets/Group-1321314789.webp";
 import Hockey from "@/assets/Hockey-Cat-01-1.webp";
 import Letterman from "@/assets/Letterman-Jackets-scaled.webp";
-import LettermanJacket from "@/assets/Letterman-Jersey-scaled.webp";
+import LettermanJacket from "@/assets/LettermanJacket-Cat-01.webp";
 import PufferJacket from "@/assets/Puffer-jack-2026.webp";
 import Soccer from "@/assets/Soccer-Cat-01.webp";
 import SoftshellJacket from "@/assets/Softshell-Protfolio-2026.webp";
@@ -105,7 +105,7 @@ export const catalogProducts: CatalogProduct[] = [
       "Premium F1 jacket customization built for performance, consistency, and standout team identity.",
   },
   {
-    slug: "softshelljacket",
+    slug: "softshell",
     name: "Weatherproof Softshell Jackets",
     cardLabel: "SOFTSHELL",
     image: SoftshellJacket,
@@ -273,9 +273,9 @@ export const catalogProducts: CatalogProduct[] = [
       "Premium workwear customization built for performance, consistency, and standout team identity.",
   },
   {
-    slug: "leggings",
+    slug: "softball",
     name: "Performance Leggings",
-    cardLabel: "LEGGINGS",
+    cardLabel: "softball",
     image: Leggings,
     heroImage: Leggings,
     detailImage: Leggings,
@@ -336,9 +336,9 @@ export const catalogProducts: CatalogProduct[] = [
       "Premium polo customization built for performance, consistency, and standout team identity.",
   },
   {
-    slug: "athleticshorts",
+    slug: "shorts",
     name: "Athletic Training Shorts",
-    cardLabel: "ATHLETIC",
+    cardLabel: "shorts",
     image: AthleticShorts,
     heroImage: AmericanFootball,
     detailImage: AthleticShorts,
@@ -359,7 +359,7 @@ export const catalogProducts: CatalogProduct[] = [
   {
     slug: "hoodies",
     name: "Premium Custom Hoodies",
-    cardLabel: "HOODIEMASTER",
+    cardLabel: "hoodies",
     image: Hoodies,
     heroImage: AmericanFootball,
     detailImage: Hoodies,
@@ -380,7 +380,7 @@ export const catalogProducts: CatalogProduct[] = [
   {
     slug: "tshirts",
     name: "Custom T-Shirt Programs",
-    cardLabel: "TSHIRT",
+    cardLabel: "T-SHIRT",
     image: Tshirt,
     heroImage: AmericanFootball,
     detailImage: Tshirt,
