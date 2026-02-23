@@ -1,11 +1,16 @@
+import CatalogPdf from "@/assets/2025-Catalog.pdf";
 import badgeAsi from "@/assets/badge-asi.png";
 import badgeDistributor from "@/assets/badge-distributor.png";
 import badgeSage from "@/assets/badge-sage.png";
 import logo from "@/assets/logo.png";
+import PdfFlipbookModal from "@/components/PdfFlipbookModal";
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
 import { Link } from "react-router-dom";
 
+import { useState } from "react";
+
 const Footer = () => {
+  const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
   return (
     <footer className="bg-[hsl(160,30%,10%)]">
       {/* Top section: Logo + Social + Badges */}
@@ -77,7 +82,10 @@ const Footer = () => {
             </h4>
             <ul className="space-y-2 text-sm text-[hsl(0,0%,60%)]">
               <li>
-                <Link to="/portfolio" className="hover:text-white transition-colors">
+                <Link
+                  to="/portfolio"
+                  className="hover:text-white transition-colors"
+                >
                   Corporate Apparel
                 </Link>
               </li>
@@ -89,7 +97,7 @@ const Footer = () => {
                   Hospitality Uniforms
                 </Link>
               </li>
-              
+
               <li>
                 <Link
                   to="/portfolio"
@@ -115,22 +123,34 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white transition-colors">
+                <Link
+                  to="/services"
+                  className="hover:text-white transition-colors"
+                >
                   Dye Sublimation Printing
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white transition-colors">
+                <Link
+                  to="/services"
+                  className="hover:text-white transition-colors"
+                >
                   Embroidery & Tackle Twill
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white transition-colors">
+                <Link
+                  to="/services"
+                  className="hover:text-white transition-colors"
+                >
                   Cut & Sew Services
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-white transition-colors">
+                <Link
+                  to="/services"
+                  className="hover:text-white transition-colors"
+                >
                   Private Label Production
                 </Link>
               </li>
@@ -157,24 +177,38 @@ const Footer = () => {
           </div>
 
           <div>
-            <h4 className="font-display font-semibold text-white mb-4">
-              Help
-            </h4>
+            <h4 className="font-display font-semibold text-white mb-4">Help</h4>
             <ul className="space-y-2 text-sm text-[hsl(0,0%,60%)]">
               <li>
-                <Link to="/guarantee" className="hover:text-white transition-colors">
-                 Guarantee
+                <Link
+                  to="/guarantee"
+                  className="hover:text-white transition-colors"
+                >
+                  Guarantee
                 </Link>
               </li>
               <li>
-                <Link to="/return-policy" className="hover:text-white transition-colors">
+                <Link
+                  to="/return-policy"
+                  className="hover:text-white transition-colors"
+                >
                   Policy Page
                 </Link>
               </li>
               <li>
-                <Link to="/pdf-view" className="hover:text-white transition-colors">
+                <Link
+                   to="#"
+                    onClick={() => setIsPdfModalOpen(true)}
+                  className="hover:text-white transition-colors"
+                >
                   Catalog
+                 
                 </Link>
+                <PdfFlipbookModal
+                    isOpen={isPdfModalOpen}
+                    onClose={() => setIsPdfModalOpen(false)}
+                    pdfFile={CatalogPdf}
+                  />
               </li>
             </ul>
           </div>
