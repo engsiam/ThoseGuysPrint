@@ -21,6 +21,7 @@ import { motion } from "framer-motion";
 import { Clock3, Heart, Star } from "lucide-react";
 import logoImage from "@/assets/ETA-Logo-15-1.png";
 import TrustedClients from "@/components/TrustedClients";
+import { MotionLink } from "@/lib/MotionLink";
 
 // WrapperSection Component
 interface WrapperSectionProps {
@@ -166,15 +167,15 @@ const ETA = () => {
             </motion.p>
 
             {/* CTA Button */}
-            <motion.a
+            <MotionLink
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.6, ease: "easeOut" }}
-              href="#categories"
+              to="/contact"
               className="mt-8 inline-flex rounded-full bg-emerald-500 px-8 py-3 text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:bg-emerald-600 hover:shadow-xl active:scale-95"
             >
               Start Your Custom Order
-            </motion.a>
+            </MotionLink>
 
             {/* Trust Section */}
             <TrustedClients />
