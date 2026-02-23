@@ -1,3 +1,4 @@
+import CatalogPdf from "@/assets/2025-Catalog.pdf";
 import BaseBallCatalog from "@/assets/catalog-km.webp";
 import ourStoryBg from "@/assets/Our-Story-Hero-Image-scaled.webp";
 import patternBg from "@/assets/pattern.png";
@@ -6,12 +7,11 @@ import F1Jacket from "@/assets/proof_design.jpg";
 import heroBg from "@/assets/Sports-Hero-Image.webp";
 import PufferJacket from "@/assets/varsity-jacket.jpg";
 import CommonLayout from "@/components/CommonLayout";
+import PdfFlipbookModal from "@/components/PdfFlipbookModal";
 import { motion } from "framer-motion";
 import { CheckCircle2, Mail, Phone } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import CatalogPdf from "@/assets/2025-Catalog.pdf";
-import PdfFlipbookModal from "@/components/PdfFlipbookModal";
 
 const MotionLink = motion(Link);
 
@@ -155,13 +155,12 @@ const Resources = () => {
             </div>
 
             <motion.div {...revealUp} className="mt-8 text-center">
-              <a
-                href="#"
-                onClick={(event) => event.preventDefault()}
+              <Link
+                to="/mockupage"
                 className="inline-flex rounded-full bg-primary px-7 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
               >
                 See all mockup templates
-              </a>
+              </Link>
             </motion.div>
           </div>
         </section>
@@ -403,13 +402,12 @@ const Resources = () => {
             </div>
 
             <motion.div {...revealUp} className="mt-12 text-center">
-              <a
-                href="#"
-                onClick={(event) => event.preventDefault()}
+              <Link
+                to="/allresources"
                 className="inline-flex rounded-md bg-[#009945] px-8 py-3 text-sm font-bold text-white transition-all hover:bg-[#007a37] shadow-lg hover:-translate-y-0.5"
               >
                 See all sizing charts
-              </a>
+              </Link>
             </motion.div>
           </div>
         </section>
@@ -477,10 +475,10 @@ const Resources = () => {
                     View
                   </Link>
                   <PdfFlipbookModal
-          isOpen={isPdfModalOpen} 
-          onClose={() => setIsPdfModalOpen(false)} 
-          pdfFile={CatalogPdf} 
-        />
+                    isOpen={isPdfModalOpen}
+                    onClose={() => setIsPdfModalOpen(false)}
+                    pdfFile={CatalogPdf}
+                  />
                 </div>
               </motion.div>
             </div>
@@ -582,13 +580,12 @@ const Resources = () => {
                   Schedule a 15-minute call with one of our product specialists
                   to get personalized assistance.
                 </p>
-                <a
-                  href="#"
-                  onClick={(event) => event.preventDefault()}
+                <Link
+                  to="/contact"
                   className="mt-5 inline-flex rounded-full bg-primary px-6 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
                 >
                   Book a Call
-                </a>
+                </Link>
               </motion.article>
 
               <motion.article
@@ -606,8 +603,7 @@ const Resources = () => {
                   within 24 hours.
                 </p>
                 <Link
-                  to="#"
-                  onClick={(event) => event.preventDefault()}
+                  to="mailto:orders@thoseguysprint.com"
                   className="mt-5 inline-flex rounded-full bg-primary px-6 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
                 >
                   Contact Us
