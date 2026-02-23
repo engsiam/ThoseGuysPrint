@@ -167,7 +167,7 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/policy-page" className="hover:text-white transition-colors">
+                <Link to="/return-policy" className="hover:text-white transition-colors">
                   Policy Page
                 </Link>
               </li>

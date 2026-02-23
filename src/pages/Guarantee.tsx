@@ -171,7 +171,7 @@ const Guarantee = () => {
         <section id="promise" className="py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <motion.div {...revealUp} className="text-center">
-              <h2 className="font-display text-3xl font-bold sm:text-4xl">
+              <h2 className="font-display text-4xl font-semibold sm:text-6xl">
                 Our Promise to You
               </h2>
               <p className="mx-auto mt-4 max-w-2xl text-gray-500">
@@ -259,7 +259,7 @@ const Guarantee = () => {
         <section className="bg-[#f8fdf8] py-16 sm:py-24 border-y border-gray-100">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <motion.div {...revealUp} className="text-center">
-              <h2 className="font-display text-3xl font-bold sm:text-4xl">
+              <h2 className="font-display text-4xl font-semibold sm:text-6xl">
                 What Our Customers Say
               </h2>
               <p className="mx-auto mt-3 max-w-2xl text-sm font-medium text-black">
@@ -313,7 +313,7 @@ const Guarantee = () => {
         <section className="bg-white py-16 sm:py-24">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <motion.div {...revealUp} className="text-center">
-              <h2 className="font-display text-3xl font-bold sm:text-4xl">
+              <h2 className="font-display text-4xl font-semibold sm:text-6xl">
                 How Our Guarantee Works
               </h2>
               <p className="mx-auto mt-3 max-w-2xl text-gray-500">
@@ -350,7 +350,7 @@ const Guarantee = () => {
         <section className="bg-[#00B050] py-16 sm:py-20">
           <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
             <motion.div {...revealUp}>
-              <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">
+              <h2 className="font-display text-4xl font-semibold sm:text-5xl text-white">
                 Ready to Experience Risk-Free Printing?
               </h2>
               <p className="mt-4 text-white/90">

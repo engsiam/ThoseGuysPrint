@@ -15,6 +15,7 @@ import Contact from "./pages/Contact";
 import { Scroll } from "lucide-react";
 import ScrollToTop from "./components/ScrollToTop";
 import Guarantee from "./pages/Guarantee";
+import ReturnPolicy from "./pages/ReturnPolicy";
 
 const queryClient = new QueryClient();
 
@@ -35,6 +36,7 @@ const App = () => (
           <Route path="/contact" element={<Contact />} />
           <Route path="/:productSlug" element={<ProductDetails />} />
           <Route path="/guarantee" element={<Guarantee />} />
+          <Route path="/return-policy" element={<ReturnPolicy />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
