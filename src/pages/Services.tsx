@@ -1,14 +1,14 @@
 import clientMad from "@/assets/client-mad.png";
 import clientAccolades from "@/assets/Corporate-Graphics-Solutions.webp";
 import FP02 from "@/assets/Custom-Sizing-Fit-1.webp";
-import midsection from "@/assets/midsection-man-working-scaled.webp";
 import serviceSublimationTwo from "@/assets/Cut-Sew-Customization-01.webp";
 import FP03 from "@/assets/Design-Support.webp";
 import dye from "@/assets/Dye-Sublimation-Printing-01-1.webp";
-import serviceSublimationOne from "@/assets/PRIVATE-LABEL-PRODUCTION.webp";
 import varsityJacket from "@/assets/Embroidery-Tackle-Twill-01.webp";
+import midsection from "@/assets/midsection-man-working-scaled.webp";
 import pools from "@/assets/Moisture-Wicking-Fabric-1.webp";
 import clientCgs from "@/assets/PAC-logo-01.webp";
+import serviceSublimationOne from "@/assets/PRIVATE-LABEL-PRODUCTION.webp";
 import UpPolos from "@/assets/Privet-Label-Production-01-1.webp";
 import UpHoodie from "@/assets/Reverse-Applique-01.webp";
 import FP04 from "@/assets/Rush-Production-scaled.webp";
@@ -17,19 +17,18 @@ import UpLacrosse from "@/assets/Team-Uniform-Kits-01-1.webp";
 import CommonLayout from "@/components/CommonLayout";
 import TrustedClients from "@/components/TrustedClients";
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
-const MotionLink = motion(Link);
 import {
   ArrowDown,
   ArrowRight,
   Briefcase,
   Check,
-  MoveDown,
   PenTool,
   Ruler,
   Star,
   Truck,
 } from "lucide-react";
+import { Link } from "react-router-dom";
+const MotionLink = motion(Link);
 
 type ServiceCard = {
   title: string;
@@ -562,7 +561,6 @@ const Services = () => {
             <MotionLink
               {...revealUp}
               to="/contact"
-              onClick={(event) => event.preventDefault()}
               className="mt-8 inline-flex rounded-full bg-white px-8 py-3 text-sm font-bold text-[#111827] hover:bg-gray-100 transition-colors"
             >
               Let's Work Together
