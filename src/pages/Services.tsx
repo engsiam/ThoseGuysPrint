@@ -1,15 +1,14 @@
 import clientMad from "@/assets/client-mad.png";
 import clientAccolades from "@/assets/Corporate-Graphics-Solutions.webp";
+import FP02 from "@/assets/Custom-Sizing-Fit-1.webp";
+import midsection from "@/assets/midsection-man-working-scaled.webp";
 import serviceSublimationTwo from "@/assets/Cut-Sew-Customization-01.webp";
 import FP03 from "@/assets/Design-Support.webp";
+import dye from "@/assets/Dye-Sublimation-Printing-01-1.webp";
+import serviceSublimationOne from "@/assets/PRIVATE-LABEL-PRODUCTION.webp";
 import varsityJacket from "@/assets/Embroidery-Tackle-Twill-01.webp";
-import FP02 from "@/assets/midsection-man-working-scaled.webp";
 import pools from "@/assets/Moisture-Wicking-Fabric-1.webp";
 import clientCgs from "@/assets/PAC-logo-01.webp";
-import {
-  default as FP01,
-  default as serviceSublimationOne,
-} from "@/assets/PRIVATE-LABEL-PRODUCTION.webp";
 import UpPolos from "@/assets/Privet-Label-Production-01-1.webp";
 import UpHoodie from "@/assets/Reverse-Applique-01.webp";
 import FP04 from "@/assets/Rush-Production-scaled.webp";
@@ -18,10 +17,14 @@ import UpLacrosse from "@/assets/Team-Uniform-Kits-01-1.webp";
 import CommonLayout from "@/components/CommonLayout";
 import TrustedClients from "@/components/TrustedClients";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
+const MotionLink = motion(Link);
 import {
+  ArrowDown,
   ArrowRight,
   Briefcase,
   Check,
+  MoveDown,
   PenTool,
   Ruler,
   Star,
@@ -62,49 +65,49 @@ const serviceCards: ServiceCard[] = [
   {
     title: "Dye Sublimation Printing",
     description:
-      "Full-color, all-over print with premium durability and clean detail.",
-    image: serviceSublimationOne,
+      "Full-color, all over prints with no fading. Perfect for vibrant, detailed designs.",
+    image: dye,
   },
   {
     title: "Embroidery & Tackle Twill",
     description:
-      "High-end stitched decoration for logos, numbers, and identity marks.",
+      "Durable stitching for logos, names and numbers. Premium finish for team apparel.",
     image: varsityJacket,
   },
   {
     title: "Cut & Sew Customization",
     description:
-      "Build custom garments from scratch with complete design control.",
+      "Custom panels, piping, trims. Creqate unique designs tailored to your specifications.",
     image: serviceSublimationTwo,
   },
   {
     title: "Moisture-Wicking Fabric",
     description:
-      "Performance fabric engineered for comfort, airflow, and movement.",
+      "Breathable, high-performance materials designed for comfort and durability.",
     image: pools,
   },
   {
     title: "Custom Sizing & Fit",
     description:
-      "Flexible fit blocks and measurements for youth, women, and men.",
+      "Made-to-order sizing for consistent fit, comfort, and performance across teams.",
     image: FP02,
   },
   {
     title: "Team Uniform Kits",
     description:
-      "Coordinated jersey and short sets with consistent branding quality.",
+      "Complete matching sets for teams, including jerseys and shorts with custom numbers.",
     image: UpLacrosse,
   },
   {
     title: "Private Label Production",
     description:
-      "Custom neck labels, tags, and packaging built around your brand.",
+      "Elevate your brand with custom neck labels, hang tags, and retail-ready packaging.",
     image: UpPolos,
   },
   {
     title: "Heatseal Applique",
     description:
-      "Premium layered embellishments for texture and visual impact.",
+      "Create a unique layered look with fabric sewn underneath for premium texture.",
     image: UpHoodie,
   },
 ];
@@ -132,7 +135,7 @@ const featureSections: FeatureSection[] = [
         desc: "Seamless delivery directly to your clients",
       },
     ],
-    image: FP01,
+    image: serviceSublimationOne,
     sectionBg: "bg-[#fffaf5]", // Light Orange tint
     overlay: {
       icon: Briefcase,
@@ -162,7 +165,7 @@ const featureSections: FeatureSection[] = [
         desc: "All requirements are given top priority",
       },
     ],
-    image: FP02,
+    image: midsection,
     reverse: true,
     sectionBg: "bg-[#f0f9f4]", // Light Green tint
     overlay: {
@@ -278,7 +281,7 @@ const reviews = [
     logo: clientAccolades,
     name: "Dave Thomas",
     company: "Accolades Inc.",
-    text: "Not only did they help us create a completely custom jersey, but they went above and beyond and helped as much as they could with tracking without my request. I truly feel that they cared about my order as much as I did and that is rare to find these days!"
+    text: "Not only did they help us create a completely custom jersey, but they went above and beyond and helped as much as they could with tracking without my request. I truly feel that they cared about my order as much as I did and that is rare to find these days!",
   },
 ];
 
@@ -307,7 +310,7 @@ const Services = () => {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="max-w-3xl font-display text-4xl font-semibold leading-tight text-white sm:text-5xl md:text-7xl"
+              className="max-w-3xl font-display text-4xl font-semibold leading-tight text-white sm:text-5xl md:text-7xl md:leading-[1.1]"
             >
               Custom Apparel Solutions
               <br />
@@ -327,9 +330,10 @@ const Services = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.5 }}
               href="#services-grid"
-              className="mt-6 inline-flex rounded-full bg-primary px-8 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
+              className="mt-6 inline-flex rounded-full bg-primary px-8 py-2.5 text-sm font-normal text-primary-foreground hover:bg-primary/90"
             >
               Explore Services
+              <ArrowDown size={18} strokeWidth={2.5} className="ml-2" />
             </motion.a>
           </div>
         </section>
@@ -345,8 +349,8 @@ const Services = () => {
                 Our Services
               </h2>
               <p className="mx-auto mt-3 max-w-2xl text-md text-[#4b5563]">
-                We provide high-impact custom apparel solutions built for
-                distributor programs and growing brands.
+                We provide comprehensive apparel customization solutions to help
+                your brand stand out.
               </p>
             </motion.div>
 
@@ -363,10 +367,10 @@ const Services = () => {
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="h-[170px] w-full object-cover"
+                    className="h-[270px] w-full object-cover transition-transform duration-500 hover:scale-105 rounded-md"
                   />
-                  <div className="p-4">
-                    <h3 className="font-display text-2xl font-semibold text-[#111827]">
+                  <div className="p-4 text-center">
+                    <h3 className="text-xl font-normal text-[#111827]">
                       {service.title}
                     </h3>
                     <p className="mt-2 text-sm leading-6 text-[#4b5563]">
@@ -555,14 +559,14 @@ const Services = () => {
               solutions that make your distributor programs stand out.
             </motion.p>
 
-            <motion.a
+            <MotionLink
               {...revealUp}
-              href="#"
+              to="/contact"
               onClick={(event) => event.preventDefault()}
               className="mt-8 inline-flex rounded-full bg-white px-8 py-3 text-sm font-bold text-[#111827] hover:bg-gray-100 transition-colors"
             >
-              Book Your Consultation
-            </motion.a>
+              Let's Work Together
+            </MotionLink>
 
             <TrustedClients />
           </div>
