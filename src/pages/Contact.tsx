@@ -1,19 +1,13 @@
 import CommonLayout from "@/components/CommonLayout";
 import { motion } from "framer-motion";
 import {
-  Building2,
   CheckCircle2,
-  ChevronDown,
   Clock,
-  FileText,
   Mail,
   MapPin,
   Phone,
   Star,
   Truck,
-  UploadCloud,
-  User,
-  X,
 } from "lucide-react";
 import React, { useRef, useState } from "react";
 
@@ -43,7 +37,10 @@ const Contact = () => {
     <CommonLayout>
       <div className="bg-[#f8fafc] text-[#0f172a]">
         {/* --- Hero Section --- */}
-        <section className="relative isolate overflow-hidden bg-[#111827] py-20 sm:py-24" style={{ backgroundImage: `url(${backgroundImage})` }}>
+        <section
+          className="relative isolate overflow-hidden bg-[#111827] py-20 sm:py-24"
+          style={{ backgroundImage: `url(${backgroundImage})` }}
+        >
           {/* Background Image/Texture */}
           <div className="absolute inset-0 -z-10 h-full w-full">
             {/* Use a dark texture image or color here matching the top of image_d722c3.jpg */}
@@ -87,178 +84,13 @@ const Contact = () => {
               </p>
             </div>
 
-            <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
-              {/* Name Row */}
-              <div className="grid gap-6 sm:grid-cols-2">
-                <div className="space-y-1">
-                  <label className="text-xs font-bold text-gray-700 uppercase tracking-wide">
-                    Name <span className="text-red-500">*</span>
-                  </label>
-                  <div className="relative">
-                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
-                      <User size={18} strokeWidth={1.5} />
-                    </div>
-                    <input
-                      type="text"
-                      className="w-full rounded border border-gray-300 pl-10 pr-4 py-3 text-sm outline-none focus:border-[#009945] focus:ring-1 focus:ring-[#009945] transition-all"
-                    />
-                  </div>
-                  <p className="text-[10px] text-gray-400">First Name</p>
-                </div>
-                <div className="space-y-1">
-                  <label className="text-xs font-bold text-gray-700 uppercase tracking-wide opacity-0 select-none hidden sm:block">
-                    Last Name
-                  </label>
-                  <div className="relative">
-                    <input
-                      type="text"
-                      className="w-full rounded border border-gray-300 px-4 py-3 text-sm outline-none focus:border-[#009945] focus:ring-1 focus:ring-[#009945] transition-all"
-                    />
-                  </div>
-                  <p className="text-[10px] text-gray-400">Last Name</p>
-                </div>
-              </div>
-
-              {/* Email & Company */}
-              <div className="grid gap-6 sm:grid-cols-2">
-                <div className="space-y-1">
-                  <label className="text-xs font-bold text-gray-700 uppercase tracking-wide">
-                    Email <span className="text-red-500">*</span>
-                  </label>
-                  <div className="relative">
-                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
-                      <Mail size={18} strokeWidth={1.5} />
-                    </div>
-                    <input
-                      type="email"
-                      className="w-full rounded border border-gray-300 pl-10 pr-4 py-3 text-sm outline-none focus:border-[#009945] focus:ring-1 focus:ring-[#009945] transition-all"
-                    />
-                  </div>
-                </div>
-                <div className="space-y-1">
-                  <label className="text-xs font-bold text-gray-700 uppercase tracking-wide">
-                    Company Name <span className="text-red-500">*</span>
-                  </label>
-                  <div className="relative">
-                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
-                      <Building2 size={18} strokeWidth={1.5} />
-                    </div>
-                    <input
-                      type="text"
-                      className="w-full rounded border border-gray-300 pl-10 pr-4 py-3 text-sm outline-none focus:border-[#009945] focus:ring-1 focus:ring-[#009945] transition-all"
-                    />
-                  </div>
-                </div>
-              </div>
-
-              {/* Phone & Source */}
-              <div className="grid gap-6 sm:grid-cols-2">
-                <div className="space-y-1">
-                  <label className="text-xs font-bold text-gray-700 uppercase tracking-wide">
-                    Phone Number <span className="text-red-500">*</span>
-                  </label>
-                  <div className="relative">
-                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
-                      <Phone size={18} strokeWidth={1.5} />
-                    </div>
-                    <input
-                      type="text"
-                      className="w-full rounded border border-gray-300 pl-10 pr-4 py-3 text-sm outline-none focus:border-[#009945] focus:ring-1 focus:ring-[#009945] transition-all"
-                    />
-                  </div>
-                </div>
-                <div className="space-y-1">
-                  <label className="text-xs font-bold text-gray-700 uppercase tracking-wide">
-                    How Did You Hear About Us?
-                  </label>
-                  <div className="relative">
-                    <select className="w-full rounded border border-gray-300 px-4 py-3 text-sm outline-none focus:border-[#009945] focus:ring-1 focus:ring-[#009945] transition-all bg-white text-gray-600 appearance-none cursor-pointer">
-                      <option value=""></option>
-                      <option value="Google">Google Search</option>
-                      <option value="Social">Social Media</option>
-                      <option value="Referral">Referral</option>
-                      <option value="Other">Other</option>
-                    </select>
-                    <div className="absolute inset-y-0 right-0 flex items-center px-3 pointer-events-none text-gray-400">
-                      <ChevronDown size={16} />
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Project Details */}
-              <div className="space-y-1">
-                <label className="text-xs font-bold text-gray-700 uppercase tracking-wide">
-                  Project Details
-                </label>
-                <textarea
-                  rows={5}
-                  className="w-full resize-none rounded border border-gray-300 px-4 py-3 text-sm outline-none focus:border-[#009945] focus:ring-1 focus:ring-[#009945] transition-all"
-                ></textarea>
-              </div>
-
-              {/* File Upload */}
-              <div className="space-y-2">
-                <label className="text-xs font-bold text-gray-700 uppercase tracking-wide">
-                  File Upload
-                </label>
-                <input
-                  type="file"
-                  ref={fileInputRef}
-                  onChange={handleFileChange}
-                  className="hidden"
-                />
-                <div
-                  onClick={() => fileInputRef.current?.click()}
-                  className="w-full rounded border border-dashed border-gray-300 px-6 py-5 flex items-center justify-between text-sm text-gray-500 hover:bg-gray-50 hover:border-[#009945] transition-all cursor-pointer group"
-                >
-                  <span className="group-hover:text-[#009945]">
-                    Choose File(s)
-                  </span>
-                  <UploadCloud
-                    size={20}
-                    className="text-gray-400 group-hover:text-[#009945]"
-                  />
-                </div>
-
-                {/* Preview */}
-                {selectedFile && (
-                  <div className="flex items-center justify-between mt-3 p-3 border border-gray-200 rounded bg-gray-50">
-                    <div className="flex items-center gap-3 overflow-hidden">
-                      <div className="h-10 w-10 flex-shrink-0 bg-white rounded border flex items-center justify-center overflow-hidden">
-                        {selectedFile.type.startsWith("image/") ? (
-                          <img
-                            src={URL.createObjectURL(selectedFile)}
-                            alt="Preview"
-                            className="h-full w-full object-cover"
-                          />
-                        ) : (
-                          <FileText size={20} className="text-gray-500" />
-                        )}
-                      </div>
-                      <div className="flex flex-col">
-                        <span className="text-sm font-medium text-gray-700 truncate max-w-[200px]">
-                          {selectedFile.name}
-                        </span>
-                        <span className="text-xs text-gray-500">
-                          {(selectedFile.size / 1024).toFixed(0)}KB
-                        </span>
-                      </div>
-                    </div>
-                    <button
-                      onClick={handleRemoveFile}
-                      className="p-1 hover:text-red-500 text-gray-400"
-                    >
-                      <X size={18} />
-                    </button>
-                  </div>
-                )}
-              </div>
-
-              <button className="w-full rounded bg-[#009945] py-4 text-sm font-bold text-white transition-all hover:bg-[#007a37] shadow-lg hover:-translate-y-0.5 uppercase tracking-wide">
-                Send Now
-              </button>
-            </form>
+            <iframe
+              id="zohoFormIframe"
+              title="Contact Us Form"
+              src="https://forms.zohopublic.com/thoseguysprint1/form/ContactUsForm/formperma/tNviTn73HHow8fvZFEXTPGem1kk1LPpIS54ISfh98Io"
+              className="w-full border-0 bg-transparent min-h-[850px] min-[481px]:min-h-[1074px] md:min-h-[850px]"
+              loading="lazy"
+            />
           </div>
         </section>
 
@@ -312,7 +144,7 @@ const Contact = () => {
                   Come to our location
                 </p>
                 <p className="mt-4 text-sm font-bold text-[#009945] text-center">
-                 2522 South Road #1002
+                  2522 South Road #1002
                   <br /> Poughkeepsie, New York 12601
                 </p>
               </div>
@@ -323,9 +155,10 @@ const Contact = () => {
         {/* --- Bottom Testimonial & Delivery --- */}
         <section className="relative overflow-hidden py-20">
           {/* Dark Background Image */}
-          <div className="absolute inset-0 bg-[#111827]" style={{ backgroundImage: `url(${factoryTexture})` }}>
-            
-          </div>
+          <div
+            className="absolute inset-0 bg-[#111827]"
+            style={{ backgroundImage: `url(${factoryTexture})` }}
+          ></div>
 
           <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <div className="grid overflow-hidden rounded-2xl bg-[#ecf7e9] shadow-2xl md:grid-cols-2">
