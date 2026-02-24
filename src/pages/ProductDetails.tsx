@@ -7,7 +7,7 @@ import { catalogProducts, findCatalogProduct } from "@/data/catalogProducts";
 import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Star } from "lucide-react";
 import { useEffect, useRef } from "react"; // Added useEffect
-import { Link, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import NotFound from "./NotFound";
 
 type StyleCard = {
@@ -94,8 +94,9 @@ const ProductDetails = () => {
   const carouselRef = useRef<HTMLDivElement>(null);
 
   const scrollCarousel = (direction: "left" | "right") => {
-    if (carouselRef.current) {
-      const scrollAmount = 200; // Adjust scroll distance per click
+    if (carouselRef.current && carouselRef.current.firstElementChild) {
+      // Dynamically calculate the width of one card + the gap (16px)
+      const scrollAmount = carouselRef.current.firstElementChild.clientWidth + 16; 
       carouselRef.current.scrollBy({
         left: direction === "left" ? -scrollAmount : scrollAmount,
         behavior: "smooth",
@@ -106,27 +107,23 @@ const ProductDetails = () => {
   // --- Autoplay Logic ---
   useEffect(() => {
     const interval = setInterval(() => {
-      if (carouselRef.current) {
+      if (carouselRef.current && carouselRef.current.firstElementChild) {
         const { scrollLeft, scrollWidth, clientWidth } = carouselRef.current;
-        const scrollAmount = 200;
+        const scrollAmount = carouselRef.current.firstElementChild.clientWidth + 16;
 
-        // Check if we've reached the end of the carousel
         if (scrollLeft + clientWidth >= scrollWidth - 10) {
-          // Scroll back to the start smoothly
           carouselRef.current.scrollTo({ left: 0, behavior: "smooth" });
         } else {
-          // Keep scrolling right
           carouselRef.current.scrollBy({
             left: scrollAmount,
             behavior: "smooth",
           });
         }
       }
-    }, 3000); // Autoplay fires every 3 seconds (3000ms)
+    }, 3000);
 
-    // Cleanup the interval when the component unmounts
     return () => clearInterval(interval);
-  }, []);
+  }, []); 
 
   if (!product) {
     return <NotFound />;
@@ -292,30 +289,30 @@ const ProductDetails = () => {
                 </button>
 
                 {/* Carousel Container */}
-                <div className="relative w-full max-w-[800px] overflow-hidden">
+                <div className="relative w-full max-w-7xl overflow-hidden">
                   <div
                     ref={carouselRef}
-                    className="flex w-full gap-4 overflow-x-auto snap-x snap-mandatory pb-4 pt-2 scrollbar-hide [&::-webkit-scrollbar]:hidden [-ms-overflow-style:'none'] [scrollbar-width:'none']"
+                    className="flex w-full max-w-7xl gap-4 overflow-x-auto snap-x snap-mandatory pb-4 pt-2 scrollbar-hide [&::-webkit-scrollbar]:hidden [-ms-overflow-style:'none'] [scrollbar-width:'none']"
                   >
                     {recentOrders.map((item) => (
-                      <Link
-                        to={`/${item.slug}`}
+                      <div
                         key={item.slug}
-                        className="group shrink-0 snap-center overflow-hidden rounded-lg border border-[#d6dbe1] bg-white p-1.5 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md"
+                        // UPDATED CLASSES: 
+                        // Mobile: 1 card (approx 80%), Tablet: 3 cards, Desktop (lg): Exactly 5 cards
+                        className="group shrink-0 snap-center overflow-hidden rounded-lg border border-[#d6dbe1] bg-white p-2 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md w-[80%] sm:w-[calc(33.333%-11px)] lg:w-[calc(20%-12.8px)]"
                       >
-                        <div className="aspect-square w-[140px] sm:w-[130px] md:w-[140px]">
+                        <div className="relative aspect-[4/5] w-full overflow-hidden rounded-md bg-gray-100">
                           <img
                             src={item.image}
                             alt={item.cardLabel}
-                            className="h-full w-full object-cover rounded-[2px]"
+                            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                             loading="lazy"
                           />
                         </div>
-                      </Link>
+                      </div>
                     ))}
                   </div>
                 </div>
-
                 {/* Desktop Next Button */}
                 <button
                   type="button"
