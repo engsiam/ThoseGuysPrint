@@ -6,6 +6,7 @@ import clientCgs from "@/assets/client-cgs.png";
 import clientMad from "@/assets/client-mad.png";
 import { motion } from "framer-motion";
 import TrustedClients from "../TrustedClients";
+import { MotionLink } from "@/lib/MotionLink";
 
 interface ProductHeroBannerProps {
   backgroundImage: string;
@@ -57,15 +58,15 @@ const ProductHeroBanner = ({
         >
           {subtitle}
         </motion.p>
-        <motion.a
+        <MotionLink
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.16, duration: 0.5 }}
-          href={ctaHref}
+          to={ctaHref}
           className="mt-5 inline-flex rounded-full bg-primary px-8 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
         >
           {ctaLabel}
-        </motion.a>
+        </MotionLink>
 
         <motion.div
           initial={{ opacity: 0, y: 16 }}

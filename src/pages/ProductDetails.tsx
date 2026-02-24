@@ -96,7 +96,7 @@ const ProductDetails = () => {
   const scrollCarousel = (direction: "left" | "right") => {
     if (carouselRef.current && carouselRef.current.firstElementChild) {
       // Dynamically calculate the width of one card + the gap (16px)
-      const scrollAmount = carouselRef.current.firstElementChild.clientWidth + 16; 
+      const scrollAmount = carouselRef.current.firstElementChild.clientWidth + 16;
       carouselRef.current.scrollBy({
         left: direction === "left" ? -scrollAmount : scrollAmount,
         behavior: "smooth",
@@ -123,7 +123,7 @@ const ProductDetails = () => {
     }, 3000);
 
     return () => clearInterval(interval);
-  }, []); 
+  }, []);
 
   if (!product) {
     return <NotFound />;
@@ -143,21 +143,23 @@ const ProductDetails = () => {
     ...rotatedProducts.filter((item) => item.slug !== product.slug).slice(0, 7),
   ];
 
-  const stylesAndVariants: StyleCard[] = styleSources.map((item, index) => ({
-    slug: item.slug,
-    title: styleNames[index] ?? item.cardLabel,
-    subtitle: item.cardLabel,
-    description:
-      styleDescriptions[index] ?? "Built for dependable custom production.",
-    image: item.image,
-    materialCount: item.materials.length,
-    sizingCount: item.sizing.length,
-  }));
+  const stylesAndVariants = product.variants && product.variants.length > 0
+    ? product.variants
+    : styleSources.map((item, index) => ({
+      title: styleNames[index] ?? item.cardLabel,
+      image: item.image,
+      description: styleDescriptions[index] ?? "Built for dependable custom production.",
+      tags: [
+        "Performance",
+        "Adult & Youth",
+        `${item.materials.length} Fabrics`,
+      ],
+    }));
 
   // Expanded recent orders to have enough items to scroll through
-  const recentOrders = catalogProducts.filter(
-    (item) => item.slug !== product.slug,
-  );
+  const recentOrders = product.recentOrders && product.recentOrders.length > 0
+    ? product.recentOrders.map((img, idx) => ({ id: idx, image: img }))
+    : catalogProducts.filter((item) => item.slug !== product.slug).map((item) => ({ id: item.slug, image: item.image }));
 
   return (
     <CommonLayout>
@@ -166,7 +168,7 @@ const ProductDetails = () => {
           backgroundImage={product.heroImage}
           title={product.heroTitle}
           subtitle={product.heroSubtitle}
-          ctaHref="#overview"
+          ctaHref="/contact"
         />
 
         <ProductOverviewSection product={product} />
@@ -192,21 +194,15 @@ const ProductDetails = () => {
 
             <div className="mx-auto mt-10 grid max-w-7xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {stylesAndVariants.map((item, index) => {
-                const mockTags = [
-                  [
-                    "Performance",
-                    "Adult & Youth",
-                    `${item.materialCount} Fabrics`,
-                  ],
-                  ["Lightweight", "Adult & Youth", "Custom Colors"],
-                  ["Heavyweight", "Men's Cut", "Embroidery"],
-                  ["Breathable", "Unisex Fit", "Sublimation"],
+                const tags = item.tags || [
+                  "Performance",
+                  "Adult & Youth",
+                  "Custom Colors",
                 ];
-                const tags = mockTags[index % mockTags.length];
 
                 return (
                   <motion.div
-                    key={`${item.slug}-${item.title}`}
+                    key={`${index}-${item.title}`}
                     initial={{ opacity: 0, y: 14 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.4, delay: index * 0.05 }}
@@ -229,7 +225,7 @@ const ProductDetails = () => {
 
                       <div className="flex flex-1 flex-col p-4">
                         <div className="mb-4 grid grid-cols-3 gap-2 border-b border-gray-100 pb-4">
-                          {tags.map((tag, i) => (
+                          {tags.slice(0, 3).map((tag, i) => (
                             <span
                               key={i}
                               className="flex items-center justify-center rounded border border-gray-100 bg-gray-50 px-1 py-2 text-center text-[9px] font-bold leading-tight text-gray-600 uppercase tracking-tight"
@@ -296,7 +292,7 @@ const ProductDetails = () => {
                   >
                     {recentOrders.map((item) => (
                       <div
-                        key={item.slug}
+                        key={item.id}
                         // UPDATED CLASSES: 
                         // Mobile: 1 card (approx 80%), Tablet: 3 cards, Desktop (lg): Exactly 5 cards
                         className="group shrink-0 snap-center overflow-hidden rounded-lg border border-[#d6dbe1] bg-white p-2 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md w-[80%] sm:w-[calc(33.333%-11px)] lg:w-[calc(20%-12.8px)]"
@@ -304,7 +300,7 @@ const ProductDetails = () => {
                         <div className="relative aspect-[4/5] w-full overflow-hidden rounded-md bg-gray-100">
                           <img
                             src={item.image}
-                            alt={item.cardLabel}
+                            alt="Recent Order"
                             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                             loading="lazy"
                           />
