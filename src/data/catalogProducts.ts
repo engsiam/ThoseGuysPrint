@@ -99,9 +99,11 @@ import lettermanOrder3 from "@/assets/Custome-Letterman-Jacket-1.webp";
 import lettermanOrder2 from "@/assets/Custome-Letterman-Jacket-2.webp";
 import lettermanOrder5 from "@/assets/Custome-Letterman-Jacket-3.webp";
 import lettermanOrder4 from "@/assets/Custome-Letterman-Jacket-4.webp";
+import stafforder5 from "@/assets/Custome-Stuff-Uniform-1.webp";
 import staffOrder3 from "@/assets/Custome-Stuff-Uniform-2.webp";
 import staffOrder4 from "@/assets/Custome-Stuff-Uniform-3.jpeg";
 import stafforder1 from "@/assets/Custome-Stuff-Uniform-4.webp";
+import stafforder6 from "@/assets/Custome-Stuff-Uniform-5.webp";
 import basketballImage8 from "@/assets/Dye-Sublimated-Crew.webp";
 import basketballImage6 from "@/assets/Dye-Sublimated-V-Neck.webp";
 import F1Jacket from "@/assets/F1-Jack-2026.webp";
@@ -112,6 +114,7 @@ import FP02 from "@/assets/FP02-1.webp";
 import FP04 from "@/assets/FP04-1.webp";
 import FP06 from "@/assets/FP06-1.webp";
 import FP07 from "@/assets/FP07-1.webp";
+import softBallImage7 from "@/assets/Girls-Racerback-Jersey.webp";
 import baseBall2 from "@/assets/Group-1321314723.webp";
 import baseBall3 from "@/assets/Group-1321314724.webp";
 import baseBall4 from "@/assets/Group-1321314725.webp";
@@ -133,6 +136,7 @@ import hockyImage6 from "@/assets/Group-1321314866.webp";
 import soccerJerseys7 from "@/assets/Group-1321314876.webp";
 import soccerJerseys6 from "@/assets/Group-1321314877.webp";
 import soccerJerseys8 from "@/assets/Group-1321314878.webp";
+import softBallImage8 from "@/assets/Group-1321314881.webp";
 import hockyDetails from "@/assets/Hockey-02-scaled.webp";
 import Hockey from "@/assets/Hockey-Cat-01-1.webp";
 import hockyImage5 from "@/assets/Hockey-Jerseys-2.webp";
@@ -166,6 +170,7 @@ import baseBall1 from "@/assets/Print-Strip-Baseball-Jersey.webp";
 import football1 from "@/assets/Pro-Cut-2026.webp";
 import hockyImage1 from "@/assets/Pro-Tank-Game-26.webp";
 import PufferJacket from "@/assets/Puffer-jack-2026.webp";
+import softBallImage3 from "@/assets/Racerback-Tank-2026.webp";
 import basketballImage2 from "@/assets/Reversible-Jersey.webp";
 import football3 from "@/assets/Shoulder-Panel-Jersey.webp";
 import Soccer from "@/assets/Soccer-Cat-01.webp";
@@ -176,6 +181,11 @@ import soccerJerseys3 from "@/assets/Soccer-Jerseys-3.webp";
 import soccerJerseys2 from "@/assets/Soccer-Jerseys-4.webp";
 import soccerJerseys1 from "@/assets/Soccer-Jerseys-5.webp";
 import soccerdetails from "@/assets/Soccer-scaled.webp";
+import softballHeroImage from "@/assets/Softball-Hero-scaled.webp";
+import softBallImage1 from "@/assets/Softball-Jerseys-1.webp";
+import softBallImage4 from "@/assets/Softball-Jerseys-4.webp";
+import softBallImage5 from "@/assets/Softball-Jerseys-5.webp";
+import softballDetailsImage from "@/assets/Softball-scaled.webp";
 import bomber4 from "@/assets/Softshell-2026.webp";
 import SoftshellJacket from "@/assets/Softshell-Protfolio-2026.webp";
 import staffHero from "@/assets/staff-uniform-scaled.webp";
@@ -186,9 +196,16 @@ import Hoodies from "@/assets/Up01-Hoodie.webp";
 import Lacrosse from "@/assets/Up01-Lacrosse.webp";
 import Polos from "@/assets/Up01-Polos.webp";
 import staffImage6 from "@/assets/Utility-Vest-Uniform-26-1.webp";
+import softBallImage2 from "@/assets/V-Neck-Pullover-2026.webp";
+import softBallImage6 from "@/assets/Womens-Circuit-Jersey.webp";
 import WorkWears from "@/assets/Work-Wears.webp";
-import stafforder5 from "@/assets/Custome-Stuff-Uniform-1.webp";
-import stafforder6 from "@/assets/Custome-Stuff-Uniform-5.webp";
+import softOder1 from "@/assets/Custom-Softball-6.webp";
+import softOder2 from "@/assets/Custom-Softball-7.webp";
+import softOder3 from "@/assets/Custom-Softball-1.webp";
+import softOder4 from "@/assets/Custom-Softball-2.webp";
+import softOder5 from "@/assets/Custom-Softball-4.webp";
+import softOder6 from "@/assets/Custom-Softball-5.webp";
+
 
 // 1. Update the Type Definition
 export type ProductVariant = {
@@ -226,6 +243,7 @@ const baseballSizing = [
 const soccerSize = ["Adult (S–3XL)", "Youth (YS–YXL)", "Women's fitted"];
 const footbalSize = ["Adult (XS–4XL)", "Youth (YS–YXL)"];
 const staffSize = ["Adult (XS–4XL)", "Women’s Fit", "Unisex"];
+const softSize = ["Adult (S–3XL)", "Youth (YS–YXL)", "Women's fitted"];
 
 // 2. Add the data to every product
 export const catalogProducts: CatalogProduct[] = [
@@ -1021,28 +1039,95 @@ export const catalogProducts: CatalogProduct[] = [
         tags: ["Professional", "Adult", "Front-Desk"],
       },
     ],
-    recentOrders: [stafforder1, staffOrder3, staffOrder4,stafforder5, stafforder6],
+    recentOrders: [
+      stafforder1,
+      staffOrder3,
+      staffOrder4,
+      stafforder5,
+      stafforder6,
+    ],
   },
   {
-    slug: "softball",
-    name: "Performance Leggings",
+    slug: "softball-jerseys",
+    name: "High-Performance Softball Jerseys",
     cardLabel: "softball",
     image: Leggings,
-    heroImage: Leggings,
-    detailImage: Leggings,
+    heroImage: softballHeroImage,
+    detailImage: softballDetailsImage,
     intro:
-      "Athletic leggings designed for movement and comfort, with full customization for lifestyle and teamwear collections.",
+      "Our softball jerseys are tailored for mobility and moisture control, helping teams stay cool while standing out.",
     materials: [
-      "Four-way stretch fabric",
-      "Sweat-wicking technology",
-      "Flatlock seam construction",
-      "Compression-support fit",
-      "All-over print customization",
+      "Polyester mesh",
+      "Moisture-wicking knit",
+      "Sublimation or tackle-twill options",
     ],
-    sizing: baseSizing,
-    heroTitle: "Custom Leggings for Teams That Win in Style",
+    sizing: softSize,
+    heroTitle: "Custom Softball Jerseys That Deliver Style and Speed",
     heroSubtitle:
-      "Premium leggings customization built for performance, consistency, and standout team identity.",
+      "Lightweight, breathable, and designed to move with you — built for both competition and comfort.",
+    variants: [
+      {
+        title: "Button-Up Jersey",
+        image: softBallImage1,
+        description: "Classic softball cut with a traditional button front.",
+        tags: ["Pro Look", "", "Adult & Youth"],
+      },
+      {
+        title: "V-Neck Pullover",
+        image: softBallImage2,
+        description: "Easy fit pullover for quick movement and comfort.",
+        tags: ["Lightweight", "", "Adult & Youth"],
+      },
+      {
+        title: "Racerback Tank",
+        image: softBallImage3,
+        description:
+          "Designed for airflow and comfort during hot summer games.",
+        tags: ["Women's Fit", "", "Adult"],
+      },
+      {
+        title: "Sleeveless Pro",
+        image: softBallImage4,
+        description: "Streamlined sleeveless jersey built for performance.",
+        tags: ["Performance", "", "Adult/Youth"],
+      },
+      {
+        title: "Fan Replica",
+        image: softBallImage5,
+        description:
+          "Customizable replica version for supporters and sponsors.",
+        tags: ["Supporters", "Adult", "Print"],
+      },
+      {
+        title: "Women's Circuit Jersey",
+        image: softBallImage6,
+        description:
+          "A flexible women's athletic jersey featuring a buttoned front and breathable panels.",
+        tags: ["Buttoned", "Women's Cut", "Athletic"],
+      },
+      {
+        title: "Girl's Racerback Jersey",
+        image: softBallImage7,
+        description:
+          "Lightweight racerback jersey designed for active movement and comfortable performance.",
+        tags: ["Racerback", "Lightweight", "Youth"],
+      },
+      {
+        title: "Stock Cut-Off Jersey",
+        image: softBallImage8,
+        description:
+          "A durable cut-off athletic jersey offering stretch comfort and clean sports styling.",
+        tags: ["Cutoff", "Stretch", "Durable"],
+      },
+    ],
+    recentOrders: [
+      softOder1,
+      softOder2,
+      softOder3,
+      softOder4,
+      softOder5,
+      softOder6,
+    ],
   },
   {
     slug: "lacrosseuniform",
