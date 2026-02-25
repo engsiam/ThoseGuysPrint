@@ -21,28 +21,28 @@ const Footer = () => {
             <img src={logo} alt="ThoseGuysPrint" className="h-28" />
             <div className="flex items-center gap-4 mt-2">
               <a
-                href="#"
+                href="https://www.facebook.com/4ThoseGuysPrint"
                 className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
                 aria-label="Facebook"
               >
                 <Facebook size={18} />
               </a>
               <a
-                href="#"
+                href="https://x.com/4ThoseGuysPrint"
                 className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
                 aria-label="Twitter"
               >
                 <Twitter size={18} />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/thoseguysprint/"
                 className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
                 aria-label="Instagram"
               >
                 <Instagram size={18} />
               </a>
               <a
-                href="#"
+                href="https://www.linkedin.com/company/thoseguys-print"
                 className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
                 aria-label="LinkedIn"
               >
