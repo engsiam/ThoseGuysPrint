@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Mail, Phone } from "lucide-react";
 import React, { useRef, useState } from "react";
+import { Link } from "react-router-dom";
 
 // --- Helper: File Size Formatter ---
 const formatFileSize = (bytes: number) => {
@@ -96,12 +97,12 @@ const Contact = () => {
                 your custom apparel needs in detail.
               </p>
 
-              <a
-                href="#"
+              <Link
+                to="/contact"
                 className="mt-8 flex w-full items-center justify-center rounded-full bg-white py-3.5 text-sm font-bold text-[#1f1a1f] hover:bg-gray-100 transition-colors shadow-lg relative z-10"
               >
                 Book a Call
-              </a>
+              </Link>
 
               <div className="mt-10 space-y-5 pt-6 border-t border-white/10 relative z-10">
                 <div className="flex items-center gap-4 text-sm group cursor-pointer">

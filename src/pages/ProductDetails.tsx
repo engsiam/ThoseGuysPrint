@@ -4,6 +4,7 @@ import CommonLayout from "@/components/CommonLayout";
 import ProductHeroBanner from "@/components/product-details/ProductHeroBanner";
 import ProductOverviewSection from "@/components/product-details/ProductOverviewSection";
 import { catalogProducts, findCatalogProduct } from "@/data/catalogProducts";
+import { MotionLink } from "@/lib/MotionLink";
 import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Star } from "lucide-react";
 import { useEffect, useRef } from "react"; // Added useEffect
@@ -96,7 +97,8 @@ const ProductDetails = () => {
   const scrollCarousel = (direction: "left" | "right") => {
     if (carouselRef.current && carouselRef.current.firstElementChild) {
       // Dynamically calculate the width of one card + the gap (16px)
-      const scrollAmount = carouselRef.current.firstElementChild.clientWidth + 16;
+      const scrollAmount =
+        carouselRef.current.firstElementChild.clientWidth + 16;
       carouselRef.current.scrollBy({
         left: direction === "left" ? -scrollAmount : scrollAmount,
         behavior: "smooth",
@@ -109,7 +111,8 @@ const ProductDetails = () => {
     const interval = setInterval(() => {
       if (carouselRef.current && carouselRef.current.firstElementChild) {
         const { scrollLeft, scrollWidth, clientWidth } = carouselRef.current;
-        const scrollAmount = carouselRef.current.firstElementChild.clientWidth + 16;
+        const scrollAmount =
+          carouselRef.current.firstElementChild.clientWidth + 16;
 
         if (scrollLeft + clientWidth >= scrollWidth - 10) {
           carouselRef.current.scrollTo({ left: 0, behavior: "smooth" });
@@ -143,23 +146,29 @@ const ProductDetails = () => {
     ...rotatedProducts.filter((item) => item.slug !== product.slug).slice(0, 7),
   ];
 
-  const stylesAndVariants = product.variants && product.variants.length > 0
-    ? product.variants
-    : styleSources.map((item, index) => ({
-      title: styleNames[index] ?? item.cardLabel,
-      image: item.image,
-      description: styleDescriptions[index] ?? "Built for dependable custom production.",
-      tags: [
-        "Performance",
-        "Adult & Youth",
-        `${item.materials.length} Fabrics`,
-      ],
-    }));
+  const stylesAndVariants =
+    product.variants && product.variants.length > 0
+      ? product.variants
+      : styleSources.map((item, index) => ({
+          title: styleNames[index] ?? item.cardLabel,
+          image: item.image,
+          description:
+            styleDescriptions[index] ??
+            "Built for dependable custom production.",
+          tags: [
+            "Performance",
+            "Adult & Youth",
+            `${item.materials.length} Fabrics`,
+          ],
+        }));
 
   // Expanded recent orders to have enough items to scroll through
-  const recentOrders = product.recentOrders && product.recentOrders.length > 0
-    ? product.recentOrders.map((img, idx) => ({ id: idx, image: img }))
-    : catalogProducts.filter((item) => item.slug !== product.slug).map((item) => ({ id: item.slug, image: item.image }));
+  const recentOrders =
+    product.recentOrders && product.recentOrders.length > 0
+      ? product.recentOrders.map((img, idx) => ({ id: idx, image: img }))
+      : catalogProducts
+          .filter((item) => item.slug !== product.slug)
+          .map((item) => ({ id: item.slug, image: item.image }));
 
   return (
     <CommonLayout>
@@ -293,7 +302,7 @@ const ProductDetails = () => {
                     {recentOrders.map((item) => (
                       <div
                         key={item.id}
-                        // UPDATED CLASSES: 
+                        // UPDATED CLASSES:
                         // Mobile: 1 card (approx 80%), Tablet: 3 cards, Desktop (lg): Exactly 5 cards
                         className="group shrink-0 snap-center overflow-hidden rounded-lg border border-[#d6dbe1] bg-white p-2 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md w-[80%] sm:w-[calc(33.333%-11px)] lg:w-[calc(20%-12.8px)]"
                       >
@@ -364,17 +373,16 @@ const ProductDetails = () => {
               before production.
             </motion.p>
 
-            <motion.a
+            <MotionLink
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45, delay: 0.12 }}
               viewport={{ once: true, amount: 0.2 }}
-              href="#"
-              onClick={(event) => event.preventDefault()}
+              to="/contact"
               className="mt-7 inline-flex rounded-full bg-[#009945] px-8 py-3 text-base font-semibold text-white hover:bg-[#007a37] transition-colors shadow-lg"
             >
               Get started with a mockup today
-            </motion.a>
+            </MotionLink>
 
             <div className="mx-auto mt-16 grid max-w-5xl grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 relative">
               {processSteps.map((item, index) => (
