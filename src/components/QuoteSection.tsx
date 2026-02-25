@@ -55,9 +55,9 @@ const QuoteSection = () => {
           viewport={{ once: true }}
         >
           {/* Restored the exact glass-card container classes from your original code */}
-          <div className="glass-card w-full">
+          <div className="bg-white w-full">
             {/* Restored the original heading */}
-            <h3 className="font-display text-2xl font-bold p-8 text-white">
+            <h3 className="font-display text-2xl font-bold p-8 text-black">
               Request Your Custom Quote
             </h3>
 
@@ -66,7 +66,7 @@ const QuoteSection = () => {
                 id="zohoFormIframe"
                 src="https://forms.zohopublic.com/thoseguysprint1/form/ContactUsForm/formperma/tNviTn73HHow8fvZFEXTPGem1kk1LPpIS54ISfh98Io"
                 title="Contact Us Form"
-                className="w-full border-0 bg-transparent min-h-[1600px] min-[481px]:min-h-[1000px] md:min-h-[1000px] text-white"
+                className="w-full border-0 bg-transparent min-h-[870px] min-[481px]:min-h-[1000px] md:min-h-[870px] text-white"
               />
             </div>
           </div>
