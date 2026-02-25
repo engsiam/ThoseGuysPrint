@@ -22,6 +22,7 @@ import basketorderImage14 from "@/assets/basket-Ball-7.webp";
 import basketorderImage13 from "@/assets/basket-Ball-8.webp";
 import basketorderImage12 from "@/assets/basket-Ball-9.webp";
 import basketballDetails from "@/assets/Basket-Ball-scaled.webp";
+import shortImage3 from "@/assets/Basket-Ball-Shorts-2026.webp";
 import BasketBall from "@/assets/BasketBall-Cat-01.webp";
 import basketballbgs from "@/assets/Basketball.webp";
 import bomber7 from "@/assets/Bomber-Jack-1.webp";
@@ -34,7 +35,9 @@ import bomber6 from "@/assets/Bomber-Jackets-2.webp";
 import bomber1 from "@/assets/Bomber-Jackets-3.webp";
 import bomber2 from "@/assets/Bomber-Jackets-4-1.webp";
 import bomber3 from "@/assets/Bomber-Jackets-5.webp";
+import shortImage6 from "@/assets/Boxing-shorts-2026.webp";
 import staffImage2 from "@/assets/Button-Down-Shirt-1.webp";
+import teeShirtsImage1 from "@/assets/Classic-Cotton-2026.webp";
 import basketballImage7 from "@/assets/Crew-Neck-Basketball.webp";
 import staffImage3 from "@/assets/Crew-Tee-Uniform-1.webp";
 import basebalOrder1 from "@/assets/Custom-Baseball-1.webp";
@@ -87,6 +90,24 @@ import hockyOrder3 from "@/assets/Custom-Hockey-7.webp";
 import hockyOrder4 from "@/assets/Custom-Hockey-8.webp";
 import hockyOrder5 from "@/assets/Custom-Hockey-9.webp";
 import hockyOrder7 from "@/assets/Custom-Hockey.jpeg";
+import opoloOrder1 from "@/assets/Custom-Polo-1.webp";
+import opoloOrder2 from "@/assets/Custom-Polo-2.webp";
+import opoloOrder3 from "@/assets/Custom-Polo-3.webp";
+import opoloOrder4 from "@/assets/Custom-Polo-4.webp";
+import opoloOrder5 from "@/assets/Custom-Polo-5.webp";
+import opoloOrder6 from "@/assets/Custom-Polo-6.webp";
+import opoloOrder7 from "@/assets/Custom-Polo-7.webp";
+import opoloOrder8 from "@/assets/Custom-Polo-8.webp";
+import shortOrder6 from "@/assets/Custom-Shorts-02-1.webp";
+import shortOrder7 from "@/assets/Custom-Shorts-02-2.webp";
+import shortOrder8 from "@/assets/Custom-Shorts-02-3.webp";
+import shortOrder9 from "@/assets/Custom-Shorts-02-4.webp";
+import shortOrder10 from "@/assets/Custom-Shorts-02-5.webp";
+import shortOrder3 from "@/assets/Custom-Shorts-1-1.webp";
+import shortOrder1 from "@/assets/Custom-Shorts-1.webp";
+import shortOrder4 from "@/assets/Custom-Shorts-2-1.webp";
+import shortOrder2 from "@/assets/Custom-Shorts-2.webp";
+import shortOrder5 from "@/assets/Custom-Shorts-3.webp";
 import soccerOrder7 from "@/assets/Custom-Soccer-1.webp";
 import soccerOrder8 from "@/assets/Custom-Soccer-2.webp";
 import soccerOrder1 from "@/assets/Custom-Soccer-3.webp";
@@ -95,6 +116,12 @@ import soccerOrder3 from "@/assets/Custom-Soccer-5.webp";
 import soccerOrder4 from "@/assets/Custom-Soccer-6.webp";
 import soccerOrder5 from "@/assets/Custom-Soccer-7.webp";
 import soccerOrder6 from "@/assets/Custom-Soccer-8.webp";
+import softOder3 from "@/assets/Custom-Softball-1.webp";
+import softOder4 from "@/assets/Custom-Softball-2.webp";
+import softOder5 from "@/assets/Custom-Softball-4.webp";
+import softOder6 from "@/assets/Custom-Softball-5.webp";
+import softOder1 from "@/assets/Custom-Softball-6.webp";
+import softOder2 from "@/assets/Custom-Softball-7.webp";
 import lettermanOrder3 from "@/assets/Custome-Letterman-Jacket-1.webp";
 import lettermanOrder2 from "@/assets/Custome-Letterman-Jacket-2.webp";
 import lettermanOrder5 from "@/assets/Custome-Letterman-Jacket-3.webp";
@@ -108,12 +135,14 @@ import basketballImage8 from "@/assets/Dye-Sublimated-Crew.webp";
 import basketballImage6 from "@/assets/Dye-Sublimated-V-Neck.webp";
 import F1Jacket from "@/assets/F1-Jack-2026.webp";
 import football8 from "@/assets/Fan-Jersey-Football-26.webp";
+import lacrossImage5 from "@/assets/Fan-Replica-2026.webp";
 import footballDetails from "@/assets/Football-scaled.webp";
 import FP01 from "@/assets/FP01-1.webp";
 import FP02 from "@/assets/FP02-1.webp";
 import FP04 from "@/assets/FP04-1.webp";
 import FP06 from "@/assets/FP06-1.webp";
 import FP07 from "@/assets/FP07-1.webp";
+import hodieImage2 from "@/assets/Full-Zip-2026.webp";
 import softBallImage7 from "@/assets/Girls-Racerback-Jersey.webp";
 import baseBall2 from "@/assets/Group-1321314723.webp";
 import baseBall3 from "@/assets/Group-1321314724.webp";
@@ -123,6 +152,13 @@ import baseBall6 from "@/assets/Group-1321314741.webp";
 import lettermanJacket8 from "@/assets/Group-1321314742.webp";
 import baseBall8 from "@/assets/Group-1321314743.webp";
 import baseBall7 from "@/assets/Group-1321314744.webp";
+import hodieImage1 from "@/assets/Group-1321314779.webp";
+import hodieImage3 from "@/assets/Group-1321314781.webp";
+import hodieImage4 from "@/assets/Group-1321314782.webp";
+import hodieImage5 from "@/assets/Group-1321314783.webp";
+import hodieImage6 from "@/assets/Group-1321314784.webp";
+import hodieImage7 from "@/assets/Group-1321314785.webp";
+import hodieImage8 from "@/assets/Group-1321314786.webp";
 import Leggings from "@/assets/Group-1321314789.webp";
 import football4 from "@/assets/Group-1321314794.webp";
 import football5 from "@/assets/Group-1321314795.webp";
@@ -130,6 +166,7 @@ import basketballImage1 from "@/assets/Group-1321314797.webp";
 import basketballImage3 from "@/assets/Group-1321314799.webp";
 import basketballImage4 from "@/assets/Group-1321314800.webp";
 import basketballImage5 from "@/assets/Group-1321314801.webp";
+import shortDetailsImage from "@/assets/Group-1321314850-scaled.png";
 import hockyImage8 from "@/assets/Group-1321314864.webp";
 import hockyImage7 from "@/assets/Group-1321314865.webp";
 import hockyImage6 from "@/assets/Group-1321314866.webp";
@@ -137,12 +174,21 @@ import soccerJerseys7 from "@/assets/Group-1321314876.webp";
 import soccerJerseys6 from "@/assets/Group-1321314877.webp";
 import soccerJerseys8 from "@/assets/Group-1321314878.webp";
 import softBallImage8 from "@/assets/Group-1321314881.webp";
+import teeShirtsImage6 from "@/assets/Henley-Neck-Tee-2026.webp";
 import hockyDetails from "@/assets/Hockey-02-scaled.webp";
 import Hockey from "@/assets/Hockey-Cat-01-1.webp";
 import hockyImage5 from "@/assets/Hockey-Jerseys-2.webp";
 import hockyImage4 from "@/assets/Hockey-Jerseys-3.webp";
 import hockyImage3 from "@/assets/Hockey-Jerseys-4.webp";
 import hockyHeroBg from "@/assets/Hockey.webp";
+import hodieHero from "@/assets/Hoodie-Hero-Image-scaled.jpg";
+import hodieDetails from "@/assets/Hoodie-scaled.webp";
+import hodiesOrder1 from "@/assets/Hoodies-1-1.webp";
+import hodiesOrder2 from "@/assets/Hoodies-1.webp";
+import hodiesOrder6 from "@/assets/Hoodies-2-1.webp";
+import hodiesOrder3 from "@/assets/Hoodies-2.webp";
+import hodiesOrder5 from "@/assets/Hoodies-3.webp";
+import hodiesOrder4 from "@/assets/Hoodies-4.webp";
 import staffImage8 from "@/assets/Hospitality-Service-Uni-1.webp";
 import football6 from "@/assets/Hybrid-Blitz-Pro-2026.png";
 import Order1 from "@/assets/Image-with-logo-01.webp";
@@ -150,6 +196,18 @@ import Order2 from "@/assets/Image-with-logo-02.webp";
 import Order3 from "@/assets/Image-with-logo-03.webp";
 import Order4 from "@/assets/Image-with-logo-04.webp";
 import Order5 from "@/assets/Image-with-logo-05.webp";
+import lacrossOrder1 from "@/assets/Lacrosse-1.webp";
+import lacrossOrder2 from "@/assets/Lacrosse-2.webp";
+import lacrossOrder3 from "@/assets/Lacrosse-3.webp";
+import lacrossOrder4 from "@/assets/Lacrosse-4.webp";
+import lacrossOrder5 from "@/assets/Lacrosse-5.webp";
+import lacrossImage6 from "@/assets/Lacrosse-8.webp";
+import lacrossHeroImage from "@/assets/Lacrosse-Jerseys-01.webp";
+import lacrossImage1 from "@/assets/Lacrosse-Jerseys-1.webp";
+import lacrossImage2 from "@/assets/Lacrosse-Jerseys-2.webp";
+import lacrossImage3 from "@/assets/Lacrosse-Jerseys-3.webp";
+import lacrossImage4 from "@/assets/Lacrosse-Jerseys-4.webp";
+import lacrossDetailsImage from "@/assets/Lacrosse-scaled.webp";
 import lettermanJacket4 from "@/assets/Letterman-Jackets-05.webp";
 import lettermanJacket1 from "@/assets/Letterman-Jackets-1.webp";
 import lettermanJacket2 from "@/assets/Letterman-Jackets-2.webp";
@@ -161,9 +219,15 @@ import Letterman from "@/assets/Letterman-Jackets-scaled.webp";
 import LettermanDetailsImage from "@/assets/Letterman-Jersey-scaled.webp";
 import LettermanJacket from "@/assets/LettermanJacket-Cat-01.webp";
 import lettermanOrder1 from "@/assets/Lettterman-02-1.webp";
+import poloImage4 from "@/assets/Long-Sleeve-Polo-2026.webp";
+import teeShirtsImage8 from "@/assets/Mock-Neck-Tee-26.webp";
 import staffDetails from "@/assets/One-image-staff-scaled.webp";
 import staffImage5 from "@/assets/Outerwear-Combo-26-1.webp";
+import teeShirtsImage3 from "@/assets/Performance-Tee-2026.webp";
+import poloDetailsImage from "@/assets/Pollo-scaled.webp";
+import poloImage1 from "@/assets/Polo-1.webp";
 import staffImage1 from "@/assets/Polo-Uniform-26-1.webp";
+import poloHeroImage from "@/assets/Polos.webp";
 import hockyImage2 from "@/assets/Practice-Mesh-26.webp";
 import football2 from "@/assets/Practice-Mesh.webp";
 import baseBall1 from "@/assets/Print-Strip-Baseball-Jersey.webp";
@@ -172,6 +236,13 @@ import hockyImage1 from "@/assets/Pro-Tank-Game-26.webp";
 import PufferJacket from "@/assets/Puffer-jack-2026.webp";
 import softBallImage3 from "@/assets/Racerback-Tank-2026.webp";
 import basketballImage2 from "@/assets/Reversible-Jersey.webp";
+import shortImage5 from "@/assets/Rugby-shorts-2026.webp";
+import teeShirtsImage7 from "@/assets/Scoop-Neck-Tee-2026.webp";
+import shortImage8 from "@/assets/Shorts-03-1.webp";
+import shortImage7 from "@/assets/Shorts-03-3.webp";
+import shortImage2 from "@/assets/Shorts-3.webp";
+import shortImage1 from "@/assets/Shorts-4.webp";
+import shortHeroImage from "@/assets/shorts.webp";
 import football3 from "@/assets/Shoulder-Panel-Jersey.webp";
 import Soccer from "@/assets/Soccer-Cat-01.webp";
 import soccerHero from "@/assets/Soccer-Hero-image-scaled.jpg";
@@ -181,6 +252,7 @@ import soccerJerseys3 from "@/assets/Soccer-Jerseys-3.webp";
 import soccerJerseys2 from "@/assets/Soccer-Jerseys-4.webp";
 import soccerJerseys1 from "@/assets/Soccer-Jerseys-5.webp";
 import soccerdetails from "@/assets/Soccer-scaled.webp";
+import shortImage4 from "@/assets/Soccer-Shorts-2026.webp";
 import softballHeroImage from "@/assets/Softball-Hero-scaled.webp";
 import softBallImage1 from "@/assets/Softball-Jerseys-1.webp";
 import softBallImage4 from "@/assets/Softball-Jerseys-4.webp";
@@ -189,7 +261,19 @@ import softballDetailsImage from "@/assets/Softball-scaled.webp";
 import bomber4 from "@/assets/Softshell-2026.webp";
 import SoftshellJacket from "@/assets/Softshell-Protfolio-2026.webp";
 import staffHero from "@/assets/staff-uniform-scaled.webp";
+import lacrossImage7 from "@/assets/Sublimated-Field-Lacrosse-2026.webp";
 import staffImage7 from "@/assets/Technician-Workwear-26-1.webp";
+import teeShirtsImage5 from "@/assets/Tee-Shirt-005-1.webp";
+import teeShirtsDetailsImage from "@/assets/Tee-Shirt-011-scaled.webp";
+import teeShirtsHeroImage from "@/assets/Tee-Shirt.webp";
+import poloImage2 from "@/assets/Three-button-polo-2026.webp";
+import teeShirtsImage2 from "@/assets/Tri-Blend-2026.webp";
+import teeorder6 from "@/assets/Tshirt-1.webp";
+import teeorder1 from "@/assets/Tshirt-2.webp";
+import teeorder2 from "@/assets/Tshirt-3.webp";
+import teeorder3 from "@/assets/Tshirt-4.webp";
+import teeorder4 from "@/assets/Tshirt-5.webp";
+import teeorder5 from "@/assets/Tshirt-6.webp";
 import Tshirt from "@/assets/Tshirt-Cat-01.webp";
 import football7 from "@/assets/Twill-Foodball-2026.webp";
 import Hoodies from "@/assets/Up01-Hoodie.webp";
@@ -197,15 +281,11 @@ import Lacrosse from "@/assets/Up01-Lacrosse.webp";
 import Polos from "@/assets/Up01-Polos.webp";
 import staffImage6 from "@/assets/Utility-Vest-Uniform-26-1.webp";
 import softBallImage2 from "@/assets/V-Neck-Pullover-2026.webp";
+import teeShirtsImage4 from "@/assets/V-Neck-Tee-2026.webp";
 import softBallImage6 from "@/assets/Womens-Circuit-Jersey.webp";
+import poloImage5 from "@/assets/Womens-Cut-Polo-2026.webp";
+import poloImage3 from "@/assets/Work-Polo.webp";
 import WorkWears from "@/assets/Work-Wears.webp";
-import softOder1 from "@/assets/Custom-Softball-6.webp";
-import softOder2 from "@/assets/Custom-Softball-7.webp";
-import softOder3 from "@/assets/Custom-Softball-1.webp";
-import softOder4 from "@/assets/Custom-Softball-2.webp";
-import softOder5 from "@/assets/Custom-Softball-4.webp";
-import softOder6 from "@/assets/Custom-Softball-5.webp";
-
 
 // 1. Update the Type Definition
 export type ProductVariant = {
@@ -244,6 +324,7 @@ const soccerSize = ["Adult (S–3XL)", "Youth (YS–YXL)", "Women's fitted"];
 const footbalSize = ["Adult (XS–4XL)", "Youth (YS–YXL)"];
 const staffSize = ["Adult (XS–4XL)", "Women’s Fit", "Unisex"];
 const softSize = ["Adult (S–3XL)", "Youth (YS–YXL)", "Women's fitted"];
+const poloSize = ["Adult (S–4XL)", "Youth (YS–YXL)", "Women's fitted"];
 
 // 2. Add the data to every product
 export const catalogProducts: CatalogProduct[] = [
@@ -1130,109 +1211,389 @@ export const catalogProducts: CatalogProduct[] = [
     ],
   },
   {
-    slug: "lacrosseuniform",
-    name: "Custom Lacrosse Uniforms",
+    slug: "lacrosse-jerseys",
+    name: "High-Performance Lacrosse Jerseys",
     cardLabel: "LACROSSE",
     image: Lacrosse,
-    heroImage: Lacrosse,
-    detailImage: Lacrosse,
+    heroImage: lacrossHeroImage,
+    detailImage: lacrossDetailsImage,
     intro:
-      "Lacrosse uniforms built for mobility and durability with complete design control for schools and club programs.",
+      "Our lacrosse jerseys deliver a perfect balance of flexibility, ventilation, and durability for both men’s and women’s teams.",
     materials: [
-      "Breathable sport mesh",
-      "Lightweight game-ready construction",
-      "Moisture-control performance finish",
-      "High-resolution sublimation",
-      "Number and logo personalization",
+      "Polyester mesh",
+      "Moisture-wicking polyester",
+      "Sublimation or tackle-twill numbers",
+      "Reinforced seams",
+      "Breathable side panels",
     ],
-    sizing: baseSizing,
-    heroTitle: "Custom Lacrosse Uniforms for Teams That Win in Style",
+    sizing: soccerSize,
+    heroTitle: "Custom Lacrosse Jerseys Built for Speed and Endurance",
     heroSubtitle:
-      "Premium lacrosse customization built for performance, consistency, and standout team identity.",
+      "Designed for the modern athlete — lightweight, flexible, and made for high-intensity play.",
+    variants: [
+      {
+        title: "Pro Mesh Game Jersey",
+        image: lacrossImage1,
+        description:
+          "High-performance mesh jersey with reinforced seams for professional play.",
+        tags: ["Breathable", "Adult & Youth", "Breathable"],
+      },
+      {
+        title: "Reversible Jersey",
+        image: lacrossImage2,
+        description:
+          "Dual-sided jersey for home and away games in one reversible design.",
+        tags: ["2-in-1", "Adult & Youth", "Versatile"],
+      },
+      {
+        title: "Sleeveless Jersey",
+        image: lacrossImage3,
+        description: "Ideal for practices and warm-weather games.",
+        tags: ["Training", "Adult/Youth", "Sleeveless"],
+      },
+      {
+        title: "Women's Racerback",
+        image: lacrossImage4,
+        description:
+          "Form-fitting racerback cut for mobility and breathability.",
+        tags: ["Women's Fit", "Adult", "Racerback"],
+      },
+      {
+        title: "Fan Replica",
+        image: lacrossImage5,
+        description: "Lightweight fan edition inspired by the on-field look.",
+        tags: ["Supporters", "Adult", "Replica"],
+      },
+      {
+        title: "Reversible Lacrosse",
+        image: lacrossImage6,
+        description:
+          "Dual-sided lacrosse jersey offering durable performance and versatile game-day options.",
+        tags: ["Reversible", "Durable", "Versatile"],
+      },
+      {
+        title: "Lacrosse Shooting Shirt",
+        image: lacrossImage7,
+        description:
+          "Lightweight field lacrosse jersey featuring breathable fabric and crisp sublimated artwork.",
+        tags: ["Sublimated", "Lightweight", "Breathable"],
+      },
+    ],
+    recentOrders: [
+      lacrossOrder1,
+      lacrossOrder2,
+      lacrossOrder3,
+      lacrossOrder4,
+      lacrossOrder5,
+    ],
   },
   {
-    slug: "poloshirts",
-    name: "Custom Polo Shirts",
+    slug: "polos",
+    name: "High-Performance Polos",
     cardLabel: "POLOS",
     image: Polos,
-    heroImage: Polos,
-    detailImage: Polos,
+    heroImage: poloHeroImage,
+    detailImage: poloDetailsImage,
     intro:
-      "Premium polos for teams, events, and corporate programs with polished fits and custom branding details.",
+      "Our custom polos combine breathable fabrics and sharp finishes to help your team look confident on and off the field.",
     materials: [
-      "Soft performance knit",
-      "Breathable collar construction",
-      "Wrinkle-resistant finish",
-      "Embroidery-ready chest panels",
-      "Custom trim and button options",
+      "Moisture-wicking polyester",
+      "Cotton blends",
+      "Performance pique knit",
     ],
-    sizing: baseSizing,
-    heroTitle: "Custom Polo Shirts for Teams That Win in Style",
+    sizing: poloSize,
+    heroTitle: "Custom Polos That Bring Professionalism to Every Team",
     heroSubtitle:
-      "Premium polo customization built for performance, consistency, and standout team identity.",
+      "Perfect for corporate wear, coaching staff, and branded events — crafted for comfort and polish.",
+    variants: [
+      {
+        title: "Button Down Polo",
+        image: poloImage1,
+        description:
+          "Lightweight athletic fabric ideal for outdoor work or travel.",
+        tags: ["Moisture-Wicking", "", "Adult & Youth"],
+      },
+      {
+        title: "Three-button Polo",
+        image: poloImage2,
+        description: "Traditional look with soft cotton comfort.",
+        tags: ["Classic", "", "Adult"],
+      },
+      {
+        title: "Work Polo",
+        image: poloImage3,
+        description: "Stylish heather finish for a contemporary uniform look.",
+        tags: ["Modern", "", "Adult"],
+      },
+      {
+        title: "Long-Sleeve Polo",
+        image: poloImage4,
+        description: "Professional look with added coverage for cooler days.",
+        tags: ["Cool Weather", "", "Adult"],
+      },
+      {
+        title: "Women's Cut Polo",
+        image: poloImage5,
+        description: "Contoured fit with shorter sleeves and tailored design.",
+        tags: ["Women's Fit", "", "Adult"],
+      },
+    ],
+    recentOrders: [
+      opoloOrder1,
+      opoloOrder2,
+      opoloOrder3,
+      opoloOrder4,
+      opoloOrder5,
+      opoloOrder6,
+      opoloOrder7,
+      opoloOrder8,
+    ],
   },
   {
     slug: "shorts",
-    name: "Athletic Training Shorts",
+    name: "High-Quality Shorts",
     cardLabel: "shorts",
     image: AthleticShorts,
-    heroImage: AmericanFootball,
-    detailImage: AthleticShorts,
+    heroImage: shortHeroImage,
+    detailImage: shortDetailsImage,
     intro:
-      "Versatile training shorts designed for sport and lifestyle collections, with comfort-focused patterns and custom looks.",
+      "From sports training to casual staff use, our shorts combine flexibility, comfort, and durability for all environments.",
     materials: [
-      "Lightweight performance shell",
-      "Breathable mesh side zones",
-      "Elastic waistband options",
-      "Quick-dry treatment",
-      "Custom print and colorways",
+      "Polyester mesh",
+      "Stretch woven fabric",
+      "Elastic waist with drawcord",
     ],
-    sizing: baseSizing,
-    heroTitle: "Custom Athletic Shorts for Teams That Win in Style",
+    sizing: soccerSize,
+    heroTitle: "Custom Shorts Engineered for Comfort and Performance",
     heroSubtitle:
-      "Premium athletic customization built for performance, consistency, and standout team identity.",
+      "Athletic, casual, and uniform-ready shorts made to move with your team.",
+    variants: [
+      {
+        title: "Athletic Shorts",
+        image: shortImage1,
+        description: "Lightweight mesh shorts for team training and practice.",
+        tags: ["Breathable", "Adult & Youth", "Pinstripes"],
+      },
+      {
+        title: "Performance Shorts",
+        image: shortImage2,
+        description: "Advanced stretch material ideal for sports or movement.",
+        tags: ["Moisture-Wicking", "Adult & Youth", "6 Colors"],
+      },
+      {
+        title: "Basket Ball Shorts",
+        image: shortImage3,
+        description: "Soft cotton shorts for relaxed staff or fan use.",
+        tags: ["Everyday", "", "Adult"],
+      },
+      {
+        title: "Soccer Shorts",
+        image: shortImage4,
+        description: "Curved cut for better comfort and active mobility.",
+        tags: ["Women's", "", "Adult"],
+      },
+      {
+        title: "Rugby Shorts",
+        image: shortImage5,
+        description:
+          "Durable rugby shorts built for intense matches and powerful movement.",
+        tags: ["Durable", "Flexible", "Match-Ready"],
+      },
+      {
+        title: "Boxing Shorts",
+        image: shortImage6,
+        description:
+          "Lightweight boxing shorts designed for speed, comfort, and ring performance.",
+        tags: ["Lightweight", "Freedom", "Performance"],
+      },
+      {
+        title: "Running Shorts",
+        image: shortImage7,
+        description:
+          "Lightweight running shorts with stretch fabric for breathability and unrestricted movement.",
+        tags: ["Lightweight", "Stretch", "Breathable"],
+      },
+      {
+        title: "Board Shorts",
+        image: shortImage8,
+        description:
+          "Quick-dry waterproof board shorts ideal for beach, training, or active movement.",
+        tags: ["Waterproof", "Quick-Dry", "Active"],
+      },
+    ],
+    recentOrders: [
+      shortOrder1,
+      shortOrder2,
+      shortOrder3,
+      shortOrder4,
+      shortOrder5,
+      shortOrder6,
+      shortOrder7,
+      shortOrder8,
+      shortOrder9,
+      shortOrder10,
+    ],
   },
   {
     slug: "hoodies",
-    name: "Premium Custom Hoodies",
+    name: "High-Performance Hoodies",
     cardLabel: "hoodies",
     image: Hoodies,
-    heroImage: AmericanFootball,
-    detailImage: Hoodies,
+    heroImage: hodieHero,
+    detailImage: hodieDetails,
     intro:
-      "Heavyweight and midweight hoodie options made for branded merch, teamwear, and retail-ready collections.",
+      "Made from premium cotton blends and performance fleece, our hoodies deliver comfort, warmth, and sharp customization options",
     materials: [
-      "Cotton-poly fleece blends",
-      "Brushed interior for comfort",
-      "Rib hem and cuff finishing",
-      "Screen print and embroidery ready",
-      "Custom labels and packaging",
+      "280–350 gsm fleece",
+      "cotton/poly blend",
+      "Double-stitched seams",
+      "Print and embroidery-ready",
     ],
-    sizing: baseSizing,
-    heroTitle: "Custom Hoodies for Teams That Win in Style",
+    sizing: poloSize,
+    heroTitle: "Custom Hoodies for Team Spirit & Everyday Comfort",
     heroSubtitle:
-      "Premium hoodie customization built for performance, consistency, and standout team identity.",
+      "Warm, durable, and built for branding — our hoodies keep your team unified on and off the field.",
+    variants: [
+      {
+        title: "Pullover Fleece Hoodie",
+        image: hodieImage1,
+        description: "The go-to team hoodie with a clean front pocket design.",
+        tags: ["Classic", "Adult & Youth", "Screen/Embroidery"],
+      },
+      {
+        title: "Full-Zip Hoodie",
+        image: hodieImage2,
+        description:
+          "Easy layering option ideal for coaches and support teams.",
+        tags: ["Staff/Travel", "Adult & Youth", "Multiple"],
+      },
+      {
+        title: "Performance Crop Hoodie",
+        image: hodieImage3,
+        description: "Lightweight athletic knit for training and warm-ups.",
+        tags: ["Moisture-Wicking", "Adult", "Multiple"],
+      },
+      {
+        title: "Heavyweight Hoodie",
+        image: hodieImage4,
+        description: "Premium thickness for a durable, professional look.",
+        tags: ["330 gsm", "Adult", "Structured Fit"],
+      },
+      {
+        title: "Women's Crop Hoodie",
+        image: hodieImage5,
+        description: "Trend-forward cropped length for sideline wear.",
+        tags: ["Women's Fit", "Adult", "Multiple"],
+      },
+      {
+        title: "French Terry Hoodie",
+        image: hodieImage6,
+        description:
+          "Soft French terry hoodie offering lightweight comfort and everyday casual warmth.",
+        tags: ["Soft", "Lightweight", "Cozy"],
+      },
+      {
+        title: "Oversized Hoodie",
+        image: hodieImage7,
+        description:
+          "Trendy oversized crop hoodie designed for relaxed streetwear comfort and style.",
+        tags: ["Oversized", "Streetwear", "Relaxed"],
+      },
+      {
+        title: "Customize Hoodie",
+        image: hodieImage8,
+        description:
+          "High-performance customizable hoodie featuring durable fabric and personalized design options.",
+        tags: ["Custom", "Performance", "Durable"],
+      },
+    ],
+    recentOrders: [
+      hodiesOrder1,
+      hodiesOrder2,
+      hodiesOrder3,
+      hodiesOrder4,
+      hodiesOrder5,
+      hodiesOrder6,
+    ],
   },
   {
     slug: "tshirts",
-    name: "Custom T-Shirt Programs",
+    name: "High-Performance Tee Shirt",
     cardLabel: "T-SHIRT",
     image: Tshirt,
-    heroImage: AmericanFootball,
-    detailImage: Tshirt,
+    heroImage: teeShirtsHeroImage,
+    detailImage: teeShirtsDetailsImage,
     intro:
-      "Reliable t-shirt production for promotions, teams, and brand launches with consistent quality and fit.",
-    materials: [
-      "Multiple cotton and blend options",
-      "Soft-touch finishing",
-      "Reinforced neckline construction",
-      "High-quality print compatibility",
-      "Bulk production consistency",
-    ],
+      "Built for comfort and printing versatility, our custom tees are available in multiple fits and fabric weights.",
+    materials: ["Ringspun cotton", "Tri-blend", "Polyester performance knit"],
     sizing: baseSizing,
-    heroTitle: "Custom T-Shirts for Teams That Win in Style",
+    heroTitle: "Custom Tee Shirts Designed for Everyday Impact",
     heroSubtitle:
-      "Premium t-shirt customization built for performance, consistency, and standout team identity.",
+      "Soft, durable tees that showcase your brand, team, or message — perfect for events and uniforms.",
+    variants: [
+      {
+        title: "Classic Cotton Tee",
+        image: teeShirtsImage1,
+        description:
+          "Soft cotton tee ideal for screen printing and embroidery.",
+        tags: ["Everyday", "", "Adult & Youth"],
+      },
+      {
+        title: "Premium Tri-Blend Tee",
+        image: teeShirtsImage2,
+        description:
+          "Ultra-soft and stretchy tri-blend for retail-quality comfort.",
+        tags: ["Lightweight", "", "Adult"],
+      },
+      {
+        title: "Performance Tee",
+        image: teeShirtsImage3,
+        description:
+          "Athletic-grade polyester tee for training and outdoor wear.",
+        tags: ["Moisture-Wicking", "", "Adult & Youth"],
+      },
+      {
+        title: "V-Neck Tee",
+        image: teeShirtsImage4,
+        description: "Sleek v-neck style ideal for uniforms and casual wear.",
+        tags: ["Modern", "", "Adult/Youth"],
+      },
+      {
+        title: "Long-Sleeve Tee",
+        image: teeShirtsImage5,
+        description: "Extended coverage for cooler climates or staff uniforms.",
+        tags: ["Layering", "", "Adult"],
+      },
+      {
+        title: "Henley Neck Tee",
+        image: teeShirtsImage6,
+        description:
+          "A versatile Henley tee ideal for everyday comfort and casual layering.",
+        tags: ["Casual", "Versatile", "Adult"],
+      },
+      {
+        title: "Scoop Neck Tee",
+        image: teeShirtsImage7,
+        description:
+          "A relaxed scoop-neck tee offering minimal styling and lightweight all-day comfort.",
+        tags: ["Youth Sizes", "Relaxed", "Comfort"],
+      },
+      {
+        title: "Mock Neck Tee",
+        image: teeShirtsImage8,
+        description:
+          "A clean mock-neck giving a modern, elevated everyday style.",
+        tags: ["Modern", "Adult & Youth", "Clean"],
+      },
+    ],
+    recentOrders: [
+      teeorder1,
+      teeorder2,
+      teeorder3,
+      teeorder4,
+      teeorder5,
+      teeorder6,
+    ],
   },
 ];
 
