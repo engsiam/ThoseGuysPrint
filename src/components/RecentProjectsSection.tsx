@@ -14,7 +14,7 @@ import projectHockey from "@/assets/FeaturedProjectsTemplatePSD-FrontBack-D-WARR
 import projectBasketball from "@/assets/project-basketball2.jpg";
 import projectLacrosse from "@/assets/FeaturedProjectsTemplatePSD-FrontBack-D-RUGBY-3.webp";
 import projectRugby from "@/assets/FeaturedProjectsTemplatePSD-FrontBack-D-RUGBY2-1.webp";
-import f1jacket from "@/assets/F1-Jack-2026.webp";
+import f1jacket from "@/assets/FP07-1.webp";
 import FP04 from "@/assets/FP04-1.webp";
 import fp02 from "@/assets/FP02-1.webp";
 

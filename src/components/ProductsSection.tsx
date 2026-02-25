@@ -10,16 +10,17 @@ import AmericanFootball from "@/assets/AmericanFootball-Cat-01-1.jpg";
 import seeMoreBg from "@/assets/see-more-bg.png";
 import { Link } from "react-router-dom";
 
+
 const MotionLink = motion(Link);
 
 const products = [
-  { name: "Letterman", image: letterman },
-  { name: "Bomber", image: bomber },
-  { name: "Basketball", image: basketball },
-  { name: "Hockey", image: hockey },
-  { name: "Baseball", image: baseball },
-  { name: "Football", image: AmericanFootball },
-  { name: "Soccer", image: football },
+  { name: "Letterman", image: letterman, link: "/lettermanjacket" },
+  { name: "Bomber", image: bomber,link: "/bomberjacket" },
+  { name: "Basketball", image: basketball,link: "/basketball-jersey" },
+  { name: "Hockey", image: hockey,link: "/hockey-jerseys" },
+  { name: "Baseball", image: baseball,link: "/baseball" },
+  { name: "Football", image: AmericanFootball,link:"/football-jerseys" },
+  { name: "Soccer", image: football,link:"/soccer-jersey" },
 ];
 
 const ProductsSection = () => {
@@ -45,7 +46,8 @@ const ProductsSection = () => {
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
           {products.map((product, index) => (
-            <motion.div
+            <MotionLink
+              to={product.link}
               key={product.name}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -67,7 +69,7 @@ const ProductsSection = () => {
                   {product.name}
                 </h3>
               </div>
-            </motion.div>
+            </MotionLink>
           ))}
 
           <MotionLink

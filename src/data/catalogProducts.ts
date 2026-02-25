@@ -533,7 +533,7 @@ export const catalogProducts: CatalogProduct[] = [
         tags: ["Lightweight", "Adult", "Embroidery"],
       },
     ],
-    recentOrders: [Order2, Order4, Order1, Order3, Order5],
+    recentOrders: [],
   },
   {
     slug: "softshell",
@@ -569,7 +569,7 @@ export const catalogProducts: CatalogProduct[] = [
         tags: ["Versatile", "Unisex", "Micro-Fleece"],
       },
     ],
-    recentOrders: [Order5, Order1, Order4, Order2, Order3],
+    recentOrders: [],
   },
   {
     slug: "pufferjacket",
@@ -605,7 +605,7 @@ export const catalogProducts: CatalogProduct[] = [
         tags: ["Lightweight", "Unisex", "Water-Repellent"],
       },
     ],
-    recentOrders: [Order3, Order2, Order5, Order4, Order1],
+    recentOrders: [],
   },
   {
     slug: "baseball",
