@@ -74,7 +74,7 @@ const ProductHeroBanner = ({
           transition={{ delay: 0.24, duration: 0.5 }}
           className="mt-5 flex flex-col items-center gap-3 sm:flex-row sm:gap-4"
         >
-          <div className="hidden h-9 w-px bg-white/25 sm:block" />
+          {/* <div className="hidden h-9 w-px bg-white/25 sm:block" /> */}
           <TrustedClients />
         </motion.div>
       </div>
