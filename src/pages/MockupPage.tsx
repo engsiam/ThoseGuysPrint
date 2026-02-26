@@ -10,6 +10,26 @@ import SoccerJersey from "@/assets/mockup-design.webp";
 import Bomber from "@/assets/bomber-design.webp";
 import Dufflebag from "@/assets/rem.webp";
 import Sublimated from "@/assets/team.webp";
+import Spandex from "@/assets/pants.webp";
+import Cycling from "@/assets/long-slee.webp";
+import Fisher from "@/assets/fisher-shirt.webp";
+import mockup from "@/assets/mockup-design.webp";
+import kc from "@/assets/kc.webp";
+import LacrosseImaage from "@/assets/proof_design.webp";
+import Cheerleading from "@/assets/Cheerleading.webp";
+import Wrestling from "@/assets/Wrestling-Singlets.webp";
+import Tracksuit from "@/assets/Tracksuit.webp";
+import vneck from "@/assets/v-neck.webp";
+import mockUpTshirt from "@/assets/tee-shirt-mm.webp";
+import tankUp from "@/assets/tank.webp";
+import longSleeve from "@/assets/Long-Sleeve-Tee-Shirts.webp";
+import submitHoddie from "@/assets/hoddie.webp";
+import zipPolo from "@/assets/zip-polo.webp";
+import varcityJakcet from "@/assets/varsity-jacket.webp";
+import ameFootbal from "@/assets/footbal.webp";
+import poolsImage from "@/assets/pools.webp";
+import fisherShirt from "@/assets/fisher-shirt.webp";
+import VolleyballImage from "@/assets/Volleyball.webp";
 
 // ==========================================
 // 32 PCS MOCKUP DATA (JSON Array)
@@ -26,27 +46,27 @@ const templatesData = [
   { id: 9, title: "Dufflebag Template", image: Dufflebag, link: "https://drive.google.com/uc?export=download&id=1tdWEhCYEptUrpxecn01dIxCj__rgfidV" },
   { id: 10, title: "Sublimated Basketball", image: Sublimated, link: "https://drive.google.com/uc?export=download&id=1JhbsUPWqlDRUD_xwlDB16Q3yUGHYKS2E" },
   { id: 11, title: "Mockup Short Design Uniform", image: Volleyball, link: "https://drive.google.com/uc?export=download&id=1cN9a_Vnyt4dAeWx1dK6qyfkDtM7S7rIt" },
-  { id: 12, title: "Volleyball Spandex", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Volleyball+Spandex", link: "#" },
-  { id: 13, title: "Fastpitch Softball Jersey", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Fastpitch+Jersey", link: "#" },
-  { id: 14, title: "Fastpitch Pants", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Fastpitch+Pants", link: "#" },
-  { id: 15, title: "Track & Field Singlet", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Track+Singlet", link: "#" },
-  { id: 16, title: "Track Shorts", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Track+Shorts", link: "#" },
-  { id: 17, title: "Football Jersey", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Football+Jersey", link: "#" },
-  { id: 18, title: "Football Pants", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Football+Pants", link: "#" },
-  { id: 19, title: "Rugby Jersey", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Rugby+Jersey", link: "#" },
-  { id: 20, title: "Rugby Shorts", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Rugby+Shorts", link: "#" },
-  { id: 21, title: "E-Sports Gaming Jersey", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=E-Sports+Jersey", link: "#" },
-  { id: 22, title: "Classic Polo Shirt", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Polo+Shirt", link: "#" },
-  { id: 23, title: "Quarter Zip Pullover", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Quarter+Zip", link: "#" },
-  { id: 24, title: "Full Zip Warmup Jacket", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Warmup+Jacket", link: "#" },
-  { id: 25, title: "Pullover Hoodie", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Pullover+Hoodie", link: "#" },
-  { id: 26, title: "Zip-Up Hoodie", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Zip-Up+Hoodie", link: "#" },
-  { id: 27, title: "Athletic Sweatpants", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Sweatpants", link: "#" },
-  { id: 28, title: "Performance Joggers", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Joggers", link: "#" },
-  { id: 29, title: "Compression Long Sleeve", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Compression+Top", link: "#" },
-  { id: 30, title: "Compression Tights", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Compression+Tights", link: "#" },
-  { id: 31, title: "Sideline Coaching Jacket", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Coaching+Jacket", link: "#" },
-  { id: 32, title: "Team Beanie & Cap", image: "https://placehold.co/600x600/f8f9fa/a1a1aa?text=Beanie+%26+Cap", link: "#" },
+  { id: 12, title: "Baseball/Softball Pants", image: Spandex, link: "https://drive.google.com/uc?export=download&id=1uERVYz5xO8U52aBUHw2gxVSAjkbbxSbU" },
+  { id: 13, title: "Cycling Jersey", image: Spandex, link: "https://drive.google.com/uc?export=download&id=18702345678901234567890123456789" },
+  { id: 14, title: "Full Sleeve Cycling Jersey", image: Cycling, link: "https://drive.google.com/uc?export=download&id=1nIswfcdeEojNA2dVVizwxkCV5HmPy8B4" },
+  { id: 15, title: "Fisher Shirt", image: Fisher, link: "https://drive.google.com/uc?export=download&id=1bdJTw24S6CzAEvjvuXYovJPJ0IcVvAnY" },
+  { id: 16, title: "Mockup Design Uniform", image: mockup, link: "https://drive.google.com/uc?export=download&id=1bdJTw24S6CzAEvjvuXYovJPJ0IcVvAnY" },
+  { id: 17, title: "Mockup Short Design", image: kc, link: "https://drive.google.com/uc?export=download&id=1cN9a_Vnyt4dAeWx1dK6qyfkDtM7S7rIt" },
+  { id: 18, title: "Lacrosse Uniform Design", image: LacrosseImaage, link: "https://drive.usercontent.google.com/download?id=1OIbNk83SxZjLY0m_GkQCH33ned81Yx5&export=download&authuser=0" },
+  { id: 19, title: "Cheerleader Uniform", image: Cheerleading, link: "https://drive.google.com/uc?export=download&id=1wAxdKWVyEG0b-GykLiTZj6ewyCUcxEG-/" },
+  { id: 20, title: "Wrestling Design", image: Wrestling, link: "https://drive.google.com/uc?export=download&id=1chXAcY-2mbS2_5kVB1k_kxhUW_A_JLUd" },
+  { id: 21, title: "Tracker Template Mockup", image: Tracksuit, link: "https://drive.google.com/uc?export=download&id=1Pja-thGamk7vOZWq_IJqMxK5H7xByee6" },
+  { id: 22, title: "Baseball Softball Racerback", image: vneck, link: "https://drive.google.com/uc?export=download&id=1oYZTm46kY4IjBEMTWaAAG-inpxdz16jg" },
+  { id: 23, title: "Sublimated T-shirt Mockup", image: mockUpTshirt, link: "https://drive.google.com/uc?export=download&id=12LP0yw6-_C2LNNXg25KW9HHvbMnXMlC0" },
+  { id: 24, title: "Tanktop Mockup", image: tankUp, link: "https://drive.google.com/uc?export=download&id=1Pja-thGamk7vOZWq_IJqMxK5H7xByee6" },
+  { id: 25, title: "Sublimated Long Sleeve T-shirt", image: longSleeve, link: "https://drive.google.com/uc?export=download&id=17890123456789012345678901234567" },
+  { id: 26, title: "Sublimated Hoodie", image: submitHoddie, link: "https://drive.google.com/uc?export=download&id=1YiuRWC9NIjzDIW7kuBWoNJ8B-KccgomE" },
+  { id: 27, title: "Zipped T-shirt Uniform", image: zipPolo, link: "https://drive.google.com/uc?export=download&id=1ooBWy3NPVN7ldtVapNNfjrbUufhBtAg4" },
+  { id: 28, title: "Varsity Jacket Uniform", image: varcityJakcet, link: "https://drive.google.com/uc?export=download&id=1UxDh-CItN82FeJNWOIiDU4qlyDJyQkB_" },
+  { id: 29, title: "American Football", image: ameFootbal, link: "https://drive.google.com/uc?export=download&id=1P4x8eKEFC-Mjw4cENzX-wYyeZ0E9VDxA" },
+  { id: 30, title: "Polo Uniform Mockup", image: poolsImage, link: "https://drive.google.com/uc?export=download&id=1v8i7x34w9USIitFcy_VJfihBGnw_Tfqw" },
+  { id: 31, title: "Fisher Shirt", image: fisherShirt, link: "https://drive.google.com/uc?export=download&id=1RO4hPIYCMZEMYxSdCbRK2KuUNe7rh3jx" },
+  { id: 32, title: "Volleyball Uniform Mockup", image: VolleyballImage, link: "https://drive.google.com/uc?export=download&id=1rpHL9UpuiBjv_pIjcIShnYXxucR9pLy2" },
 ];
 
 const heroBg = "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=2000&auto=format&fit=crop"; 
