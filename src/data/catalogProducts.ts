@@ -286,6 +286,12 @@ import softBallImage6 from "@/assets/Womens-Circuit-Jersey.webp";
 import poloImage5 from "@/assets/Womens-Cut-Polo-2026.webp";
 import poloImage3 from "@/assets/Work-Polo.webp";
 import WorkWears from "@/assets/Work-Wears.webp";
+import f1ImageDetails from "@/assets/f1ImageDetails.webp";
+import F1Products from "@/assets/F1-Products.webp";
+import SoftshellHeroImage from "@/assets/Softshell-jackets-Hero-Image.webp";
+import SoftshellDetailsImage from "@/assets/Softshell-jackets.webp";
+import pufferHero from "@/assets/Puffer-Jackets-Hero-Image.webp";
+import PufferDetailsImage from "@/assets/PufferDetailsImage.webp";
 
 // 1. Update the Type Definition
 export type ProductVariant = {
@@ -500,112 +506,263 @@ export const catalogProducts: CatalogProduct[] = [
     ],
   },
   {
-    slug: "f1jacket",
+    slug: "f1-jacket",
     name: "Performance F1 Jackets",
     cardLabel: "F1 JACKET",
     image: F1Jacket,
-    heroImage: F1Jacket,
-    detailImage: F1Jacket,
+    heroImage: f1ImageDetails,
+    detailImage: F1Products,
     intro:
-      "Built for motorsport-inspired styling with precision paneling, technical fabrics, and branding flexibility.",
+      "A modern classic that combines comfort, versatility, and branding impact — perfect for casual uniforms or off-field apparel.",
     materials: [
-      "Performance polyester shell",
-      "Strategic contrast panels",
-      "Moisture-managing interior",
-      "Durable seam construction",
-      "Sublimation and embroidery ready",
+      "Satin or nylon shell",
+      "Ribbed cuffs and waistband",
+      "YKK zipper",
+      "Optional lining and embroidery",
+      
     ],
     sizing: baseSizing,
-    heroTitle: "Custom F1 Jackets for Teams That Win in Style",
+    heroTitle: "Custom F1 Jackets for Teams, Staff, and Events",
     heroSubtitle:
       "Premium F1 jacket customization built for performance, consistency, and standout team identity.",
     variants: [
       {
-        title: "Speedline Pro",
-        image: FP01,
-        description: "Aerodynamic design with reinforced stitching.",
-        tags: ["Pro Performance", "Unisex", "Sublimated"],
+        title: "Memory Bomber",
+        image: bomber1,
+        description: "Gloss finish bomber ideal for team travel and events.",
+        tags: ["Lightweight", "Adult & Youth", "Embroidery/ Print"],
       },
       {
-        title: "Trackside Classic",
-        image: FP02,
-        description: "Traditional F1 styling with comfort-focused materials.",
-        tags: ["Lightweight", "Adult", "Embroidery"],
+        title: "Nylon Bomber",
+        image: bomber2,
+        description: "Athletic two‑button neckline for comfort and mobility.",
+        tags: ["Lightweight", "Adult & Youth", "6 Colors"],
+      },
+      {
+        title: "Puffer Jacket",
+        image: bomber3,
+        description: "Old‑school silhouette with modern materials.",
+        tags: ["Retro", "Adult & Youth", "8 Colors"],
+      },
+      {
+        title: "Softshell Bomber",
+        image: bomber4,
+        description: "Old‑school silhouette with modern materials.",
+        tags: ["Mobility", "Adult & Youth", "Custom Colors"],
+      },
+      {
+        title: "Coaches Bomber",
+        image: bomber5,
+        description: "Cool and lightweight option for hot‑weather games.",
+        tags: ["Summer", "Adult & Youth", "10 Color Combos"],
+      },
+      {
+        title: "F1 bomber Jackets",
+        image: bomber6,
+        description:
+          "Specifically designed for women with tailored fit and v-neck styling for comfort and performance.",
+        tags: ["V-neck", "Women's Cut", "6 Colors"],
+      },
+      {
+        title: "Sublimated Bomber",
+        image: bomber7,
+        description:
+          "A sleek performance bomber featuring bold sublimated graphics and a modern athletic fit.",
+        tags: ["Full Button", "Performance Fit", "Modern Styling"],
+      },
+      {
+        title: "Vintage Throwback",
+        image: bomber8,
+        description:
+          "Two-tone design with contrast piping and trim details for a classic athletic look.",
+        tags: ["Retro Print", "Classic Style", "Bold Colors"],
       },
     ],
-    recentOrders: [],
+    recentOrders: [
+      bomberOrder1,
+      bomberOrder2,
+      bomberOrder3,
+      bomberOrder4,
+      bomberOrder5,
+      bomberOrder6,
+      bomberOrder7,
+      bomberOrder8,
+      bomberOrder9,
+      bomberOrder10,
+      bomberOrder11,
+    ],
   },
   {
-    slug: "softshell",
-    name: "Weatherproof Softshell Jackets",
+    slug: "softshell-jacket",
+    name: "High-Performance Softshell Jackets",
     cardLabel: "SOFTSHELL",
     image: SoftshellJacket,
-    heroImage: SoftshellJacket,
-    detailImage: SoftshellJacket,
+    heroImage: SoftshellHeroImage,
+    detailImage: SoftshellDetailsImage,
     intro:
       "Softshell outerwear designed for all-weather use, combining comfort, stretch, and lightweight protection.",
     materials: [
-      "Water-resistant shell fabric",
-      "Windproof layering",
-      "Micro-fleece inner backing",
-      "Breathable membrane",
-      "Custom zipper and pull options",
+      "Satin or nylon shell",
+      "Ribbed cuffs and waistband",
+      "YKK zipper",
+      "Optional lining and embroidery",
     ],
     sizing: baseSizing,
-    heroTitle: "Custom Softshell Jackets for Teams That Win in Style",
+    heroTitle: "Custom Softshell Jackets for Teams, Staff, and Events",
     heroSubtitle:
-      "Premium softshell customization built for performance, consistency, and standout team identity.",
-    variants: [
+      "Lightweight, stylish Softshell personalized with your logo — perfect for professional teams, schools, or corporate crews..",
+        variants: [
       {
-        title: "Alpine Tech",
-        image: FP04,
-        description: "Full wind protection with high-stretch mobility.",
-        tags: ["Weatherproof", "Adult", "4-Way Stretch"],
+        title: "Memory Bomber",
+        image: bomber1,
+        description: "Gloss finish bomber ideal for team travel and events.",
+        tags: ["Lightweight", "Adult & Youth", "Embroidery/ Print"],
       },
       {
-        title: "Core Softshell",
-        image: FP06,
-        description: "The essential hybrid layer for year-round team branding.",
-        tags: ["Versatile", "Unisex", "Micro-Fleece"],
+        title: "Nylon Bomber",
+        image: bomber2,
+        description: "Athletic two‑button neckline for comfort and mobility.",
+        tags: ["Lightweight", "Adult & Youth", "6 Colors"],
+      },
+      {
+        title: "Puffer Jacket",
+        image: bomber3,
+        description: "Old‑school silhouette with modern materials.",
+        tags: ["Retro", "Adult & Youth", "8 Colors"],
+      },
+      {
+        title: "Softshell Bomber",
+        image: bomber4,
+        description: "Old‑school silhouette with modern materials.",
+        tags: ["Mobility", "Adult & Youth", "Custom Colors"],
+      },
+      {
+        title: "Coaches Bomber",
+        image: bomber5,
+        description: "Cool and lightweight option for hot‑weather games.",
+        tags: ["Summer", "Adult & Youth", "10 Color Combos"],
+      },
+      {
+        title: "F1 bomber Jackets",
+        image: bomber6,
+        description:
+          "Specifically designed for women with tailored fit and v-neck styling for comfort and performance.",
+        tags: ["V-neck", "Women's Cut", "6 Colors"],
+      },
+      {
+        title: "Sublimated Bomber",
+        image: bomber7,
+        description:
+          "A sleek performance bomber featuring bold sublimated graphics and a modern athletic fit.",
+        tags: ["Full Button", "Performance Fit", "Modern Styling"],
+      },
+      {
+        title: "Vintage Throwback",
+        image: bomber8,
+        description:
+          "Two-tone design with contrast piping and trim details for a classic athletic look.",
+        tags: ["Retro Print", "Classic Style", "Bold Colors"],
       },
     ],
-    recentOrders: [],
+    recentOrders: [
+      bomberOrder1,
+      bomberOrder2,
+      bomberOrder3,
+      bomberOrder4,
+      bomberOrder5,
+      bomberOrder6,
+      bomberOrder7,
+      bomberOrder8,
+      bomberOrder9,
+      bomberOrder10,
+      bomberOrder11,
+    ],
   },
   {
-    slug: "pufferjacket",
-    name: "Insulated Puffer Jackets",
+    slug: "puffer-jacket",
+    name: "High-Performance Puffer Jackets",
     cardLabel: "PUFFER",
     image: PufferJacket,
-    heroImage: PufferJacket,
-    detailImage: PufferJacket,
+    heroImage: pufferHero,
+    detailImage: PufferDetailsImage,
     intro:
-      "Premium puffer jackets built for warmth, comfort, and standout branding in cold-weather collections.",
+      "A modern classic that combines comfort, versatility, and branding impact — perfect for casual uniforms or off-field apparel.",
     materials: [
-      "Lightweight insulation fill",
-      "Quilted panel construction",
-      "Water-repellent outer shell",
-      "Secure zip pockets",
-      "Custom branding placements",
+      "Satin or nylon shell",
+      "Ribbed cuffs and waistband",
+      "YKK zipper",
+      "Optional lining and embroidery",
     ],
     sizing: baseSizing,
-    heroTitle: "Custom Puffer Jackets for Teams That Win in Style",
+    heroTitle: "Custom Puffer Jackets for Teams, Staff, and Events",
     heroSubtitle:
-      "Premium puffer customization built for performance, consistency, and standout team identity.",
+      "Lightweight, stylish bombers personalized with your logo — perfect for professional teams, schools, or corporate crews.",
     variants: [
       {
-        title: "Arctic Shield",
-        image: FP07,
-        description: "Maximum warmth with high-density insulation.",
-        tags: ["Heavyweight", "Adult", "Insulated"],
+        title: "Memory Bomber",
+        image: bomber1,
+        description: "Gloss finish bomber ideal for team travel and events.",
+        tags: ["Lightweight", "Adult & Youth", "Embroidery/ Print"],
       },
       {
-        title: "Urban Loft",
-        image: Variant1,
-        description: "Sleek, lightweight puffer for active city lifestyles.",
-        tags: ["Lightweight", "Unisex", "Water-Repellent"],
+        title: "Nylon Bomber",
+        image: bomber2,
+        description: "Athletic two‑button neckline for comfort and mobility.",
+        tags: ["Lightweight", "Adult & Youth", "6 Colors"],
+      },
+      {
+        title: "Puffer Jacket",
+        image: bomber3,
+        description: "Old‑school silhouette with modern materials.",
+        tags: ["Retro", "Adult & Youth", "8 Colors"],
+      },
+      {
+        title: "Softshell Bomber",
+        image: bomber4,
+        description: "Old‑school silhouette with modern materials.",
+        tags: ["Mobility", "Adult & Youth", "Custom Colors"],
+      },
+      {
+        title: "Coaches Bomber",
+        image: bomber5,
+        description: "Cool and lightweight option for hot‑weather games.",
+        tags: ["Summer", "Adult & Youth", "10 Color Combos"],
+      },
+      {
+        title: "F1 bomber Jackets",
+        image: bomber6,
+        description:
+          "Specifically designed for women with tailored fit and v-neck styling for comfort and performance.",
+        tags: ["V-neck", "Women's Cut", "6 Colors"],
+      },
+      {
+        title: "Sublimated Bomber",
+        image: bomber7,
+        description:
+          "A sleek performance bomber featuring bold sublimated graphics and a modern athletic fit.",
+        tags: ["Full Button", "Performance Fit", "Modern Styling"],
+      },
+      {
+        title: "Vintage Throwback",
+        image: bomber8,
+        description:
+          "Two-tone design with contrast piping and trim details for a classic athletic look.",
+        tags: ["Retro Print", "Classic Style", "Bold Colors"],
       },
     ],
-    recentOrders: [],
+    recentOrders: [
+      bomberOrder1,
+      bomberOrder2,
+      bomberOrder3,
+      bomberOrder4,
+      bomberOrder5,
+      bomberOrder6,
+      bomberOrder7,
+      bomberOrder8,
+      bomberOrder9,
+      bomberOrder10,
+      bomberOrder11,
+    ],
   },
   {
     slug: "baseball",
