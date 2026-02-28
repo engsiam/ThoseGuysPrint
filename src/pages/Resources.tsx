@@ -404,7 +404,7 @@ const Resources = () => {
             <motion.div {...revealUp} className="mt-12 text-center">
               <Link
                 to="/allresources"
-                className="inline-flex rounded-md bg-[#009945] px-8 py-3 text-sm font-bold text-white transition-all hover:bg-[#007a37] shadow-lg hover:-translate-y-0.5"
+                className="inline-flex rounded-full bg-primary px-7 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
               >
                 See all sizing charts
               </Link>
