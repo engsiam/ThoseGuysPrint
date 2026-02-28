@@ -1,11 +1,5 @@
 import { AnimatePresence, motion } from "framer-motion";
-import {
-  ChevronLeft,
-  ChevronRight,
-  Loader2,
-  X,
-  Maximize,
-} from "lucide-react";
+import { ChevronLeft, ChevronRight, Loader2, Maximize, X } from "lucide-react";
 import { forwardRef, useEffect, useMemo, useRef, useState } from "react";
 import HTMLFlipBook from "react-pageflip";
 import { Document, Page, pdfjs } from "react-pdf";
@@ -55,7 +49,11 @@ const FlipPage = forwardRef<
 
 FlipPage.displayName = "FlipPage";
 
-const PdfFlipbookModal = ({ isOpen, onClose, pdfFile }: PdfFlipbookModalProps) => {
+const PdfFlipbookModal = ({
+  isOpen,
+  onClose,
+  pdfFile,
+}: PdfFlipbookModalProps) => {
   const flipBookRef = useRef<FlipBookRef | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
 
@@ -79,7 +77,13 @@ const PdfFlipbookModal = ({ isOpen, onClose, pdfFile }: PdfFlipbookModalProps) =
   useEffect(() => {
     if (!isOpen) return;
     document.body.style.overflow = "hidden";
-    const onKeyDown = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+      if (e.key === "ArrowLeft") flipBookRef.current?.pageFlip().flipPrev();
+      if (e.key === "ArrowRight") flipBookRef.current?.pageFlip().flipNext();
+    };
+
     window.addEventListener("keydown", onKeyDown);
     return () => {
       document.body.style.overflow = "auto";
@@ -130,13 +134,16 @@ const PdfFlipbookModal = ({ isOpen, onClose, pdfFile }: PdfFlipbookModalProps) =
 
   const onDocumentLoadSuccess = (pdf: any) => {
     setNumPages(pdf.numPages);
-    pdf.getPage(1).then((page: any) => {
-      const vp = page.getViewport({ scale: 1 });
-      setPdfRatio(vp.height / vp.width);
-      setIsLoaded(true); // 🥇 Trigger the view ONLY when ratio is detected
-    }).catch(() => {
-      setIsLoaded(true); // Fallback
-    });
+    pdf
+      .getPage(1)
+      .then((page: any) => {
+        const vp = page.getViewport({ scale: 1 });
+        setPdfRatio(vp.height / vp.width);
+        setIsLoaded(true); // 🥇 Trigger the view ONLY when ratio is detected
+      })
+      .catch(() => {
+        setIsLoaded(true); // Fallback
+      });
   };
 
   return (
@@ -156,30 +163,34 @@ const PdfFlipbookModal = ({ isOpen, onClose, pdfFile }: PdfFlipbookModalProps) =
                   <Maximize size={16} />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-white uppercase tracking-tight">Print Catalog</h3>
+                  <h3 className="text-sm font-bold text-white uppercase tracking-tight">
+                    Print Catalog
+                  </h3>
                   <p className="text-[10px] font-bold text-[#009945] uppercase tracking-widest pt-0.5">
-                    {currentPage} / {numPages || '...'}
+                    {currentPage} / {numPages || "..."}
                   </p>
                 </div>
               </div>
 
               <div className="flex items-center gap-4">
-                <div className="flex gap-1 bg-white/5 rounded-full p-1 ring-1 ring-white/10">
-                  <button onClick={() => flipBookRef.current?.pageFlip().flipPrev()} className="p-1.5 text-white/50 hover:text-white transition-colors"><ChevronLeft size={22} /></button>
-                  <button onClick={() => flipBookRef.current?.pageFlip().flipNext()} className="p-1.5 text-white/50 hover:text-white transition-colors"><ChevronRight size={22} /></button>
-                </div>
-
-                <button onClick={onClose} className="h-9 w-9 flex items-center justify-center rounded-full bg-white/5 text-white/60 hover:bg-red-500 hover:text-white transition-all shadow-lg">
+                <button
+                  onClick={onClose}
+                  className="h-9 w-9 flex items-center justify-center rounded-full bg-white/5 text-white/60 hover:bg-red-500 hover:text-white transition-all shadow-lg"
+                >
                   <X size={18} />
                 </button>
               </div>
             </div>
 
             {/* Viewer Workspace */}
-            <div ref={containerRef} className="relative flex-1 bg-[#0a0a0a] flex items-center justify-center overflow-hidden">
-
+            <div
+              ref={containerRef}
+              className="relative flex-1 bg-[#0a0a0a] flex items-center justify-center overflow-hidden"
+            >
               {/* Force rendering the Document so it actually LOADS */}
-              <div className={`transition-opacity duration-700 ${isLoaded ? 'opacity-100' : 'opacity-0'}`}>
+              <div
+                className={`transition-opacity duration-700 ${isLoaded ? "opacity-100" : "opacity-0"}`}
+              >
                 <Document
                   file={pdfFile}
                   onLoadSuccess={onDocumentLoadSuccess}
@@ -191,7 +202,7 @@ const PdfFlipbookModal = ({ isOpen, onClose, pdfFile }: PdfFlipbookModalProps) =
                     <div className="relative shadow-[0_50px_100px_rgba(0,0,0,0.9)]">
                       <HTMLFlipBook
                         key={`${pageWidth}-${pdfRatio}`}
-                        ref={flipBookRef}
+                        ref={flipBookRef as any}
                         width={pageWidth}
                         height={pageHeight}
                         size="fixed"
@@ -207,7 +218,9 @@ const PdfFlipbookModal = ({ isOpen, onClose, pdfFile }: PdfFlipbookModalProps) =
                         maxShadowOpacity={0.6}
                         showCover={true}
                         mobileScrollSupport={true}
-                        onFlip={(e: { data: number }) => setCurrentPage(e.data + 1)}
+                        onFlip={(e: { data: number }) =>
+                          setCurrentPage(e.data + 1)
+                        }
                         className="catalog-flipbook"
                         style={{ margin: "0 auto" }}
                       >
@@ -225,18 +238,47 @@ const PdfFlipbookModal = ({ isOpen, onClose, pdfFile }: PdfFlipbookModalProps) =
                 </Document>
               </div>
 
+              {/* Navigation Controls - Bottom Center */}
+              {isLoaded && numPages > 0 && (
+                <div className="absolute bottom-6 left-1/2 z-40 flex -translate-x-1/2 items-center gap-2 rounded-full bg-black/60 p-1.5 backdrop-blur-md ring-1 ring-white/20 shadow-2xl">
+                  <button
+                    onClick={() => flipBookRef.current?.pageFlip().flipPrev()}
+                    className="flex items-center justify-center rounded-full p-2 text-white/60 transition-all hover:bg-white/10 hover:text-white"
+                    aria-label="Previous Page"
+                  >
+                    <ChevronLeft size={24} />
+                  </button>
+                  <button
+                    onClick={() => flipBookRef.current?.pageFlip().flipNext()}
+                    className="flex items-center justify-center rounded-full p-2 text-white/60 transition-all hover:bg-white/10 hover:text-white"
+                    aria-label="Next Page"
+                  >
+                    <ChevronRight size={24} />
+                  </button>
+                </div>
+              )}
+
               {/* Explicit Loader Overlay - only shows while isLoaded is false */}
               {!isLoaded && !loadError && (
                 <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-[#0a0a0a]">
                   <Loader2 className="h-10 w-10 animate-spin text-[#009945]" />
-                  <p className="text-[9px] font-bold text-white/30 uppercase tracking-[0.4em] mt-4">Initializing PDF Engine...</p>
+                  <p className="text-[9px] font-bold text-white/30 uppercase tracking-[0.4em] mt-4">
+                    Initializing PDF Engine...
+                  </p>
                 </div>
               )}
 
               {loadError && (
                 <div className="z-50 px-8 py-5 bg-red-500/10 border border-red-500/20 rounded-2xl text-center max-w-sm">
-                  <p className="text-red-500 text-xs font-bold leading-relaxed">{loadError}</p>
-                  <button onClick={() => window.location.reload()} className="mt-4 text-[10px] text-white/40 hover:text-white uppercase tracking-widest border-b border-white/20">Restart Application</button>
+                  <p className="text-red-500 text-xs font-bold leading-relaxed">
+                    {loadError}
+                  </p>
+                  <button
+                    onClick={() => window.location.reload()}
+                    className="mt-4 text-[10px] text-white/40 hover:text-white uppercase tracking-widest border-b border-white/20"
+                  >
+                    Restart Application
+                  </button>
                 </div>
               )}
             </div>

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -6,7 +6,7 @@
 
 @layer base {
   :root {
-    --background: 180 10% 4%;
+    --background: 180 10% 4% / 0.7;
     --foreground: 0 0% 95%;
 
     --card: 180 8% 8%;
@@ -58,7 +58,12 @@
     @apply bg-background text-foreground font-sans;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     @apply font-display;
   }
 }
@@ -66,7 +71,11 @@
 @layer utilities {
   .text-gradient-green {
     @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, hsl(145 63% 42%), hsl(145 80% 55%));
+    background-image: linear-gradient(
+      135deg,
+      hsl(145 63% 42%),
+      hsl(145 80% 55%)
+    );
   }
 
   .section-padding {
@@ -84,4 +93,3 @@
            transition-colors hover:bg-white/15 hover:text-white;
   }
 }
-
