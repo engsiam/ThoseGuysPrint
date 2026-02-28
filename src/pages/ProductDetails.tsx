@@ -201,7 +201,7 @@ const ProductDetails = () => {
               </p>
             </motion.div>
 
-            <div className="mx-auto mt-10 grid max-w-7xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mx-auto mt-10 grid max-w-7xl gap-6 grid-cols-2 lg:grid-cols-4">
               {stylesAndVariants.map((item, index) => {
                 const tags = item.tags || [
                   "Performance",
