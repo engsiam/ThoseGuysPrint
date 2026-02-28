@@ -342,7 +342,7 @@ export const catalogProducts: CatalogProduct[] = [
     heroImage: Letterman,
     detailImage: LettermanDetailsImage,
     intro:
-      "Bring back the tradition with a premium letterman jacket made from high-quality wool, leather, or satin materials — personalized for teams, alumni, and organizations.",
+      "Bring back the tradition with a premium letterman jacket made from high-quality wool, leather, or satin materials personalized for teams, alumni, and organizations.",
     materials: [
       "Heavy wool body",
       "Genuine or PU leather sleeves",
@@ -356,7 +356,7 @@ export const catalogProducts: CatalogProduct[] = [
     sizing: baseSizing,
     heroTitle: "Custom Letterman Jackets Built for Legacy",
     heroSubtitle:
-      "Classic varsity jackets personalized with your team or school identity — made to celebrate every achievement in style.",
+      "Classic varsity jackets personalized with your team or school identity made to celebrate every achievement in style.",
     variants: [
       {
         title: "Classic Wool & Leather",
@@ -427,7 +427,7 @@ export const catalogProducts: CatalogProduct[] = [
     heroImage: BomberBG,
     detailImage: BomberDetailsImage,
     intro:
-      "A modern classic that combines comfort, versatility, and branding impact — perfect for casual uniforms or off-field apparel.",
+      "A modern classic that combines comfort, versatility, and branding impact perfect for casual uniforms or off-field apparel.",
     materials: [
       "Satin or nylon shell",
       "Ribbed cuffs and waistband",
@@ -437,7 +437,7 @@ export const catalogProducts: CatalogProduct[] = [
     sizing: womenSizing,
     heroTitle: "Custom Bomber Jackets for Teams, Staff, and Events",
     heroSubtitle:
-      "Lightweight, stylish bombers personalized with your logo — perfect for professional teams, schools, or corporate crews.",
+      "Lightweight, stylish bombers personalized with your logo perfect for professional teams, schools, or corporate crews.",
     variants: [
       {
         title: "Memory Bomber",
@@ -513,7 +513,7 @@ export const catalogProducts: CatalogProduct[] = [
     heroImage: f1ImageDetails,
     detailImage: F1Products,
     intro:
-      "A modern classic that combines comfort, versatility, and branding impact — perfect for casual uniforms or off-field apparel.",
+      "A modern classic that combines comfort, versatility, and branding impact perfect for casual uniforms or off-field apparel.",
     materials: [
       "Satin or nylon shell",
       "Ribbed cuffs and waistband",
@@ -610,7 +610,7 @@ export const catalogProducts: CatalogProduct[] = [
     sizing: baseSizing,
     heroTitle: "Custom Softshell Jackets for Teams, Staff, and Events",
     heroSubtitle:
-      "Lightweight, stylish Softshell personalized with your logo — perfect for professional teams, schools, or corporate crews..",
+      "Lightweight, stylish Softshell personalized with your logo perfect for professional teams, schools, or corporate crews..",
         variants: [
       {
         title: "Memory Bomber",
@@ -686,7 +686,7 @@ export const catalogProducts: CatalogProduct[] = [
     heroImage: pufferHero,
     detailImage: PufferDetailsImage,
     intro:
-      "A modern classic that combines comfort, versatility, and branding impact — perfect for casual uniforms or off-field apparel.",
+      "A modern classic that combines comfort, versatility, and branding impact perfect for casual uniforms or off-field apparel.",
     materials: [
       "Satin or nylon shell",
       "Ribbed cuffs and waistband",
@@ -696,7 +696,7 @@ export const catalogProducts: CatalogProduct[] = [
     sizing: baseSizing,
     heroTitle: "Custom Puffer Jackets for Teams, Staff, and Events",
     heroSubtitle:
-      "Lightweight, stylish bombers personalized with your logo — perfect for professional teams, schools, or corporate crews.",
+      "Lightweight, stylish bombers personalized with your logo perfect for professional teams, schools, or corporate crews.",
     variants: [
       {
         title: "Memory Bomber",
@@ -953,7 +953,7 @@ export const catalogProducts: CatalogProduct[] = [
     heroImage: soccerHero,
     detailImage: soccerdetails,
     intro:
-      "Our soccer jerseys combine performance engineering with modern aesthetics — ideal for clubs, schools, and leagues.",
+      "Our soccer jerseys combine performance engineering with modern aesthetics ideal for clubs, schools, and leagues.",
     materials: [
       "Moisture-wicking polyester",
       "Mesh side panels",
@@ -1302,7 +1302,7 @@ export const catalogProducts: CatalogProduct[] = [
     sizing: softSize,
     heroTitle: "Custom Softball Jerseys That Deliver Style and Speed",
     heroSubtitle:
-      "Lightweight, breathable, and designed to move with you — built for both competition and comfort.",
+      "Lightweight, breathable, and designed to move with you built for both competition and comfort.",
     variants: [
       {
         title: "Button-Up Jersey",
@@ -1386,7 +1386,7 @@ export const catalogProducts: CatalogProduct[] = [
     sizing: soccerSize,
     heroTitle: "Custom Lacrosse Jerseys Built for Speed and Endurance",
     heroSubtitle:
-      "Designed for the modern athlete — lightweight, flexible, and made for high-intensity play.",
+      "Designed for the modern athlete lightweight, flexible, and made for high-intensity play.",
     variants: [
       {
         title: "Pro Mesh Game Jersey",
@@ -1461,7 +1461,7 @@ export const catalogProducts: CatalogProduct[] = [
     sizing: poloSize,
     heroTitle: "Custom Polos That Bring Professionalism to Every Team",
     heroSubtitle:
-      "Perfect for corporate wear, coaching staff, and branded events — crafted for comfort and polish.",
+      "Perfect for corporate wear, coaching staff, and branded events crafted for comfort and polish.",
     variants: [
       {
         title: "Button Down Polo",
@@ -1609,7 +1609,7 @@ export const catalogProducts: CatalogProduct[] = [
     sizing: poloSize,
     heroTitle: "Custom Hoodies for Team Spirit & Everyday Comfort",
     heroSubtitle:
-      "Warm, durable, and built for branding — our hoodies keep your team unified on and off the field.",
+      "Warm, durable, and built for branding our hoodies keep your team unified on and off the field.",
     variants: [
       {
         title: "Pullover Fleece Hoodie",
@@ -1686,7 +1686,7 @@ export const catalogProducts: CatalogProduct[] = [
     sizing: baseSizing,
     heroTitle: "Custom Tee Shirts Designed for Everyday Impact",
     heroSubtitle:
-      "Soft, durable tees that showcase your brand, team, or message — perfect for events and uniforms.",
+      "Soft, durable tees that showcase your brand, team, or message perfect for events and uniforms.",
     variants: [
       {
         title: "Classic Cotton Tee",

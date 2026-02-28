@@ -1,27 +1,21 @@
-import badgeAsi from "@/assets/badge-asi.png";
-import badgeDistributor from "@/assets/badge-distributor.png";
-import badgeSage from "@/assets/badge-sage.png";
+import duffleImage from "@/assets/Bag-ETA.webp";
 import baseballImage from "@/assets/Baseball-ETA-02.webp";
 import basketballImage from "@/assets/Basket-Ball-ETA.webp";
-import bomberImage from "@/assets/Sant-Bomber-Jacket-ETA.webp";
-import clientAccolades from "@/assets/client-accolades.png";
-import clientCgs from "@/assets/client-cgs.png";
-import clientMad from "@/assets/client-mad.png";
-import softballImage from "@/assets/Softball-ETA-1.webp";
-import leggingsImage from "@/assets/Leggings-ETA.webp";
-import duffleImage from "@/assets/Bag-ETA.webp";
-import hockeyImage from "@/assets/Hockey-ETA-1.webp";
-import lettermanImage from "@/assets/Letterman-Jacket-ETA.webp";
-import soccerImage from "@/assets/Soccer-ETA.webp";
+import logoImage from "@/assets/ETA-Logo-15-1.png";
 import heroBg from "@/assets/Hero-Image-5-1-scaled-e1771215329721.webp";
+import hockeyImage from "@/assets/Hockey-ETA-1.webp";
 import hoodieImage from "@/assets/Hoodie-ETA.webp";
 import lacrosseImage from "@/assets/Lacrosse-ETA.webp";
+import leggingsImage from "@/assets/Leggings-ETA.webp";
+import lettermanImage from "@/assets/Letterman-Jacket-ETA.webp";
+import bomberImage from "@/assets/Sant-Bomber-Jacket-ETA.webp";
+import soccerImage from "@/assets/Soccer-ETA.webp";
+import softballImage from "@/assets/Softball-ETA-1.webp";
 import CommonLayout from "@/components/CommonLayout";
-import { motion } from "framer-motion";
-import { Clock3, Heart, Star } from "lucide-react";
-import logoImage from "@/assets/ETA-Logo-15-1.png";
 import TrustedClients from "@/components/TrustedClients";
 import { MotionLink } from "@/lib/MotionLink";
+import { motion } from "framer-motion";
+import { Clock3, Heart, Star } from "lucide-react";
 
 // WrapperSection Component
 interface WrapperSectionProps {
@@ -37,9 +31,7 @@ const WrapperSection = ({
 }: WrapperSectionProps) => {
   return (
     <section className={`w-full ${bgColor} ${py}`}>
-      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-        {children}
-      </div>
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">{children}</div>
     </section>
   );
 };
@@ -152,7 +144,11 @@ const ETA = () => {
               transition={{ duration: 0.6, ease: "easeOut" }}
               className="font-display text-7xl font-bold leading-[0.9] text-white sm:text-8xl md:text-9xl lg:text-[140px] flex items-center justify-center"
             >
-              <img src={logoImage} alt="Logo" className="text-center h-auto w-1/2" />
+              <img
+                src={logoImage}
+                alt="Logo"
+                className="text-center h-auto w-1/2"
+              />
             </motion.h1>
 
             {/* Description */}
@@ -172,7 +168,7 @@ const ETA = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.6, ease: "easeOut" }}
               to="/contact"
-              className="mt-8 inline-flex rounded-full bg-emerald-500 px-8 py-3 text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:bg-emerald-600 hover:shadow-xl active:scale-95"
+              className="mt-8 inline-flex rounded-full bg-[#00953B] px-8 py-3 text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:bg-emerald-600 hover:shadow-xl active:scale-95"
             >
               Start Your Custom Order
             </MotionLink>

@@ -103,8 +103,8 @@ const Resources = () => {
               transition={{ delay: 0.1, duration: 0.5 }}
               className="mt-4 max-w-2xl text-sm text-white/80 sm:text-base"
             >
-              Product specs, mockup tools, sizing charts, FAQs, and more— <br />{" "}
-              right at your fingertips.
+              Product specs, mockup tools, sizing charts, FAQs, and more
+              <br /> right at your fingertips.
             </motion.p>
             <MotionLink
               initial={{ opacity: 0, y: 16 }}

@@ -1,15 +1,47 @@
 import { motion } from "framer-motion";
-import { Truck, PenTool, Timer, ShieldCheck, Eye, RefreshCw } from "lucide-react";
-import { ArrowRight } from "lucide-react";
+import {
+  ArrowRight,
+  Eye,
+  PenTool,
+  RefreshCw,
+  ShieldCheck,
+  Timer,
+  Truck,
+} from "lucide-react";
 import { Link } from "react-router-dom";
 
 const reasons = [
-  { icon: Truck, title: "Super Fast Production", description: "Fast, reliable turnaround, most orders ship within a day." },
-  { icon: PenTool, title: "In-House Design Team", description: "Mockups to print files, handled quickly and cleanly." },
-  { icon: Timer, title: "Quotes in Minutes", description: "Get pricing fast so you can close faster." },
-  { icon: ShieldCheck, title: "Retail-Ready Quality", description: "Sublimation, Tackle Twill, Embroidery, and Moisture-wicking Fabrics that deliver." },
-  { icon: Eye, title: "Private Label Friendly", description: "Your client, their brand. We stay behind the scenes." },
-  { icon: RefreshCw, title: "Easy Reorders", description: "We save specs and files for hassle-free repeat orders." },
+  {
+    icon: Truck,
+    title: "Super Fast Production",
+    description: "Fast, reliable turnaround, most orders ship within a day.",
+  },
+  {
+    icon: PenTool,
+    title: "In-House Design Team",
+    description: "Mockups to print files, handled quickly and cleanly.",
+  },
+  {
+    icon: Timer,
+    title: "Quotes in Minutes",
+    description: "Get pricing fast so you can close faster.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Retail-Ready Quality",
+    description:
+      "Sublimation, Tackle Twill, Embroidery, and Moisture-wicking Fabrics that deliver.",
+  },
+  {
+    icon: Eye,
+    title: "Private Label Friendly",
+    description: "Your client, their brand. We stay behind the scenes.",
+  },
+  {
+    icon: RefreshCw,
+    title: "Easy Reorders",
+    description: "We save specs and files for hassle-free repeat orders.",
+  },
 ];
 
 const WhyUsSection = () => {
@@ -22,9 +54,12 @@ const WhyUsSection = () => {
           viewport={{ once: true }}
           className="text-center mb-14"
         >
-          <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center">Why Work With Us</h2>
+          <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center">
+            Why Work With Us
+          </h2>
           <p className="mt-4 text-[hsl(220,10%,40%)] text-lg max-w-xl mx-auto">
-            We've streamlined our processes to make your experience seamless and efficient.
+            We've streamlined our processes to make your experience seamless and
+            efficient.
           </p>
         </motion.div>
 
@@ -41,16 +76,21 @@ const WhyUsSection = () => {
             >
               {/* Timeline line + icon */}
               <div className="flex flex-col items-center">
-                <div className="w-12 h-12 rounded-full border-2 border-emerald-500 bg-white flex items-center justify-center z-10">
-                  <reason.icon className="w-5 h-5 text-emerald-600" strokeWidth={2} />
+                <div className="w-12 h-12 rounded-full border-2 border-[#00953B] bg-white flex items-center justify-center z-10">
+                  <reason.icon
+                    className="w-5 h-5 text-emerald-600"
+                    strokeWidth={2}
+                  />
                 </div>
                 {index < reasons.length - 1 && (
-                  <div className="w-0.5 h-12 bg-emerald-500" />
+                  <div className="w-0.5 h-12 bg-[#00953B]" />
                 )}
               </div>
               {/* Text */}
               <div className="pt-3 pb-6">
-                <h3 className="font-display text-lg font-bold text-[hsl(220,20%,10%)]">{reason.title}</h3>
+                <h3 className="font-display text-lg font-bold text-[hsl(220,20%,10%)]">
+                  {reason.title}
+                </h3>
               </div>
             </motion.div>
           ))}
@@ -70,8 +110,12 @@ const WhyUsSection = () => {
               <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 to-green-400 flex items-center justify-center mb-5 shadow-sm group-hover:scale-110 transition-transform duration-300">
                 <reason.icon className="w-6 h-6 text-white" strokeWidth={2} />
               </div>
-              <h3 className="font-display text-xl font-bold text-[hsl(220,20%,10%)] mb-2">{reason.title}</h3>
-              <p className="text-[hsl(220,10%,40%)] text-sm leading-relaxed">{reason.description}</p>
+              <h3 className="font-display text-xl font-bold text-[hsl(220,20%,10%)] mb-2">
+                {reason.title}
+              </h3>
+              <p className="text-[hsl(220,10%,40%)] text-sm leading-relaxed">
+                {reason.description}
+              </p>
             </motion.div>
           ))}
         </div>

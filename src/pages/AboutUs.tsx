@@ -4,8 +4,6 @@ import { motion } from "framer-motion";
 import clientAccolades from "@/assets/client-accolades.png";
 import clientCgs from "@/assets/client-cgs.png";
 import clientMad from "@/assets/client-mad.png";
-import clientPac from "@/assets/client-pac.png";
-import clientStolzmead from "@/assets/client-stolzmead.png";
 import serviceSublimationOne from "@/assets/Image-with-logo-01.webp";
 import serviceSublimationThree from "@/assets/Image-with-logo-02.webp";
 import expertiseTeam from "@/assets/Image-with-logo-03.webp";
@@ -21,6 +19,7 @@ import projectBasketball from "@/assets/project-basketball2.jpg";
 import CommonLayout from "@/components/CommonLayout";
 
 // Icon Imports
+import TrustedClients from "@/components/TrustedClients";
 import {
   BadgeCheck,
   Building,
@@ -45,7 +44,7 @@ import {
   Twitter,
   Users,
 } from "lucide-react";
-import TrustedClients from "@/components/TrustedClients";
+import { MotionLink } from "@/lib/MotionLink";
 
 // --- Types ---
 type IconCard = {
@@ -197,7 +196,7 @@ const executiveLeads: TeamMember[] = [
     role: "Co-Owner, Chief Business Development Officer",
     image: aboutImages.teamLeadTwo,
     socials: {
-     facebook: "https://www.facebook.com/4ThoseGuysPrint",
+      facebook: "https://www.facebook.com/4ThoseGuysPrint",
       twitter: "https://x.com/4ThoseGuysPrint",
       linkedin: "https://linkedin.com/in/4ThoseGuysPrint",
       instagram: "https://instagram.com/4ThoseGuysPrint",
@@ -211,7 +210,7 @@ const executiveMembers: TeamMember[] = [
     role: "Graphic Designs Manager",
     image: aboutImages.teamMemberOne,
     socials: {
-     facebook: "https://www.facebook.com/4ThoseGuysPrint",
+      facebook: "https://www.facebook.com/4ThoseGuysPrint",
       twitter: "https://x.com/4ThoseGuysPrint",
       linkedin: "https://linkedin.com/in/4ThoseGuysPrint",
       instagram: "https://instagram.com/4ThoseGuysPrint",
@@ -233,7 +232,7 @@ const executiveMembers: TeamMember[] = [
     role: "Creatives Manager",
     image: aboutImages.teamMemberThree,
     socials: {
-     facebook: "https://www.facebook.com/4ThoseGuysPrint",
+      facebook: "https://www.facebook.com/4ThoseGuysPrint",
       twitter: "https://x.com/4ThoseGuysPrint",
       linkedin: "https://linkedin.com/in/4ThoseGuysPrint",
       instagram: "https://instagram.com/4ThoseGuysPrint",
@@ -349,7 +348,7 @@ const AboutUs = () => {
               transition={{ duration: 0.55 }}
               className="max-w-3xl font-display text-3xl font-semibold leading-tight text-white sm:text-4xl md:text-7xl"
             >
-              Trusted by Distributors,
+              Trusted by Distributors
               <br />
               Powered by Passion
             </motion.h1>
@@ -359,8 +358,8 @@ const AboutUs = () => {
               transition={{ delay: 0.1, duration: 0.5 }}
               className="mt-4 text-lg text-white/85 sm:text-base md:text-lg"
             >
-              Supplying high-performance custom apparel with speed, quality,{" "}
-              <br className="hidden sm:block" /> and heart— since 2016.
+              Supplying high performance custom apparel with speed, quality
+              <br className="hidden sm:block" /> and heartsince 2016.
             </motion.p>
             <motion.a
               initial={{ opacity: 0, y: 16 }}
@@ -467,7 +466,7 @@ const AboutUs = () => {
                 <br /> It’s that easy.
               </p>
               <p>
-                <span className="font-bold"> — Steve & Dave</span> <br />
+                <span className="font-bold"> Steve & Dave</span> <br />
                 Founders, Those Guys Print
               </p>
             </motion.div>
@@ -742,20 +741,20 @@ const AboutUs = () => {
               className="mx-auto mt-3 max-w-2xl text-sm text-white/75"
             >
               Ready to bring your custom apparel vision to life? Our team is
-              here to help you create high-quality, impactful products that your
+              here to help you create high quality, impactful products that your
               customers will love
             </motion.p>
 
-            <motion.a
+            <MotionLink
               {...fadeInUp}
-              href="#"
-              onClick={(event) => event.preventDefault()}
-              className="mt-7 inline-flex items-center rounded-full bg-white px-7 py-2.5 text-sm font-semibold text-[#111827] hover:bg-white/90"
+              to="/contact"
+             // onClick={(event) => event.preventDefault()}
+              className="mt-7 inline-flex items-center rounded-full bg-[#00953B] px-7 py-2.5 text-sm font-semibold text-white hover:bg-[#007a2f]"
             >
               Get in Touch
-            </motion.a>
+            </MotionLink>
 
-            <TrustedClients/>
+            <TrustedClients />
           </div>
         </section>
 

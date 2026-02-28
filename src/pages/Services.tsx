@@ -104,7 +104,7 @@ const serviceCards: ServiceCard[] = [
     image: UpPolos,
   },
   {
-    title: "Heatseal Applique",
+    title: "Reverse Applique",
     description:
       "Create a unique layered look with fabric sewn underneath for premium texture.",
     image: UpHoodie,
@@ -321,7 +321,7 @@ const Services = () => {
               transition={{ delay: 0.1, duration: 0.5 }}
               className="mt-4 max-w-2xl text-sm text-white/80 sm:text-base"
             >
-              Explore our end-to-end services—from design to delivery—
+              Explore our end-to-end services from design to delivery 
               <br /> engineered for efficiency and quality.
             </motion.p>
             <motion.a
@@ -347,7 +347,7 @@ const Services = () => {
               <h2 className="font-display text-4xl font-semibold text-[#111827] sm:text-6xl">
                 Our Services
               </h2>
-              <p className="mx-auto mt-3 max-w-2xl text-md text-[#4b5563]">
+              <p className="mx-auto mt-3 max-w-3xl text-md text-[#4b5563]">
                 We provide comprehensive apparel customization solutions to help
                 your brand stand out.
               </p>
@@ -546,7 +546,7 @@ const Services = () => {
           <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
             <motion.h2
               {...revealUp}
-              className="font-display text-3xl font-bold text-white sm:text-4xl"
+              className="font-display text-3xl font-semibold text-white md:text-6xl text-center"
             >
               Looking for a Service You Can Count On?
             </motion.h2>
@@ -561,7 +561,7 @@ const Services = () => {
             <MotionLink
               {...revealUp}
               to="/contact"
-              className="mt-8 inline-flex rounded-full bg-white px-8 py-3 text-sm font-bold text-[#111827] hover:bg-gray-100 transition-colors"
+              className="mt-8 inline-flex rounded-full bg-[#00953B] px-8 py-3 text-sm font-bold text-white hover:bg-[#007a2f] transition-colors"
             >
               Let's Work Together
             </MotionLink>
