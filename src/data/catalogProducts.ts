@@ -1,4 +1,3 @@
-import Variant1 from "@/assets/1.webp";
 import footHerobg from "@/assets/american-football.webp";
 import AmericanFootball from "@/assets/AmericanFootball-Cat-01-1.webp";
 import staffImage4 from "@/assets/Apron-Tee-Set-1.webp";
@@ -134,14 +133,21 @@ import stafforder6 from "@/assets/Custome-Stuff-Uniform-5.webp";
 import basketballImage8 from "@/assets/Dye-Sublimated-Crew.webp";
 import basketballImage6 from "@/assets/Dye-Sublimated-V-Neck.webp";
 import F1Jacket from "@/assets/F1-Jack-2026.webp";
+import F1Products from "@/assets/F1-Products.webp";
+import f1Recent1 from "@/assets/f1/f1-recent-products (1).webp";
+import f1Recent10 from "@/assets/f1/f1-recent-products (10).webp";
+import f1Recent2 from "@/assets/f1/f1-recent-products (2).webp";
+import f1Recent3 from "@/assets/f1/f1-recent-products (3).webp";
+import f1Recent4 from "@/assets/f1/f1-recent-products (4).webp";
+import f1Recent5 from "@/assets/f1/f1-recent-products (5).webp";
+import f1Recent6 from "@/assets/f1/f1-recent-products (6).webp";
+import f1Recent7 from "@/assets/f1/f1-recent-products (7).webp";
+import f1Recent8 from "@/assets/f1/f1-recent-products (8).webp";
+import f1Recent9 from "@/assets/f1/f1-recent-products (9).webp";
+import f1ImageDetails from "@/assets/f1ImageDetails.webp";
 import football8 from "@/assets/Fan-Jersey-Football-26.webp";
 import lacrossImage5 from "@/assets/Fan-Replica-2026.webp";
 import footballDetails from "@/assets/Football-scaled.webp";
-import FP01 from "@/assets/FP01-1.webp";
-import FP02 from "@/assets/FP02-1.webp";
-import FP04 from "@/assets/FP04-1.webp";
-import FP06 from "@/assets/FP06-1.webp";
-import FP07 from "@/assets/FP07-1.webp";
 import hodieImage2 from "@/assets/Full-Zip-2026.webp";
 import softBallImage7 from "@/assets/Girls-Racerback-Jersey.webp";
 import baseBall2 from "@/assets/Group-1321314723.webp";
@@ -191,11 +197,6 @@ import hodiesOrder5 from "@/assets/Hoodies-3.webp";
 import hodiesOrder4 from "@/assets/Hoodies-4.webp";
 import staffImage8 from "@/assets/Hospitality-Service-Uni-1.webp";
 import football6 from "@/assets/Hybrid-Blitz-Pro-2026.png";
-import Order1 from "@/assets/Image-with-logo-01.webp";
-import Order2 from "@/assets/Image-with-logo-02.webp";
-import Order3 from "@/assets/Image-with-logo-03.webp";
-import Order4 from "@/assets/Image-with-logo-04.webp";
-import Order5 from "@/assets/Image-with-logo-05.webp";
 import lacrossOrder1 from "@/assets/Lacrosse-1.webp";
 import lacrossOrder2 from "@/assets/Lacrosse-2.webp";
 import lacrossOrder3 from "@/assets/Lacrosse-3.webp";
@@ -234,6 +235,8 @@ import baseBall1 from "@/assets/Print-Strip-Baseball-Jersey.webp";
 import football1 from "@/assets/Pro-Cut-2026.webp";
 import hockyImage1 from "@/assets/Pro-Tank-Game-26.webp";
 import PufferJacket from "@/assets/Puffer-jack-2026.webp";
+import pufferHero from "@/assets/Puffer-Jackets-Hero-Image.webp";
+import PufferDetailsImage from "@/assets/PufferDetailsImage.webp";
 import softBallImage3 from "@/assets/Racerback-Tank-2026.webp";
 import basketballImage2 from "@/assets/Reversible-Jersey.webp";
 import shortImage5 from "@/assets/Rugby-shorts-2026.webp";
@@ -259,6 +262,8 @@ import softBallImage4 from "@/assets/Softball-Jerseys-4.webp";
 import softBallImage5 from "@/assets/Softball-Jerseys-5.webp";
 import softballDetailsImage from "@/assets/Softball-scaled.webp";
 import bomber4 from "@/assets/Softshell-2026.webp";
+import SoftshellHeroImage from "@/assets/Softshell-jackets-Hero-Image.webp";
+import SoftshellDetailsImage from "@/assets/Softshell-jackets.webp";
 import SoftshellJacket from "@/assets/Softshell-Protfolio-2026.webp";
 import staffHero from "@/assets/staff-uniform-scaled.webp";
 import lacrossImage7 from "@/assets/Sublimated-Field-Lacrosse-2026.webp";
@@ -286,12 +291,18 @@ import softBallImage6 from "@/assets/Womens-Circuit-Jersey.webp";
 import poloImage5 from "@/assets/Womens-Cut-Polo-2026.webp";
 import poloImage3 from "@/assets/Work-Polo.webp";
 import WorkWears from "@/assets/Work-Wears.webp";
-import f1ImageDetails from "@/assets/f1ImageDetails.webp";
-import F1Products from "@/assets/F1-Products.webp";
-import SoftshellHeroImage from "@/assets/Softshell-jackets-Hero-Image.webp";
-import SoftshellDetailsImage from "@/assets/Softshell-jackets.webp";
-import pufferHero from "@/assets/Puffer-Jackets-Hero-Image.webp";
-import PufferDetailsImage from "@/assets/PufferDetailsImage.webp";
+import PufferRecent1 from "@/assets/Puffer/puffer-recen (1).webp";
+import PufferRecent2 from "@/assets/Puffer/puffer-recen (2).webp";
+import PufferRecent3 from "@/assets/Puffer/puffer-recen (3).webp";
+import PufferRecent4 from "@/assets/Puffer/puffer-recen (4).webp";
+import PufferRecent5 from "@/assets/Puffer/puffer-recen (5).webp";
+import PufferRecent6 from "@/assets/Puffer/puffer-recen (6).webp";
+import Softshell1 from "@/assets/Softshell/Softshell (1).webp";
+import Softshell2 from "@/assets/Softshell/Softshell (2).webp";
+import Softshell3 from "@/assets/Softshell/Softshell (3).webp";
+import Softshell4 from "@/assets/Softshell/Softshell (4).webp";
+
+
 
 // 1. Update the Type Definition
 export type ProductVariant = {
@@ -519,7 +530,6 @@ export const catalogProducts: CatalogProduct[] = [
       "Ribbed cuffs and waistband",
       "YKK zipper",
       "Optional lining and embroidery",
-      
     ],
     sizing: baseSizing,
     heroTitle: "Custom F1 Jackets for Teams, Staff, and Events",
@@ -579,17 +589,16 @@ export const catalogProducts: CatalogProduct[] = [
       },
     ],
     recentOrders: [
-      bomberOrder1,
-      bomberOrder2,
-      bomberOrder3,
-      bomberOrder4,
-      bomberOrder5,
-      bomberOrder6,
-      bomberOrder7,
-      bomberOrder8,
-      bomberOrder9,
-      bomberOrder10,
-      bomberOrder11,
+      f1Recent1,
+      f1Recent2,
+      f1Recent3,
+      f1Recent4,
+      f1Recent5,
+      f1Recent6,
+      f1Recent7,
+      f1Recent8,
+      f1Recent9,
+      f1Recent10,
     ],
   },
   {
@@ -611,7 +620,7 @@ export const catalogProducts: CatalogProduct[] = [
     heroTitle: "Custom Softshell Jackets for Teams, Staff, and Events",
     heroSubtitle:
       "Lightweight, stylish Softshell personalized with your logo perfect for professional teams, schools, or corporate crews..",
-        variants: [
+    variants: [
       {
         title: "Memory Bomber",
         image: bomber1,
@@ -665,17 +674,11 @@ export const catalogProducts: CatalogProduct[] = [
       },
     ],
     recentOrders: [
-      bomberOrder1,
-      bomberOrder2,
-      bomberOrder3,
-      bomberOrder4,
-      bomberOrder5,
-      bomberOrder6,
-      bomberOrder7,
-      bomberOrder8,
-      bomberOrder9,
-      bomberOrder10,
-      bomberOrder11,
+      Softshell1,
+      Softshell2,
+      Softshell3,
+      Softshell4,
+      
     ],
   },
   {
@@ -751,17 +754,12 @@ export const catalogProducts: CatalogProduct[] = [
       },
     ],
     recentOrders: [
-      bomberOrder1,
-      bomberOrder2,
-      bomberOrder3,
-      bomberOrder4,
-      bomberOrder5,
-      bomberOrder6,
-      bomberOrder7,
-      bomberOrder8,
-      bomberOrder9,
-      bomberOrder10,
-      bomberOrder11,
+      PufferRecent1,
+      PufferRecent2,
+      PufferRecent3,
+      PufferRecent4,
+      PufferRecent5,
+      PufferRecent6,
     ],
   },
   {
