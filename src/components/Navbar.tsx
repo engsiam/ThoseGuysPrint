@@ -1,4 +1,4 @@
-import logo from "@/assets/logo-navbar.png";
+import logo from "@/assets/logo.svg";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
