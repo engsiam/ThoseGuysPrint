@@ -309,7 +309,7 @@ const Services = () => {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="max-w-3xl font-display text-4xl font-semibold leading-tight text-white sm:text-5xl md:text-7xl md:leading-[1.1]"
+              className="max-w-3xl font-display text-2xl font-semibold leading-tight text-white md:text-7xl md:leading-[1.1]"
             >
               Custom Apparel Solutions
               <br />

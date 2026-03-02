@@ -445,10 +445,10 @@ const Resources = () => {
                 transition={{ duration: 0.45 }}
                 viewport={{ once: true, amount: 0.2 }}
               >
-                <h3 className="font-display lg:text-6xl font-semibold leading-[0.95] text-xl text-black">
+                <h3 className="font-display lg:text-6xl font-semibold leading-[1] text-5xl text-black">
                   YOUR BRAND.
                 </h3>
-                <h3 className="font-display lg:text-6xl font-semibold leading-[0.95] text-primary text-xl">
+                <h3 className="font-display lg:text-6xl font-semibold leading-[1] text-primary text-5xl">
                   OUR EXPERTISE.
                 </h3>
                 <p className="mt-4 text-sm leading-7 text-[#4b5563]">
