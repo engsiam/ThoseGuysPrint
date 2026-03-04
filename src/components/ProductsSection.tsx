@@ -1,26 +1,25 @@
 import { motion } from "framer-motion";
 
+import AmericanFootball from "@/assets/AmericanFootball-Cat-01-1.jpg";
 import baseball from "@/assets/BaseBall-Cat-01.jpg";
 import basketball from "@/assets/BasketBall-Cat-01.jpg";
 import bomber from "@/assets/Bomber-Jacket.webp";
 import hockey from "@/assets/Hockey-Cat-01-1.jpg";
 import letterman from "@/assets/LettermanJacket-Cat-01.jpg";
-import football from "@/assets/Soccer-Cat-01.jpg";
-import AmericanFootball from "@/assets/AmericanFootball-Cat-01-1.jpg";
 import seeMoreBg from "@/assets/see-more-bg.png";
+import football from "@/assets/Soccer-Cat-01.jpg";
 import { Link } from "react-router-dom";
-
 
 const MotionLink = motion(Link);
 
 const products = [
   { name: "Letterman", image: letterman, link: "/lettermanjacket" },
-  { name: "Bomber", image: bomber,link: "/bomberjacket" },
-  { name: "Basketball", image: basketball,link: "/basketball-jersey" },
-  { name: "Hockey", image: hockey,link: "/hockey-jerseys" },
-  { name: "Baseball", image: baseball,link: "/baseball" },
-  { name: "Football", image: AmericanFootball,link:"/football-jerseys" },
-  { name: "Soccer", image: football,link:"/soccer-jersey" },
+  { name: "Bomber", image: bomber, link: "/bomberjacket" },
+  { name: "Basketball", image: basketball, link: "/basketball-jersey" },
+  { name: "Hockey", image: hockey, link: "/hockey-jerseys" },
+  { name: "Baseball", image: baseball, link: "/baseball" },
+  { name: "Football", image: AmericanFootball, link: "/football-jerseys" },
+  { name: "Soccer", image: football, link: "/soccer-jersey" },
 ];
 
 const ProductsSection = () => {
@@ -73,7 +72,7 @@ const ProductsSection = () => {
           ))}
 
           <MotionLink
-            to="/portfolio"
+            to="/services"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -89,19 +88,28 @@ const ProductsSection = () => {
             <div className="absolute inset-0 bg-black/60 group-hover:bg-black/75 transition-colors duration-300" />
 
             {/* Content Wrapper */}
-            <div className="relative flex items-center gap-3">
-              {/* Text & Underline Container */}
-              <div className="relative flex flex-col">
-                <span className="font-display text-xl md:text-4xl font-black text-white group-hover:text-[#00B050] transition-colors duration-300 tracking-wider">
+            <div className="group cursor-pointer inline-flex items-center gap-3 relative">
+              {/* Text */}
+              <div className="relative">
+                <span
+                  className="font-display text-xl md:text-4xl font-black text-white 
+                     group-hover:text-[#00B050] transition-colors duration-300 tracking-wider"
+                >
                   SEE MORE
                 </span>
-                {/* Animated Underline */}
-                <div className="absolute -bottom-1 left-0 w-full h-[3px] bg-[#00B050] scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300 ease-out" />
+
+                {/* Underline */}
+                <div
+                  className="absolute left-0 -bottom-1 w-full h-[3px] 
+                    bg-[#00B050] scale-x-0 origin-left 
+                    group-hover:scale-x-100 
+                    transition-transform duration-300 ease-out"
+                ></div>
               </div>
 
-              {/* Hand Pointer Icon (Hidden by default, slides in and fades in on hover) */}
+              {/* Hand Icon (Always Visible) */}
               <svg
-                className="w-7 h-7 text-[#00B050] opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 ease-out"
+                className="w-7 h-7 text-[#00B050] transition-transform duration-300 group-hover:translate-x-1"
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
                 fill="none"

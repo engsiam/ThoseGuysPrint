@@ -88,7 +88,7 @@ const Contact = () => {
               id="zohoFormIframe"
               title="Contact Us Form"
               src="https://forms.zohopublic.com/thoseguysprint1/form/ContactUsForm/formperma/tNviTn73HHow8fvZFEXTPGem1kk1LPpIS54ISfh98Io"
-              className="w-full border-0 bg-transparent min-h-[850px] min-[481px]:min-h-[1074px] md:min-h-[850px]"
+              className="w-full border-0 bg-transparent min-h-[1000px] md:min-h-[850px]"
               loading="lazy"
             />
           </div>

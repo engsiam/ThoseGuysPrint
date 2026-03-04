@@ -4,7 +4,7 @@ import staffImage4 from "@/assets/Apron-Tee-Set-1.webp";
 import AthleticShorts from "@/assets/Athletic-Shorts-2.webp";
 import baseballDetailsImage from "@/assets/Baseball-023-scaled.webp";
 import BaseBall from "@/assets/BaseBall-Cat-01.webp";
-import baseballbg from "@/assets/Baseball-Hero.webp";
+import baseballbg from "@/assets/basket-ball-image.webp";
 import basketorderImage5 from "@/assets/basket-Ball-1.webp";
 import basketorderImage11 from "@/assets/basket-Ball-10.webp";
 import basketorderImage10 from "@/assets/basket-Ball-11.webp";
@@ -205,8 +205,8 @@ import lacrossOrder5 from "@/assets/Lacrosse-5.webp";
 import lacrossImage6 from "@/assets/Lacrosse-8.webp";
 import lacrossHeroImage from "@/assets/Lacrosse-Jerseys-01.webp";
 import lacrossImage1 from "@/assets/Lacrosse-Jerseys-1.webp";
-import lacrossImage2 from "@/assets/Lacrosse-Jerseys-2.webp";
-import lacrossImage3 from "@/assets/Lacrosse-Jerseys-3.webp";
+import lacrossImage2 from "@/assets/titan-image.webp";
+import lacrossImage3 from "@/assets/wolfback-image.webp";
 import lacrossImage4 from "@/assets/Lacrosse-Jerseys-4.webp";
 import lacrossDetailsImage from "@/assets/Lacrosse-scaled.webp";
 import lettermanJacket4 from "@/assets/Letterman-Jackets-05.webp";
@@ -858,7 +858,7 @@ export const catalogProducts: CatalogProduct[] = [
     name: "High-Performance Basketball Jerseys",
     cardLabel: "BASKETBALL",
     image: BasketBall,
-    heroImage: basketballbgs,
+    heroImage: baseballbg,
     detailImage: basketballDetails,
     intro:
       "Engineered for freedom of movement and all‑day comfort, our basketball jerseys are made for performance and pride.",
@@ -1687,10 +1687,10 @@ export const catalogProducts: CatalogProduct[] = [
       "Soft, durable tees that showcase your brand, team, or message perfect for events and uniforms.",
     variants: [
       {
-        title: "Classic Cotton Tee",
+        title: "Classic Polyester tee",
         image: teeShirtsImage1,
         description:
-          "Soft cotton tee ideal for screen printing and embroidery.",
+          "Polyester tee, ideal for sublimation printing and embroidery.",
         tags: ["Everyday", "", "Adult & Youth"],
       },
       {

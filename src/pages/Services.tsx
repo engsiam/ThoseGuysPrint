@@ -319,10 +319,10 @@ const Services = () => {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1, duration: 0.5 }}
-              className="mt-4 max-w-2xl text-sm text-white/80 sm:text-base"
+              className="mx-auto mt-3 max-w-3xl md:text-xl text-sm text-white"
             >
               Explore our end-to-end services from design to delivery 
-              <br /> engineered for efficiency and quality.
+              engineered for efficiency and quality.
             </motion.p>
             <motion.a
               initial={{ opacity: 0, y: 16 }}

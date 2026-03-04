@@ -20,7 +20,7 @@ import fp02 from "@/assets/FP02-1.webp";
 
 const projects = [
   { title: "Polo Shirts", image: projectBaseball },
-  { title: "Half Zip pullOver", image: projectFootball },
+  { title: "¼ Zip Pull-Over", image: projectFootball },
   { title: "Basketball Jersey", image: projectWarriors },
   { title: "Baseball", image: projectSoccer },
   { title: "Fan Football", image: fanfootball },

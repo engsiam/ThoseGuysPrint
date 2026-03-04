@@ -124,7 +124,7 @@ const Resources = () => {
               <h2 className="font-display text-4xl font-semibold text-[#111827] sm:text-6xl">
                 Design Template Example
               </h2>
-              <p className="mx-auto mt-3 max-w-2xl text-sm text-[#4b5563]">
+              <p className="mx-auto mt-3 max-w-3xl text-sm text-[#4b5563]">
                 PSD, AI, and PDF files for packs, jacket layouts, vests, and
                 more to help you present to your clients quickly.
               </p>
@@ -523,24 +523,17 @@ const Resources = () => {
                   <h3 className="font-display text-4xl font-semibold text-[#111827]">
                     Subscribe to our Newsletter
                   </h3>
-                  <form className="mt-6 space-y-3">
-                    <input
-                      type="text"
-                      placeholder="Name"
-                      className="w-full rounded border border-[#d1d5db] px-4 py-2.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+
+                  <div className="w-full overflow-x-hidden">
+                    <iframe
+                      id="zohoFormIframe"
+                      src="https://mwqh-zgpvh.maillist-manage.net/ua/Optin?od=11287ecb3414a9&zx=133648103&sD=196365871cf15b71"
+                      title="Contact Us Form"
+                      className="w-full max-w-full border-0 bg-transparent block"
+                      style={{ minHeight: "300px" }}
+                      scrolling="no"
                     />
-                    <input
-                      type="email"
-                      placeholder="Email"
-                      className="w-full rounded border border-[#d1d5db] px-4 py-2.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
-                    />
-                    <button
-                      type="submit"
-                      className="inline-flex w-full items-center justify-center rounded-full bg-black px-6 py-2.5 text-sm font-semibold text-white hover:bg-black/90"
-                    >
-                      Subscribe Now
-                    </button>
-                  </form>
+                  </div>
                 </div>
               </div>
             </motion.div>

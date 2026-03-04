@@ -33,6 +33,7 @@ import embrodiary from "@/assets/TackleTwill-03.webp";
 import TeamUniform from "@/assets/Team-uniform-1.webp";
 import TeamUniform2 from "@/assets/Team-uniform-2.webp";
 import TeamKits from "@/assets/TeamKits-02-B-1.webp";
+import { Link } from "react-router-dom";
 
 const services = [
   {
@@ -193,12 +194,12 @@ const ServicesSection = () => {
               <span className="font-display text-lg font-bold text-white tracking-wide">
                 Our Services
               </span>
-              <a
-                href="#quote"
+              <Link
+                to="/services"
                 className="text-xs text-primary font-semibold hover:text-primary/80 transition-colors uppercase tracking-wider"
               >
                 See all
-              </a>
+              </Link>
             </div>
             <nav className="flex flex-col gap-1">
               {services.map((s, i) => (

@@ -398,7 +398,7 @@ const Portfolio = () => {
             <h2 className="font-display text-3xl font-semibold text-[#111827] md:text-6xl text-center">
               The Transformation Process
             </h2>
-            <p className="mx-auto mt-3 max-w-2xl text-sm text-[#4b5563]">
+            <p className="mx-auto mt-4 max-w-3xl text-sm sm:text-base text-gray-600 leading-relaxed">
               See how we transform basic concepts into exceptional custom
               apparel.
             </p>
@@ -410,10 +410,10 @@ const Portfolio = () => {
         {/* --- Experience Stats (Animated Counters) --- */}
         <section className="bg-[#1a1a1a] py-16">
           <div className="mx-auto max-w-7xl px-4 text-center">
-            <h2 className="font-display text-3xl font-bold text-white mb-2">
+            <h2 className="font-display text-3xl font-semibold text-white md:text-6xl text-center">
               Our Experience by the Numbers
             </h2>
-            <p className="text-white/60 text-sm mb-12">
+            <p className="mx-auto mt-4 max-w-3xl text-sm sm:text-base text-white leading-relaxed">
               We’ve built our reputation on consistent quality and service over
               the years.
             </p>

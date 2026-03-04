@@ -8,10 +8,10 @@ export const SLIDES = [
   {
     id: 1,
     image: slider1,
-    titleLine1: "Custom Apparel",
+  titleLine1: "Custom Apparel",
     titleLine2: "That Stands Out",
     subtitle:
-      "High-quality, fully personalized apparel crafted for 100% client satisfaction",
+        "High-quality, fully personalized apparel crafted for 100% client satisfaction",
     primaryBtnText: "Become A Partner",
     primaryBtnLink: "/contact",
     secondaryBtnText: "View Products",
@@ -20,9 +20,10 @@ export const SLIDES = [
   {
     id: 2,
     image: slider2,
-    titleLine1: "Premium Quality",
-    titleLine2: "For Every Athlete",
-    subtitle: "Custom apparel that brings your team together.",
+  titleLine1: "Custom Apparel",
+    titleLine2: "That Stands Out",
+    subtitle:
+        "High-quality, fully personalized apparel crafted for 100% client satisfaction",
      primaryBtnText: "Become A Partner",
     primaryBtnLink: "/contact",
     secondaryBtnText: "View Products",
@@ -31,9 +32,10 @@ export const SLIDES = [
   {
     id: 3,
     image: slider3,
-    titleLine1: "Design Your Gear",
-    titleLine2: "Build Your Legacy",
-    subtitle: "High-quality, fully personalized apparel crafted for 100% client satisfaction",
+     titleLine1: "Custom Apparel",
+    titleLine2: "That Stands Out",
+    subtitle:
+        "High-quality, fully personalized apparel crafted for 100% client satisfaction",
    primaryBtnText: "Become A Partner",
     primaryBtnLink: "/contact",
     secondaryBtnText: "View Products",
@@ -45,7 +47,7 @@ export const SLIDES = [
     titleLine1: "Custom Apparel",
     titleLine2: "That Stands Out",
     subtitle:
-      "High-quality, fully personalized apparel crafted for 100% client satisfaction",
+        "High-quality, fully personalized apparel crafted for 100% client satisfaction",
   primaryBtnText: "Become A Partner",
     primaryBtnLink: "/contact",
     secondaryBtnText: "View Products",
@@ -66,10 +68,10 @@ export const SLIDES = [
   {
     id: 6,
     image: slider6,
-    titleLine1: "Custom Apparel",
+  titleLine1: "Custom Apparel",
     titleLine2: "That Stands Out",
     subtitle:
-        "Custom apparel that brings your team together.",
+        "High-quality, fully personalized apparel crafted for 100% client satisfaction",
      primaryBtnText: "Become A Partner",
     primaryBtnLink: "/contact",
     secondaryBtnText: "View Products",

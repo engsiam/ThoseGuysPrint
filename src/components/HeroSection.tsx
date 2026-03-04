@@ -102,7 +102,7 @@ const HeroSection = () => {
                 {activeSlide.titleLine2}
               </span>
             </h1>
-            <p className="mt-3 md:mt-6 text-xs sm:text-base md:text-xl text-white/90 max-w-xs sm:max-w-2xl mx-auto drop-shadow-sm">
+            <p className="mt-3 md:mt-6 text-lg md:text-xl text-white/90 max-w-xs sm:max-w-2xl mx-auto drop-shadow-sm">
               {activeSlide.subtitle}
             </p>
 

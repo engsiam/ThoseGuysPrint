@@ -66,7 +66,7 @@ const QuoteSection = () => {
                 id="zohoFormIframe"
                 src="https://forms.zohopublic.com/thoseguysprint1/form/ContactUsForm/formperma/tNviTn73HHow8fvZFEXTPGem1kk1LPpIS54ISfh98Io"
                 title="Contact Us Form"
-                className="w-full border-0 bg-transparent min-h-[870px] min-[481px]:min-h-[1000px] md:min-h-[870px] text-white"
+                className="w-full border-0 bg-transparent min-h-[1000px] md:min-h-[870px] text-white"
               />
             </div>
           </div>

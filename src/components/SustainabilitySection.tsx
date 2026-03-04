@@ -20,10 +20,8 @@ const SustainabilitySection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-[hsl(0,0%,100%)]">
-              Transform Your Portfolio With
-              <br />
-              Sustainable Custom Apparel
+            <h2 className="font-display am:text-center sm:text-left text-3xl md:text-5xl lg:text-6xl font-bold leading-tight text-[hsl(0,0%,100%)]">
+              Transform Your Portfolio With Sustainable Custom Apparel
             </h2>
             <p className="mt-6 text-[hsl(0,0%,80%)] text-lg max-w-xl">
               Join the eco-conscious revolution with our available custom
