@@ -21,30 +21,31 @@ import Womens from "@/assets/Womens-Lacrosse.webp";
 import WomensSoccer from "@/assets/Womens-Soccer.webp";
 import Wrestling from "@/assets/Wrestling.webp";
 
+
 // ==========================================
 // SIZING CHARTS DATA (JSON Array - 20 Items)
 // ==========================================
 const resourcesData = [
-  { id: 1, title: "1/4 Zip", image: zip, link: "https://files-accl.zohoexternal.com/public/workdrive-external/previewdata/vrg48fd72db448bf64258827d77583cd902cf?orig=true&version=1.0" },
-  { id: 2, title: "Baseball", image: Baseball, link: "https://previewengine-accl.zohoexternal.com/image/WD/vrg48d1a45b2df2284f1b8ded2b5c5a18611c?version=1.0&width=2046&height=1536" },
-  { id: 3, title: "Basketball", image: Basketball_man, link: "https://previewengine-accl.zohoexternal.com/image/WD/vrg489006b713ea144f37878b4d2c3df03690?version=1.0&width=2046&height=1536" },
-  { id: 4, title: "Bomber Jackets", image: BomberJacket, link: "https://drive.google.com/uc?export=download&id=1uPE_YwQO22ED6P-i_ONmfVsjMSv8T30o" },
-  { id: 5, title: "Compression Shirts", image: Compression, link: "https://drive.google.com/uc?export=download&id=1NNjRizA3A2uT86IUiUhYsxuquskfQN_c" },
-  { id: 6, title: "Dryfit Tee Shirts", image: DryfitTee, link: "https://drive.google.com/uc?export=download&id=10vvcYyI2_dnTGyEwIuXU66oVLj5qeTiV" },
-  { id: 7, title: "Football Jerseys", image: Footballjerseys, link: "https://drive.google.com/uc?export=download&id=17rGBso80x3TGLkwkd-z7WhylOhlgkQJp" },
-  { id: 8, title: "Football Pants", image: FootballPants, link: "https://drive.google.com/uc?export=download&id=1338CuZrBOu4phwDDl6Msjl0yfyObjGiu" },
-  { id: 9, title: "Hoodies", image: Hoodies, link: "https://drive.google.com/uc?export=download&id=lH5RoBuknwETemXC0T762g31s" },
-  { id: 10, title: "Ice Hockey", image: IceHockey, link: "https://drive.google.com/uc?export=download&id=1OyGDT6yrK6AJ_gvYzXI3haDTyh3Ll5yv" },
-  { id: 11, title: "Letterman Jackets", image: LettermanJackets, link: "https://drive.google.com/uc?export=download&id=1ylCdfYu7UAk9N8lGBObxeuX0zpZksMUP" },
-  { id: 12, title: "Men's Lacrosse", image: MensLacrosse, link: "https://drive.google.com/uc?export=download&id=1CFnr2NWVZ4JRt7EPnvVkv3y-KL3NuRGP" },
-  { id: 13, title: "Men's Soccer", image: MensSoccer, link: "https://drive.google.com/uc?export=download&id=1B7UKApdxcAeChIGsfxmRqQVRHo4Fqn5sf" },
-  { id: 14, title: "Polo", image: Polo, link: "https://drive.google.com/uc?export=download&id=1Z-AEzYOfxWd0RJGLKnqEtA72OXwy3U4C" },
-  { id: 15, title: "Softball", image: Softball, link: "https://drive.google.com/uc?export=download&id=1kdB4BmhjDYcrtmoum6n_vRueXuyLT9ph" },
-  { id: 16, title: "Track", image: Track, link: "https://drive.google.com/uc?export=download&id=1KbwWJvpOsoOxxxHlHaGYU1iRlgDrqkJ6" },
-  { id: 17, title: "Volleyball", image: Volleyball, link: "https://drive.google.com/uc?export=download&id=1j0q7GBqkUEl1wBOG44p7MnpXfs4ZqSZR" },
-  { id: 18, title: "Women's Lacrosse", image: Womens, link: "https://drive.google.com/uc?export=download&id=1QRnLPKcCZdA9E30FgpgBvIlxORQrYefz" },
-  { id: 19, title: "Women's Soccer", image: WomensSoccer, link: "https://drive.google.com/uc?export=download&id=g02ydV9qaEiIzA2lghHzeidPs_E" },
-  { id: 20, title: "Wrestling", image: Wrestling, link: "https://drive.google.com/uc?export=download&id=1SohxbwYzJd1wEQZ319n4Vp8490dM3xX5" },
+  { id: 1, title: "1/4 Zip", image: zip, link: zip},
+  { id: 2, title: "Baseball", image: Baseball, link: Baseball },
+  { id: 3, title: "Basketball", image: Basketball_man, link: Basketball_man },
+  { id: 4, title: "Bomber Jackets", image: BomberJacket, link: BomberJacket },
+  { id: 5, title: "Compression Shirts", image: Compression, link: Compression },
+  { id: 6, title: "Dryfit Tee Shirts", image: DryfitTee, link: DryfitTee },
+  { id: 7, title: "Football Jerseys", image: Footballjerseys, link: Footballjerseys },
+  { id: 8, title: "Football Pants", image: FootballPants, link: FootballPants },
+  { id: 9, title: "Hoodies", image: Hoodies, link: Hoodies },
+  { id: 10, title: "Ice Hockey", image: IceHockey, link: IceHockey },
+  { id: 11, title: "Letterman Jackets", image: LettermanJackets, link: LettermanJackets },
+  { id: 12, title: "Men's Lacrosse", image: MensLacrosse, link: MensLacrosse },
+  { id: 13, title: "Men's Soccer", image: MensSoccer, link: MensSoccer },
+  { id: 14, title: "Polo", image: Polo, link: Polo },
+  { id: 15, title: "Softball", image: Softball, link: Softball },
+  { id: 16, title: "Track", image: Track, link: Track },
+  { id: 17, title: "Volleyball", image: Volleyball, link: Volleyball },
+  { id: 18, title: "Women's Lacrosse", image: Womens, link: Womens },
+  { id: 19, title: "Women's Soccer", image: WomensSoccer, link: WomensSoccer },
+  { id: 20, title: "Wrestling", image: Wrestling, link: Wrestling },
 ];
 
 // Placeholder for the top clothing rack background banner
