@@ -10,7 +10,7 @@ import SoccerJersey from "@/assets/mockup-design.webp";
 import Bomber from "@/assets/bomber-design.webp";
 import Dufflebag from "@/assets/rem.webp";
 import Sublimated from "@/assets/team.webp";
-import Spandex from "@/assets/pants.webp";
+import Spandex from "@/assets/cycle.webp";
 import Cycling from "@/assets/long-slee.webp";
 import Fisher from "@/assets/fisher-shirt.webp";
 import mockup from "@/assets/mockup-design.webp";
@@ -30,6 +30,7 @@ import ameFootbal from "@/assets/footbal.webp";
 import poolsImage from "@/assets/pools.webp";
 import fisherShirt from "@/assets/fisher-shirt.webp";
 import VolleyballImage from "@/assets/Volleyball.webp";
+import MANbaseball from "@/assets/MANbaseball.webp";
 
 // ==========================================
 // 32 PCS MOCKUP DATA (JSON Array)
@@ -41,11 +42,11 @@ const templatesData = [
   { id: 4, title: "Girl's Lacrosse Uniform", image: Lacrosse, link: "https://drive.google.com/uc?export=download&id=1-myhQ9sw9O-BP4WqbnsH8zg4i4JY-Dnc" },
   { id: 5, title: "Girl's Lacrosse Shorts", image: LacrosseShort, link: "https://drive.google.com/uc?export=download&id=1egtEikh61L53NHPK2yfMmQnDET2vYW_k" },
   { id: 6, title: "Short Sleeve Shirt & Shorts", image: short_slive, link: "https://drive.google.com/uc?export=download&id=1wlzigu-0zbcxgrren-r3_yx8novupmum" },
-  { id: 7, title: "Basketball Reversible Jersey", image: SoccerJersey, link: "https://drive.google.com/uc?export=download&id=12Mz05cvvvQI2r-svpVpPm7bJtjQaUgsj" },
+  { id: 7, title: "Mockup Design Uniform", image: SoccerJersey, link: "https://drive.google.com/uc?export=download&id=12Mz05cvvvQI2r-svpVpPm7bJtjQaUgsj" },
   { id: 8, title: "Bomber Jacket Mockup", image: Bomber, link: "https://drive.google.com/uc?export=download&id=1TQ4thDqArrx0_txO90Ra3f9UMfyCU9yc" },
   { id: 9, title: "Dufflebag Template", image: Dufflebag, link: "https://drive.google.com/uc?export=download&id=1tdWEhCYEptUrpxecn01dIxCj__rgfidV" },
   { id: 10, title: "Sublimated Basketball", image: Sublimated, link: "https://drive.google.com/uc?export=download&id=1JhbsUPWqlDRUD_xwlDB16Q3yUGHYKS2E" },
-  { id: 11, title: "Mockup Short Design Uniform", image: Volleyball, link: "https://drive.google.com/uc?export=download&id=1cN9a_Vnyt4dAeWx1dK6qyfkDtM7S7rIt" },
+  { id: 11, title: "Sleeveless Baseball Jersey", image: MANbaseball, link: "https://drive.google.com/uc?export=download&id=1LcKXKKldVFllkK9BvkiWOjWdDDQau9ii" },
   { id: 12, title: "Baseball/Softball Pants", image: Spandex, link: "https://drive.google.com/uc?export=download&id=1uERVYz5xO8U52aBUHw2gxVSAjkbbxSbU" },
   { id: 13, title: "Cycling Jersey", image: Spandex, link: "https://drive.google.com/uc?export=download&id=18702345678901234567890123456789" },
   { id: 14, title: "Full Sleeve Cycling Jersey", image: Cycling, link: "https://drive.google.com/uc?export=download&id=1nIswfcdeEojNA2dVVizwxkCV5HmPy8B4" },
