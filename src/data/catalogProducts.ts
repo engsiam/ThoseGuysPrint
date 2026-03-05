@@ -4,7 +4,6 @@ import staffImage4 from "@/assets/Apron-Tee-Set-1.webp";
 import AthleticShorts from "@/assets/Athletic-Shorts-2.webp";
 import baseballDetailsImage from "@/assets/Baseball-023-scaled.webp";
 import BaseBall from "@/assets/BaseBall-Cat-01.webp";
-import baseballbg from "@/assets/basket-ball-image.webp";
 import basketorderImage5 from "@/assets/basket-Ball-1.webp";
 import basketorderImage11 from "@/assets/basket-Ball-10.webp";
 import basketorderImage10 from "@/assets/basket-Ball-11.webp";
@@ -20,10 +19,10 @@ import basketorderImage15 from "@/assets/basket-Ball-6.webp";
 import basketorderImage14 from "@/assets/basket-Ball-7.webp";
 import basketorderImage13 from "@/assets/basket-Ball-8.webp";
 import basketorderImage12 from "@/assets/basket-Ball-9.webp";
+import baseballbg from "@/assets/basket-ball-image.webp";
 import basketballDetails from "@/assets/Basket-Ball-scaled.webp";
 import shortImage3 from "@/assets/Basket-Ball-Shorts-2026.webp";
 import BasketBall from "@/assets/BasketBall-Cat-01.webp";
-import basketballbgs from "@/assets/Basketball.webp";
 import bomber7 from "@/assets/Bomber-Jack-1.webp";
 import bomber8 from "@/assets/Bomber-Jack-2.webp";
 import BomberDetailsImage from "@/assets/Bomber-Jacket-01-scaled.webp";
@@ -205,8 +204,6 @@ import lacrossOrder5 from "@/assets/Lacrosse-5.webp";
 import lacrossImage6 from "@/assets/Lacrosse-8.webp";
 import lacrossHeroImage from "@/assets/Lacrosse-Jerseys-01.webp";
 import lacrossImage1 from "@/assets/Lacrosse-Jerseys-1.webp";
-import lacrossImage2 from "@/assets/titan-image.webp";
-import lacrossImage3 from "@/assets/wolfback-image.webp";
 import lacrossImage4 from "@/assets/Lacrosse-Jerseys-4.webp";
 import lacrossDetailsImage from "@/assets/Lacrosse-scaled.webp";
 import lettermanJacket4 from "@/assets/Letterman-Jackets-05.webp";
@@ -236,6 +233,12 @@ import football1 from "@/assets/Pro-Cut-2026.webp";
 import hockyImage1 from "@/assets/Pro-Tank-Game-26.webp";
 import PufferJacket from "@/assets/Puffer-jack-2026.webp";
 import pufferHero from "@/assets/Puffer-Jackets-Hero-Image.webp";
+import PufferRecent1 from "@/assets/Puffer/puffer-recen (1).webp";
+import PufferRecent2 from "@/assets/Puffer/puffer-recen (2).webp";
+import PufferRecent3 from "@/assets/Puffer/puffer-recen (3).webp";
+import PufferRecent4 from "@/assets/Puffer/puffer-recen (4).webp";
+import PufferRecent5 from "@/assets/Puffer/puffer-recen (5).webp";
+import PufferRecent6 from "@/assets/Puffer/puffer-recen (6).webp";
 import PufferDetailsImage from "@/assets/PufferDetailsImage.webp";
 import softBallImage3 from "@/assets/Racerback-Tank-2026.webp";
 import basketballImage2 from "@/assets/Reversible-Jersey.webp";
@@ -265,6 +268,10 @@ import bomber4 from "@/assets/Softshell-2026.webp";
 import SoftshellHeroImage from "@/assets/Softshell-jackets-Hero-Image.webp";
 import SoftshellDetailsImage from "@/assets/Softshell-jackets.webp";
 import SoftshellJacket from "@/assets/Softshell-Protfolio-2026.webp";
+import Softshell1 from "@/assets/Softshell/Softshell (1).webp";
+import Softshell2 from "@/assets/Softshell/Softshell (2).webp";
+import Softshell3 from "@/assets/Softshell/Softshell (3).webp";
+import Softshell4 from "@/assets/Softshell/Softshell (4).webp";
 import staffHero from "@/assets/staff-uniform-scaled.webp";
 import lacrossImage7 from "@/assets/Sublimated-Field-Lacrosse-2026.webp";
 import staffImage7 from "@/assets/Technician-Workwear-26-1.webp";
@@ -272,6 +279,7 @@ import teeShirtsImage5 from "@/assets/Tee-Shirt-005-1.webp";
 import teeShirtsDetailsImage from "@/assets/Tee-Shirt-011-scaled.webp";
 import teeShirtsHeroImage from "@/assets/Tee-Shirt.webp";
 import poloImage2 from "@/assets/Three-button-polo-2026.webp";
+import lacrossImage2 from "@/assets/titan-image.webp";
 import teeShirtsImage2 from "@/assets/Tri-Blend-2026.webp";
 import teeorder6 from "@/assets/Tshirt-1.webp";
 import teeorder1 from "@/assets/Tshirt-2.webp";
@@ -287,22 +295,11 @@ import Polos from "@/assets/Up01-Polos.webp";
 import staffImage6 from "@/assets/Utility-Vest-Uniform-26-1.webp";
 import softBallImage2 from "@/assets/V-Neck-Pullover-2026.webp";
 import teeShirtsImage4 from "@/assets/V-Neck-Tee-2026.webp";
+import lacrossImage3 from "@/assets/wolfback-image.webp";
 import softBallImage6 from "@/assets/Womens-Circuit-Jersey.webp";
 import poloImage5 from "@/assets/Womens-Cut-Polo-2026.webp";
 import poloImage3 from "@/assets/Work-Polo.webp";
 import WorkWears from "@/assets/Work-Wears.webp";
-import PufferRecent1 from "@/assets/Puffer/puffer-recen (1).webp";
-import PufferRecent2 from "@/assets/Puffer/puffer-recen (2).webp";
-import PufferRecent3 from "@/assets/Puffer/puffer-recen (3).webp";
-import PufferRecent4 from "@/assets/Puffer/puffer-recen (4).webp";
-import PufferRecent5 from "@/assets/Puffer/puffer-recen (5).webp";
-import PufferRecent6 from "@/assets/Puffer/puffer-recen (6).webp";
-import Softshell1 from "@/assets/Softshell/Softshell (1).webp";
-import Softshell2 from "@/assets/Softshell/Softshell (2).webp";
-import Softshell3 from "@/assets/Softshell/Softshell (3).webp";
-import Softshell4 from "@/assets/Softshell/Softshell (4).webp";
-
-
 
 // 1. Update the Type Definition
 export type ProductVariant = {
@@ -571,7 +568,7 @@ export const catalogProducts: CatalogProduct[] = [
         image: bomber6,
         description:
           "Specifically designed for women with tailored fit and v-neck styling for comfort and performance.",
-        tags: ["V-neck", "Women's Cut", "6 Colors"],
+        tags: ["V-neck", "Unisex", "6 Colors"],
       },
       {
         title: "Sublimated Bomber",
@@ -656,7 +653,7 @@ export const catalogProducts: CatalogProduct[] = [
         image: bomber6,
         description:
           "Specifically designed for women with tailored fit and v-neck styling for comfort and performance.",
-        tags: ["V-neck", "Women's Cut", "6 Colors"],
+        tags: ["V-neck", "Unisex", "6 Colors"],
       },
       {
         title: "Sublimated Bomber",
@@ -673,13 +670,7 @@ export const catalogProducts: CatalogProduct[] = [
         tags: ["Retro Print", "Classic Style", "Bold Colors"],
       },
     ],
-    recentOrders: [
-      Softshell1,
-      Softshell2,
-      Softshell3,
-      Softshell4,
-      
-    ],
+    recentOrders: [Softshell1, Softshell2, Softshell3, Softshell4],
   },
   {
     slug: "puffer-jacket",
@@ -736,7 +727,7 @@ export const catalogProducts: CatalogProduct[] = [
         image: bomber6,
         description:
           "Specifically designed for women with tailored fit and v-neck styling for comfort and performance.",
-        tags: ["V-neck", "Women's Cut", "6 Colors"],
+        tags: ["V-neck", "Unisex", "6 Colors"],
       },
       {
         title: "Sublimated Bomber",
