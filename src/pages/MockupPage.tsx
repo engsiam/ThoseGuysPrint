@@ -31,6 +31,8 @@ import poolsImage from "@/assets/pools.webp";
 import fisherShirt from "@/assets/fisher-shirt.webp";
 import VolleyballImage from "@/assets/Volleyball.webp";
 import MANbaseball from "@/assets/MANbaseball.webp";
+import Mpants from "@/assets/Mpants.webp";
+import BaseBallSoftBallPantsAsi from "@/assets/BaseBallSoftBallPantsAsi.pdf";
 
 // ==========================================
 // 32 PCS MOCKUP DATA (JSON Array)
@@ -40,24 +42,24 @@ const templatesData = [
   { id: 2, title: "Mockup Short Design Uniform", image: Volleyball, link: "https://drive.google.com/uc?export=download&id=1cN9a_Vnyt4dAeWx1dK6qyfkDtM7S7rIt" },
   { id: 3, title: "Hockey Uniform Jersey", image: Hockey, link: "https://drive.google.com/uc?export=download&id=1y2GJfsaUI0xNPPFPmAHayJkrHQSadP6A" },
   { id: 4, title: "Girl's Lacrosse Uniform", image: Lacrosse, link: "https://drive.google.com/uc?export=download&id=1-myhQ9sw9O-BP4WqbnsH8zg4i4JY-Dnc" },
-  { id: 5, title: "Girl's Lacrosse Shorts", image: LacrosseShort, link: "https://drive.google.com/uc?export=download&id=1egtEikh61L53NHPK2yfMmQnDET2vYW_k" },
-  { id: 6, title: "Short Sleeve Shirt & Shorts", image: short_slive, link: "https://drive.google.com/uc?export=download&id=1wlzigu-0zbcxgrren-r3_yx8novupmum" },
-  { id: 7, title: "Mockup Design Uniform", image: SoccerJersey, link: "https://drive.google.com/uc?export=download&id=12Mz05cvvvQI2r-svpVpPm7bJtjQaUgsj" },
+  { id: 5, title: "Girl's Lacrosse Skirt", image: LacrosseShort, link: "https://drive.google.com/uc?export=download&id=1egtEikh61L53NHPK2yfMmQnDET2vYW_k" },
+  { id: 6, title: "Compression Shirt & Shorts", image: short_slive, link: "https://drive.google.com/uc?export=download&id=1wlzigu-0zbcxgrren-r3_yx8novupmum" },
+  // { id: 7, title: "Mockup Design Uniform", image: SoccerJersey, link: "https://drive.google.com/uc?export=download&id=12Mz05cvvvQI2r-svpVpPm7bJtjQaUgsj" },
   { id: 8, title: "Bomber Jacket Mockup", image: Bomber, link: "https://drive.google.com/uc?export=download&id=1TQ4thDqArrx0_txO90Ra3f9UMfyCU9yc" },
   { id: 9, title: "Dufflebag Template", image: Dufflebag, link: "https://drive.google.com/uc?export=download&id=1tdWEhCYEptUrpxecn01dIxCj__rgfidV" },
   { id: 10, title: "Sublimated Basketball", image: Sublimated, link: "https://drive.google.com/uc?export=download&id=1JhbsUPWqlDRUD_xwlDB16Q3yUGHYKS2E" },
   { id: 11, title: "Sleeveless Baseball Jersey", image: MANbaseball, link: "https://drive.google.com/uc?export=download&id=1LcKXKKldVFllkK9BvkiWOjWdDDQau9ii" },
-  { id: 12, title: "Baseball/Softball Pants", image: Spandex, link: "https://drive.google.com/uc?export=download&id=1uERVYz5xO8U52aBUHw2gxVSAjkbbxSbU" },
+  { id: 12, title: "Baseball/Softball Pants", image: Mpants, link: BaseBallSoftBallPantsAsi },
   { id: 13, title: "Cycling Jersey", image: Spandex, link: "https://drive.google.com/uc?export=download&id=18702345678901234567890123456789" },
   { id: 14, title: "Full Sleeve Cycling Jersey", image: Cycling, link: "https://drive.google.com/uc?export=download&id=1nIswfcdeEojNA2dVVizwxkCV5HmPy8B4" },
   { id: 15, title: "Fisher Shirt", image: Fisher, link: "https://drive.google.com/uc?export=download&id=1bdJTw24S6CzAEvjvuXYovJPJ0IcVvAnY" },
   { id: 16, title: "Mockup Design Uniform", image: mockup, link: "https://drive.google.com/uc?export=download&id=1bdJTw24S6CzAEvjvuXYovJPJ0IcVvAnY" },
-  { id: 17, title: "Mockup Short Design", image: kc, link: "https://drive.google.com/uc?export=download&id=1cN9a_Vnyt4dAeWx1dK6qyfkDtM7S7rIt" },
+  // { id: 17, title: "Mockup Short Design", image: kc, link: "https://drive.google.com/uc?export=download&id=1cN9a_Vnyt4dAeWx1dK6qyfkDtM7S7rIt" },
   { id: 18, title: "Lacrosse Uniform Design", image: LacrosseImaage, link: "https://drive.usercontent.google.com/download?id=1OIbNk83SxZjLY0m_GkQCH33ned81Yx5&export=download&authuser=0" },
   { id: 19, title: "Cheerleader Uniform", image: Cheerleading, link: "https://drive.google.com/uc?export=download&id=1wAxdKWVyEG0b-GykLiTZj6ewyCUcxEG-/" },
-  { id: 20, title: "Wrestling Design", image: Wrestling, link: "https://drive.google.com/uc?export=download&id=1chXAcY-2mbS2_5kVB1k_kxhUW_A_JLUd" },
-  { id: 21, title: "Tracker Template Mockup", image: Tracksuit, link: "https://drive.google.com/uc?export=download&id=1Pja-thGamk7vOZWq_IJqMxK5H7xByee6" },
-  { id: 22, title: "Baseball Softball Racerback", image: vneck, link: "https://drive.google.com/uc?export=download&id=1oYZTm46kY4IjBEMTWaAAG-inpxdz16jg" },
+  { id: 20, title: "Wrestling Singlets", image: Wrestling, link: "https://drive.google.com/uc?export=download&id=1chXAcY-2mbS2_5kVB1k_kxhUW_A_JLUd" },
+  { id: 21, title: "Tracksuit", image: Tracksuit, link: "https://drive.google.com/uc?export=download&id=1Pja-thGamk7vOZWq_IJqMxK5H7xByee6" },
+  { id: 22, title: "Baseball/Softball Pullover", image: vneck, link: "https://drive.google.com/uc?export=download&id=1oYZTm46kY4IjBEMTWaAAG-inpxdz16jg" },
   { id: 23, title: "Sublimated T-shirt Mockup", image: mockUpTshirt, link: "https://drive.google.com/uc?export=download&id=12LP0yw6-_C2LNNXg25KW9HHvbMnXMlC0" },
   { id: 24, title: "Tanktop Mockup", image: tankUp, link: "https://drive.google.com/uc?export=download&id=1Pja-thGamk7vOZWq_IJqMxK5H7xByee6" },
   { id: 25, title: "Sublimated Long Sleeve T-shirt", image: longSleeve, link: "https://drive.google.com/uc?export=download&id=17890123456789012345678901234567" },
@@ -66,7 +68,7 @@ const templatesData = [
   { id: 28, title: "Varsity Jacket Uniform", image: varcityJakcet, link: "https://drive.google.com/uc?export=download&id=1UxDh-CItN82FeJNWOIiDU4qlyDJyQkB_" },
   { id: 29, title: "American Football", image: ameFootbal, link: "https://drive.google.com/uc?export=download&id=1P4x8eKEFC-Mjw4cENzX-wYyeZ0E9VDxA" },
   { id: 30, title: "Polo Uniform Mockup", image: poolsImage, link: "https://drive.google.com/uc?export=download&id=1v8i7x34w9USIitFcy_VJfihBGnw_Tfqw" },
-  { id: 31, title: "Fisher Shirt", image: fisherShirt, link: "https://drive.google.com/uc?export=download&id=1RO4hPIYCMZEMYxSdCbRK2KuUNe7rh3jx" },
+  // { id: 31, title: "Fisher Shirt", image: fisherShirt, link: "https://drive.google.com/uc?export=download&id=1RO4hPIYCMZEMYxSdCbRK2KuUNe7rh3jx" },
   { id: 32, title: "Volleyball Uniform Mockup", image: VolleyballImage, link: "https://drive.google.com/uc?export=download&id=1rpHL9UpuiBjv_pIjcIShnYXxucR9pLy2" },
 ];
 
