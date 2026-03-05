@@ -485,7 +485,7 @@ export const catalogProducts: CatalogProduct[] = [
         image: bomber6,
         description:
           "Specifically designed for women with tailored fit and v-neck styling for comfort and performance.",
-        tags: ["V-neck", "Women's Cut", "6 Colors"],
+        tags: ["V-neck", "Unisex", "6 Colors"],
       },
       {
         title: "Sublimated Bomber",
