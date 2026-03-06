@@ -5,8 +5,8 @@ import badgeSage from "@/assets/badge-sage.png";
 import logo from "@/assets/logo.png";
 import PdfFlipbookModal from "@/components/PdfFlipbookModal";
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
-import { useNavigate, useLocation } from "react-router-dom";
 import { useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 
 const Footer = () => {
   const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
@@ -50,16 +50,28 @@ const Footer = () => {
           <div className="flex flex-col items-center lg:items-start">
             <img src={logo} alt="ThoseGuysPrint" className="h-28" />
             <div className="flex items-center gap-4 mt-2">
-              <a href="https://www.facebook.com/4ThoseGuysPrint" className="text-[hsl(0,0%,70%)] hover:text-white transition-colors">
+              <a
+                href="https://www.facebook.com/4ThoseGuysPrint"
+                className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
+              >
                 <Facebook size={18} />
               </a>
-              <a href="https://x.com/4ThoseGuysPrint" className="text-[hsl(0,0%,70%)] hover:text-white transition-colors">
+              <a
+                href="https://x.com/4ThoseGuysPrint"
+                className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
+              >
                 <Twitter size={18} />
               </a>
-              <a href="https://www.instagram.com/thoseguysprint/" className="text-[hsl(0,0%,70%)] hover:text-white transition-colors">
+              <a
+                href="https://www.instagram.com/thoseguysprint/"
+                className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
+              >
                 <Instagram size={18} />
               </a>
-              <a href="https://www.linkedin.com/company/thoseguys-print" className="text-[hsl(0,0%,70%)] hover:text-white transition-colors">
+              <a
+                href="https://www.linkedin.com/company/thoseguys-print"
+                className="text-[hsl(0,0%,70%)] hover:text-white transition-colors"
+              >
                 <Linkedin size={18} />
               </a>
             </div>
@@ -67,9 +79,23 @@ const Footer = () => {
 
           {/* Badges */}
           <div className="flex items-center gap-6 justify-center">
-            <img src={badgeSage} alt="SAGE Supplier" className="h-12 opacity-80" />
-            <img src={badgeAsi} alt="ASI Supplier" className="h-12 opacity-80" />
-            <img src={badgeDistributor} alt="Distributor Central" className="h-12 opacity-80" />
+            <img
+              src={badgeSage}
+              alt="SAGE Supplier"
+              className="h-12 w-20 md:w-28 object-contain opacity-80"
+            />
+
+            <img
+              src={badgeAsi}
+              alt="ASI Supplier"
+              className="h-12 w-20 md:w-28 object-contain opacity-80"
+            />
+
+            <img
+              src={badgeDistributor}
+              alt="Distributor Central"
+              className="h-12 w-20 md:w-28 object-contain opacity-80"
+            />
           </div>
         </div>
 
@@ -77,7 +103,6 @@ const Footer = () => {
 
         {/* Links Grid */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-          
           {/* Products */}
           <div>
             <h4 className="font-semibold text-white mb-4">Products</h4>
@@ -120,7 +145,10 @@ const Footer = () => {
               <li>Sialkot Pakistan</li>
               <li className="pt-2">914-721-0765</li>
               <li>
-                <a href="mailto:info@thoseguysprint.com" className="hover:text-white transition-colors">
+                <a
+                  href="mailto:info@thoseguysprint.com"
+                  className="hover:text-white transition-colors"
+                >
                   info@thoseguysprint.com
                 </a>
               </li>
@@ -158,7 +186,6 @@ const Footer = () => {
               pdfFile={CatalogPdf}
             />
           </div>
-
         </div>
       </div>
 
@@ -166,7 +193,8 @@ const Footer = () => {
       <div className="border-t border-[hsl(160,20%,15%)] bg-[hsl(160,30%,8%)]">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-center text-center">
           <p className="text-xs text-[hsl(0,0%,50%)]">
-            © {new Date().getFullYear()} Those Guys Print Inc. All rights reserved.
+            © {new Date().getFullYear()} Those Guys Print Inc. All rights
+            reserved.
           </p>
         </div>
       </div>
