@@ -359,7 +359,7 @@ const AboutUs = () => {
               className="mt-4 text-lg text-white/85 sm:text-base md:text-lg"
             >
               Supplying high performance custom apparel with speed, quality
-              <br className="hidden sm:block" /> and heartsince 2016.
+              <br className="hidden sm:block" /> and heart since 2016.
             </motion.p>
             <motion.a
               initial={{ opacity: 0, y: 16 }}

@@ -1671,7 +1671,7 @@ export const catalogProducts: CatalogProduct[] = [
     detailImage: teeShirtsDetailsImage,
     intro:
       "Built for comfort and printing versatility, our custom tees are available in multiple fits and fabric weights.",
-    materials: ["Ringspun cotton", "Tri-blend", "Polyester performance knit"],
+    materials: ["Tri-blend", "Polyester performance knit"],
     sizing: baseSizing,
     heroTitle: "Custom Tee Shirts Designed for Everyday Impact",
     heroSubtitle:
